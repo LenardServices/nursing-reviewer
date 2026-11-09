@@ -1,0 +1,822 @@
+[
+  {
+    "topicId": "p01",
+    "sourcePagesRead": [
+      3989,
+      3995,
+      3997,
+      3998,
+      3999,
+      4000,
+      4003,
+      4006,
+      4007,
+      4010,
+      4011,
+      4012,
+      4013,
+      4018,
+      4027,
+      4028
+    ],
+    "limits": [
+      "Scope image was not supplied.",
+      "The established reviewer records contradictory antithyroid/radioiodine role wording at PDF4008 versus4013; not used as an exam rule.",
+      "T4-to-T3 conversion wording differs across prose/chart/table; this bank tests synthesis inhibition without generalizing the conversion claim.",
+      "No universal drug dosing or thyroid-test preparation algorithm is invented."
+    ],
+    "notes": "Text passages were read directly from the uploaded PDF. Both conditions have eight new written families and three oral sets each; no claims depend on re-reading an uninspected raster table."
+  },
+  {
+    "topicId": "p02",
+    "sourcePagesRead": [
+      4051,
+      4052,
+      4053,
+      4054,
+      4056
+    ],
+    "limits": [
+      "No numeric cortisol/ACTH reference interval or full stimulation protocol verified.",
+      "No individualized stress-dose multiplier, universal crisis infusion rate or emergency injection route invented."
+    ],
+    "notes": "Primary and secondary mechanisms, crisis, fluid assessment and home education verified from direct source text; eight written families and three oral sets."
+  },
+  {
+    "topicId": "p03",
+    "sourcePagesRead": [
+      4056,
+      4057,
+      4063,
+      4064,
+      4065
+    ],
+    "limits": [
+      "Dexamethasone test dose/cortisol unit conflict from the established reviewer remains unresolved; no cutoff question uses it.",
+      "Full inhibitor-drug monographs and individual postoperative regimens remain unverified."
+    ],
+    "notes": "Cause diversity, protein/skin effects, masked infection, activity, coping, monitoring and withdrawal risk read directly; eight written families and three oral sets."
+  },
+  {
+    "topicId": "p04",
+    "sourcePagesRead": [
+      4045,
+      4046,
+      4047,
+      4048,
+      4049,
+      4051
+    ],
+    "limits": [
+      "Norepinephrine reference wording and epinephrine SI pairing are unclear; no numerical biochemical cutoff question is used.",
+      "Capsule-manipulation wording is not converted into self-treatment instructions.",
+      "No complete clonidine protocol, specimen storage schedule, individual blockade dose or crisis algorithm invented."
+    ],
+    "notes": "Eight written families include the explicit alpha-before-beta order; three oral sets. Collection conditions, imaging roles and post-removal risks were read directly."
+  },
+  {
+    "topicId": "p05",
+    "sourcePagesRead": [
+      3850,
+      3851,
+      3868,
+      3869,
+      3874,
+      3910,
+      3911,
+      3912,
+      3913,
+      3918,
+      3919,
+      3920,
+      3921
+    ],
+    "limits": [
+      "Treatment descriptions retain the 2018 edition context.",
+      "DKA introductory sequence/fluid wording differs across paragraphs; bank uses coordinated treatment monitoring, not an invented universal sequence.",
+      "No universal potassium/insulin dose or renal replacement algorithm invented.",
+      "Calculation values are constructed; the textbook formula is applied without treating the case as a prescription."
+    ],
+    "notes": "Twelve new written families, including multi, short and numeric formats, plus three oral sets. Source text read directly for every tested claim."
+  },
+  {
+    "topicId": "p06",
+    "sourcePagesRead": [
+      4031,
+      4032,
+      4033,
+      4034,
+      4036,
+      4037,
+      4038,
+      4039
+    ],
+    "limits": [
+      "Oral-only classification preserved: no written questions added.",
+      "Hypercalcemic crisis threshold differs from Chapter13 in the established reviewer; no single threshold used as a waiting rule.",
+      "Vitamin D/calcitriol terminology and historical approval wording remain unclear; no prescription or current approval claim derived.",
+      "No full individualized calcium infusion or maintenance protocol invented."
+    ],
+    "notes": "Three oral sets for each parathyroid condition; the actual endocrine source text was read for bone/kidney, mobility, calcium-phosphate and airway/cardiac precautions."
+  },
+  {
+    "topicId": "p07",
+    "sourcePagesRead": [
+      3985,
+      3986,
+      842,
+      844,
+      845,
+      846
+    ],
+    "limits": [
+      "Oral-only classification preserved: no written questions added.",
+      "PDF842 says SIADH occurs with hypernatremia as well as hyponatremia, while the main endocrine mechanism is dilutional hyponatremia; conflict retained.",
+      "PDF844 simultaneously describes absent peripheral edema and pitting edema; edema is not a required/exclusion rule.",
+      "No individual correction rate, dose or full severe-neurologic emergency protocol invented."
+    ],
+    "notes": "Three oral sets; paired source mechanisms, fluid/neurologic monitoring and severe-symptom treatment context read directly."
+  },
+  {
+    "topicId": "p08",
+    "sourcePagesRead": [
+      3983,
+      3984,
+      3985,
+      849,
+      850
+    ],
+    "limits": [
+      "Oral-only classification preserved: no written questions added.",
+      "No unsupervised home fluid-deprivation procedure; test stopping signs are explicit.",
+      "Central versus nephrogenic treatment differences are preserved; full drug profiles and patient-specific water/replacement calculations remain unverified."
+    ],
+    "notes": "Three oral sets; water-loss mechanism, supervision, medication demonstration and fluid access checked directly."
+  },
+  {
+    "topicId": "p09",
+    "sourcePagesRead": [
+      1119,
+      2682,
+      2683,
+      2684,
+      2685,
+      2688,
+      2689,
+      2690,
+      2691,
+      2692,
+      2693,
+      2694,
+      2695,
+      2696
+    ],
+    "limits": [
+      "Protein, marrow and organ findings must be combined; CRAB is not full staging.",
+      "Full medication safety/dosing and individual fluid prescriptions remain unverified."
+    ],
+    "notes": "Relevant passages on these PDF pages were re-read directly; not a claim that every passage or the whole textbook was read. Original oral sets were adapted from the corresponding reviewer after checking the source. Raster tables 36-2 (2763), adherence chart (2787), 38-1 (2904) and 38-3 (2908) were visually inspected where used. Clinical explanations are paraphrased; constructed scenarios are not actual exam items.",
+    "writtenFamilies": 8,
+    "oralSets": 3
+  },
+  {
+    "topicId": "p10",
+    "sourcePagesRead": [
+      1044,
+      1045,
+      1049,
+      1050,
+      1055,
+      1056,
+      4547,
+      4557,
+      4564,
+      4565,
+      4567,
+      4576,
+      4579,
+      4584,
+      4585,
+      4586,
+      4589,
+      4590,
+      4592,
+      4593,
+      4594,
+      4595
+    ],
+    "limits": [
+      "Regimens and procedure instructions are individualized; source screening and activity conflicts remain in the reviewer.",
+      "No universal extravasation compress/antidote or home drain-removal instruction is supplied."
+    ],
+    "notes": "Relevant passages on these PDF pages were re-read directly; not a claim that every passage or the whole textbook was read. Original oral sets were adapted from the corresponding reviewer after checking the source. Raster tables 36-2 (2763), adherence chart (2787), 38-1 (2904) and 38-3 (2908) were visually inspected where used. Clinical explanations are paraphrased; constructed scenarios are not actual exam items.",
+    "writtenFamilies": 8,
+    "oralSets": 3
+  },
+  {
+    "topicId": "p11",
+    "sourcePagesRead": [
+      3547,
+      3549,
+      3550,
+      3551,
+      3552,
+      3555,
+      3559,
+      3561,
+      3568,
+      3571,
+      3572,
+      3573
+    ],
+    "limits": [
+      "CEA wording differs between general GI and cancer-specific passages; the latter explicitly allows false results.",
+      "Complete irrigation technique is externally referenced and not invented; current chemotherapy is a stated contraindication."
+    ],
+    "notes": "Relevant passages on these PDF pages were re-read directly; not a claim that every passage or the whole textbook was read. Original oral sets were adapted from the corresponding reviewer after checking the source. Raster tables 36-2 (2763), adherence chart (2787), 38-1 (2904) and 38-3 (2908) were visually inspected where used. Clinical explanations are paraphrased; constructed scenarios are not actual exam items.",
+    "writtenFamilies": 8,
+    "oralSets": 3
+  },
+  {
+    "topicId": "p12",
+    "sourcePagesRead": [
+      2669,
+      2671,
+      2673,
+      2674,
+      2675,
+      2680,
+      2681,
+      1104
+    ],
+    "limits": [
+      "Full stage-by-stage Hodgkin criteria remain unverified and are not supplied or tested as settled facts.",
+      "Complete ABVD dose/administration protocols are not inferred from the regimen name."
+    ],
+    "notes": "Relevant passages on these PDF pages were re-read directly; not a claim that every passage or the whole textbook was read. Original oral sets were adapted from the corresponding reviewer after checking the source. Raster tables 36-2 (2763), adherence chart (2787), 38-1 (2904) and 38-3 (2908) were visually inspected where used. Clinical explanations are paraphrased; constructed scenarios are not actual exam items.",
+    "writtenFamilies": 8,
+    "oralSets": 3
+  },
+  {
+    "topicId": "p13",
+    "sourcePagesRead": [
+      2618,
+      2619,
+      2620,
+      2622,
+      2624,
+      2625,
+      2627,
+      2628,
+      2629,
+      2630,
+      2631,
+      2633,
+      2635,
+      2637,
+      2639,
+      2640,
+      2641,
+      2582
+    ],
+    "limits": [
+      "Leukemia subtypes require different interpretation and treatment; full protocols/doses are not supplied.",
+      "Therapy-dependent transfusion, infection and DIC decisions require the actual plan."
+    ],
+    "notes": "Relevant passages on these PDF pages were re-read directly; not a claim that every passage or the whole textbook was read. Original oral sets were adapted from the corresponding reviewer after checking the source. Raster tables 36-2 (2763), adherence chart (2787), 38-1 (2904) and 38-3 (2908) were visually inspected where used. Clinical explanations are paraphrased; constructed scenarios are not actual exam items.",
+    "writtenFamilies": 8,
+    "oralSets": 3
+  },
+  {
+    "topicId": "p14",
+    "sourcePagesRead": [
+      3827,
+      3828,
+      3832,
+      3833,
+      3835
+    ],
+    "limits": [
+      "Pain/posture wording conflicts in the source; not tested as a definitive discriminator.",
+      "Tumor markers are nonspecific; preoperative histology is not universally required in the described surgical candidates."
+    ],
+    "notes": "Relevant passages on these PDF pages were re-read directly; not a claim that every passage or the whole textbook was read. Original oral sets were adapted from the corresponding reviewer after checking the source. Raster tables 36-2 (2763), adherence chart (2787), 38-1 (2904) and 38-3 (2908) were visually inspected where used. Clinical explanations are paraphrased; constructed scenarios are not actual exam items.",
+    "writtenFamilies": 0,
+    "oralSets": 3
+  },
+  {
+    "topicId": "p15",
+    "sourcePagesRead": [
+      3742,
+      3743,
+      3744,
+      3745,
+      3746,
+      3748,
+      3749
+    ],
+    "limits": [
+      "TARE/TACE expansion ambiguity remains recorded; no unsupported equivalence is taught.",
+      "No-aspiration teaching is device-specific and must not be generalized to all ports."
+    ],
+    "notes": "Relevant passages on these PDF pages were re-read directly; not a claim that every passage or the whole textbook was read. Original oral sets were adapted from the corresponding reviewer after checking the source. Raster tables 36-2 (2763), adherence chart (2787), 38-1 (2904) and 38-3 (2908) were visually inspected where used. Clinical explanations are paraphrased; constructed scenarios are not actual exam items.",
+    "writtenFamilies": 0,
+    "oralSets": 3
+  },
+  {
+    "topicId": "p16",
+    "sourcePagesRead": [
+      1735,
+      1736,
+      1741,
+      1742,
+      1745,
+      1433,
+      1434,
+      1522,
+      1534,
+      1539
+    ],
+    "limits": [
+      "No complete TNM criteria, drug monographs or one universal postresection position is inferred.",
+      "Selected SCLC surgery is included by the source; never-surgery wording would lose the qualification."
+    ],
+    "notes": "Relevant passages on these PDF pages were re-read directly; not a claim that every passage or the whole textbook was read. Original oral sets were adapted from the corresponding reviewer after checking the source. Raster tables 36-2 (2763), adherence chart (2787), 38-1 (2904) and 38-3 (2908) were visually inspected where used. Clinical explanations are paraphrased; constructed scenarios are not actual exam items.",
+    "writtenFamilies": 0,
+    "oralSets": 3
+  },
+  {
+    "topicId": "p17",
+    "sourcePagesRead": [
+      2763,
+      2771,
+      2774,
+      2775,
+      2777,
+      2779,
+      2780,
+      2782,
+      2783,
+      2784,
+      2787,
+      2789,
+      2791,
+      2792,
+      2800,
+      2801
+    ],
+    "limits": [
+      "CD4 normal intervals and prognostic-ranking language vary; no disputed ranking is tested.",
+      "Cryptococcal drug-name inconsistency and other detailed regimen gaps remain; no external modern correction is supplied."
+    ],
+    "notes": "Relevant passages on these PDF pages were re-read directly; not a claim that every passage or the whole textbook was read. Original oral sets were adapted from the corresponding reviewer after checking the source. Raster tables 36-2 (2763), adherence chart (2787), 38-1 (2904) and 38-3 (2908) were visually inspected where used. Clinical explanations are paraphrased; constructed scenarios are not actual exam items.",
+    "writtenFamilies": 8,
+    "oralSets": 3
+  },
+  {
+    "topicId": "p18",
+    "sourcePagesRead": [
+      2904,
+      2908,
+      2926,
+      2929,
+      2931,
+      2932,
+      2933,
+      2934
+    ],
+    "limits": [
+      "ANA specificity wording on p2931 conflicts with other/healthy positives in Table38-1 p2904.",
+      "Full nephritis criteria and drug-specific emergency protocols remain unverified."
+    ],
+    "notes": "Relevant passages on these PDF pages were re-read directly; not a claim that every passage or the whole textbook was read. Original oral sets were adapted from the corresponding reviewer after checking the source. Raster tables 36-2 (2763), adherence chart (2787), 38-1 (2904) and 38-3 (2908) were visually inspected where used. Clinical explanations are paraphrased; constructed scenarios are not actual exam items.",
+    "writtenFamilies": 8,
+    "oralSets": 3
+  },
+  {
+    "topicId": "p19",
+    "sourcePagesRead": [
+      2561,
+      2562,
+      2563,
+      2564,
+      2565
+    ],
+    "limits": [
+      "Risk and treatment depend on bleeding and clinical context, not a platelet threshold alone.",
+      "Broad injection avoidance must be reconciled with necessary prescribed parenteral therapy; no independent cancellation is advised."
+    ],
+    "notes": "Relevant passages on these PDF pages were re-read directly; not a claim that every passage or the whole textbook was read. Original oral sets were adapted from the corresponding reviewer after checking the source. Raster tables 36-2 (2763), adherence chart (2787), 38-1 (2904) and 38-3 (2908) were visually inspected where used. Clinical explanations are paraphrased; constructed scenarios are not actual exam items.",
+    "writtenFamilies": 0,
+    "oralSets": 3
+  },
+  {
+    "topicId": "p20",
+    "sourcePagesRead": [
+      1774,
+      1776,
+      1777,
+      1778,
+      1779,
+      1780,
+      1783,
+      1790,
+      1794,
+      1795,
+      1796,
+      1800,
+      1801,
+      1802,
+      1803,
+      1804,
+      1805,
+      1806,
+      1808,
+      1809,
+      1825
+    ],
+    "limits": [
+      "Ambiguous COPD grade-table overlaps are not tested.",
+      "Oxygen monitoring is individualized; no outside 88-92% target added.",
+      "Full medication and patient-specific dosing protocols remain unverified."
+    ],
+    "notes": "Actual uploaded PDF excerpts were reread for this task, with previously source-grounded reviewer context retained. Citations use one-based PDF pages. No clinical web used. Eight distinct written families for W topics and three normalized original oral sets for O topics. Core passage checking does not imply full-textbook reading or full drug/procedure verification."
+  },
+  {
+    "topicId": "p21",
+    "sourcePagesRead": [
+      1819,
+      1822,
+      1825,
+      1832,
+      1833,
+      1834,
+      1837,
+      1838,
+      1839
+    ],
+    "limits": [
+      "Peak-flow figure and prose zones conflict on PDF1832-1834; no disputed threshold is tested.",
+      "Full acute rescue/dose algorithms remain unverified."
+    ],
+    "notes": "Actual uploaded PDF excerpts were reread for this task, with previously source-grounded reviewer context retained. Citations use one-based PDF pages. No clinical web used. Eight distinct written families for W topics and three normalized original oral sets for O topics. Core passage checking does not imply full-textbook reading or full drug/procedure verification."
+  },
+  {
+    "topicId": "p22",
+    "sourcePagesRead": [
+      1706,
+      1708,
+      1709,
+      1712
+    ],
+    "limits": [
+      "ARDS definition versus PEEP-response wording differs on1705/1708; PEEP benefit is not denied.",
+      "No full ventilator prescription or emergency drug algorithm verified."
+    ],
+    "notes": "Actual uploaded PDF excerpts were reread for this task, with previously source-grounded reviewer context retained. Citations use one-based PDF pages. No clinical web used. Eight distinct written families for W topics and three normalized original oral sets for O topics. Core passage checking does not imply full-textbook reading or full drug/procedure verification."
+  },
+  {
+    "topicId": "p23",
+    "sourcePagesRead": [
+      1774,
+      1776,
+      1777,
+      1778,
+      1779,
+      1780,
+      1783,
+      1790,
+      1795,
+      1796,
+      1800,
+      1801,
+      1802,
+      1803,
+      1804,
+      1805
+    ],
+    "limits": [
+      "Shared COPD management is context, not an emphysema cure.",
+      "Full alpha1 replacement and surgery regimen unverified."
+    ],
+    "notes": "Actual uploaded PDF excerpts were reread for this task, with previously source-grounded reviewer context retained. Citations use one-based PDF pages. No clinical web used. Eight distinct written families for W topics and three normalized original oral sets for O topics. Core passage checking does not imply full-textbook reading or full drug/procedure verification."
+  },
+  {
+    "topicId": "p24",
+    "sourcePagesRead": [
+      1719,
+      1720,
+      1723,
+      1724,
+      1727,
+      1731,
+      2356,
+      2367,
+      2368
+    ],
+    "limits": [
+      "Fondaparinux grouping, IVC-filter and some anticoagulant wording remain inconsistent.",
+      "No thrombolytic dose, present-day reversal availability or universal protocol supplied."
+    ],
+    "notes": "Actual uploaded PDF excerpts were reread for this task, with previously source-grounded reviewer context retained. Citations use one-based PDF pages. No clinical web used. Eight distinct written families for W topics and three normalized original oral sets for O topics. Core passage checking does not imply full-textbook reading or full drug/procedure verification."
+  },
+  {
+    "topicId": "p25",
+    "sourcePagesRead": [
+      1525,
+      1528,
+      1529,
+      1696,
+      1697,
+      1699,
+      1700,
+      1701
+    ],
+    "limits": [
+      "No complete thoracentesis checklist or Light criteria verified.",
+      "Pressure units differ between1528 and1763; no silent interconversion."
+    ],
+    "notes": "Actual uploaded PDF excerpts were reread for this task, with previously source-grounded reviewer context retained. Citations use one-based PDF pages. No clinical web used. Eight distinct written families for W topics and three normalized original oral sets for O topics. Core passage checking does not imply full-textbook reading or full drug/procedure verification."
+  },
+  {
+    "topicId": "p26",
+    "sourcePagesRead": [
+      1774,
+      1776,
+      1777,
+      1779,
+      1783,
+      1790,
+      1794,
+      1800,
+      1801,
+      1802,
+      1803,
+      1804,
+      1805,
+      1806,
+      1809
+    ],
+    "limits": [
+      "Cough duration does not establish spirometric severity.",
+      "No universal secretion-volume, fluid or drug regimen verified."
+    ],
+    "notes": "Actual uploaded PDF excerpts were reread for this task, with previously source-grounded reviewer context retained. Citations use one-based PDF pages. No clinical web used. Eight distinct written families for W topics and three normalized original oral sets for O topics. Core passage checking does not imply full-textbook reading or full drug/procedure verification."
+  },
+  {
+    "topicId": "p27",
+    "sourcePagesRead": [
+      1525,
+      1528,
+      1529,
+      1759,
+      1760,
+      1761,
+      1763,
+      1764
+    ],
+    "limits": [
+      "20mmHg1763 versus20cmH2O1528 discrepancy retained.",
+      "No modern wound-seal/decompression algorithm added; actual orders/protocols govern."
+    ],
+    "notes": "Actual uploaded PDF excerpts were reread for this task, with previously source-grounded reviewer context retained. Citations use one-based PDF pages. No clinical web used. Eight distinct written families for W topics and three normalized original oral sets for O topics. Core passage checking does not imply full-textbook reading or full drug/procedure verification."
+  },
+  {
+    "topicId": "p28",
+    "sourcePagesRead": [
+      1655,
+      1656,
+      1659,
+      1662,
+      1666,
+      1669,
+      1670,
+      1672,
+      1673
+    ],
+    "limits": [
+      "Historical classification and exact48-hour boundary wording not tested as a settled cutoff.",
+      "No universal fluid volume or antibiotic regimen supplied."
+    ],
+    "notes": "Actual uploaded PDF excerpts were reread for this task, with previously source-grounded reviewer context retained. Citations use one-based PDF pages. No clinical web used. Eight distinct written families for W topics and three normalized original oral sets for O topics. Core passage checking does not imply full-textbook reading or full drug/procedure verification."
+  },
+  {
+    "topicId": "p29",
+    "sourcePagesRead": [
+      1752,
+      1753,
+      1756,
+      1759
+    ],
+    "limits": [
+      "Selected binder wording retains the respiratory-excursion qualification.",
+      "Usual healing estimates are not waiting thresholds."
+    ],
+    "notes": "Actual uploaded PDF excerpts were reread for this task, with previously source-grounded reviewer context retained. Citations use one-based PDF pages. No clinical web used. Eight distinct written families for W topics and three normalized original oral sets for O topics. Core passage checking does not imply full-textbook reading or full drug/procedure verification."
+  },
+  {
+    "topicId": "p30",
+    "sourcePagesRead": [
+      1594,
+      1595,
+      1596,
+      1597,
+      1598
+    ],
+    "limits": [
+      "Complete severity staging and device titration/cleaning protocols unverified.",
+      "Full medication safety profiles unverified."
+    ],
+    "notes": "Actual uploaded PDF excerpts were reread for this task, with previously source-grounded reviewer context retained. Citations use one-based PDF pages. No clinical web used. Eight distinct written families for W topics and three normalized original oral sets for O topics. Core passage checking does not imply full-textbook reading or full drug/procedure verification."
+  },
+  {
+    "topicId": "p31",
+    "sourcePagesRead": [
+      1525,
+      1528,
+      1529,
+      1700,
+      1701,
+      1702
+    ],
+    "limits": [
+      "Specific antibiotic/intrapleural regimen and full home clamping/irrigation procedure unverified.",
+      "Suction-unit discrepancy preserved."
+    ],
+    "notes": "Actual uploaded PDF excerpts were reread for this task, with previously source-grounded reviewer context retained. Citations use one-based PDF pages. No clinical web used. Eight distinct written families for W topics and three normalized original oral sets for O topics. Core passage checking does not imply full-textbook reading or full drug/procedure verification."
+  },
+  {
+    "topicId": "p32",
+    "sourcePagesRead": [
+      1840,
+      1841,
+      1842,
+      1843,
+      1844,
+      1845
+    ],
+    "limits": [
+      "Sweat-chloride thresholds and full drug profiles unverified.",
+      "Ibuprofen age recommendations on1844 conflict; no prescribing-age question added."
+    ],
+    "notes": "Actual uploaded PDF excerpts were reread for this task, with previously source-grounded reviewer context retained. Citations use one-based PDF pages. No clinical web used. Eight distinct written families for W topics and three normalized original oral sets for O topics. Core passage checking does not imply full-textbook reading or full drug/procedure verification."
+  },
+  {
+    "topicId": "p33",
+    "sourcePagesRead": [
+      827,
+      828,
+      829,
+      830,
+      831,
+      832,
+      834,
+      835,
+      836,
+      837,
+      838,
+      839,
+      840
+    ],
+    "limits": [
+      "Complete infusion/diuretic/shock protocols unverified; dehydration and sodium/edema wording flagged"
+    ],
+    "notes": "Textbook passages and relevant raster tables checked in original core review; new questions use those verified mechanisms and keep unresolved thresholds/protocols out of scoring."
+  },
+  {
+    "topicId": "p34",
+    "sourcePagesRead": [
+      840,
+      841,
+      842,
+      843,
+      844,
+      845,
+      846,
+      847,
+      848,
+      849,
+      850
+    ],
+    "limits": [
+      "Full severe-symptom/drug protocols unverified; SIADH, edema, thirst and correction wording preserved"
+    ],
+    "notes": "Textbook passages and relevant raster tables checked in original core review; new questions use those verified mechanisms and keep unresolved thresholds/protocols out of scoring."
+  },
+  {
+    "topicId": "p35",
+    "sourcePagesRead": [
+      850,
+      851,
+      852,
+      853,
+      854,
+      855,
+      856,
+      857,
+      858,
+      859,
+      860,
+      861,
+      862
+    ],
+    "limits": [
+      "Full infusion/drug protocols unverified; hyperkalemia threshold and calcium preparation wording flagged"
+    ],
+    "notes": "Textbook passages and relevant raster tables checked in original core review; new questions use those verified mechanisms and keep unresolved thresholds/protocols out of scoring."
+  },
+  {
+    "topicId": "p36",
+    "sourcePagesRead": [
+      862,
+      863,
+      864,
+      865,
+      866,
+      867,
+      868,
+      869,
+      870,
+      871,
+      872
+    ],
+    "limits": [
+      "Table/prose calcium thresholds conflict; full dosing and product calculation unverified; immobility and magnesium wording flagged"
+    ],
+    "notes": "Textbook passages and relevant raster tables checked in original core review; new questions use those verified mechanisms and keep unresolved thresholds/protocols out of scoring."
+  },
+  {
+    "topicId": "p37",
+    "sourcePagesRead": [
+      878,
+      879,
+      880,
+      881,
+      882,
+      883,
+      884
+    ],
+    "limits": [
+      "Potassium/phosphorus wording, calcium-magnesium/product unit and vitaminD/binder ambiguity flagged; full drug protocols unverified"
+    ],
+    "notes": "Textbook passages and relevant raster tables checked in original core review; new questions use those verified mechanisms and keep unresolved thresholds/protocols out of scoring."
+  },
+  {
+    "topicId": "p38",
+    "sourcePagesRead": [
+      888,
+      889,
+      890,
+      891,
+      892,
+      893,
+      894,
+      895,
+      896,
+      897,
+      898,
+      899,
+      900,
+      901,
+      902,
+      903,
+      904,
+      905,
+      906
+    ],
+    "limits": [
+      "PaCO2/anion-gap/normal-pH compensation differences and respiratory wording preserved; full treatment protocols unverified"
+    ],
+    "notes": "Textbook passages and relevant raster tables checked in original core review; new questions use those verified mechanisms and keep unresolved thresholds/protocols out of scoring."
+  },
+  {
+    "topicId": "p39",
+    "sourcePagesRead": [
+      888,
+      889,
+      890,
+      891,
+      892,
+      893,
+      894,
+      895,
+      896,
+      897,
+      898,
+      899,
+      900,
+      901,
+      902,
+      903,
+      904,
+      905,
+      906,
+      1422,
+      1423
+    ],
+    "limits": [
+      "Full sampling checklist and individualized emergency prescriptions unverified; five constructed worked examples verified"
+    ],
+    "notes": "Textbook passages and relevant raster tables checked in original core review; new questions use those verified mechanisms and keep unresolved thresholds/protocols out of scoring."
+  }
+]

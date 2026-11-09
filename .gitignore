@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+node_modules/
+*.pdf
+*.zip
+*.png
+*.jpg
+*.jpeg
+*.sqlite
+*.log
+progress-*.json
+.local/
+content-research/
+docs/source-extracts/
+test-results/
