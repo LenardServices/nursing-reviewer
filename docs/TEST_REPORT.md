@@ -18,6 +18,7 @@ The content validator reports zero errors for 39 parts, 46 conditions, 259 writt
 - Progress backup export produced a JSON download. Backup data validation and historical versions are covered by engine tests; replacing a user's real browser progress was not performed.
 - Separate printable student and rationale views rendered in the same tab and survived reload. The student paper contains response instructions and no feedback; the key expands every option rationale. This avoids dependence on popup permission.
 - Phone viewport 390 × 844 was checked. A grid minimum-width overflow was corrected; dashboard, examination builder and study table pages subsequently had equal document and viewport widths. Navigation and wide clinical tables scroll within their own containers.
+- Desktop viewport 1280 × 900 had no document overflow. Keyboard activation of Skip to content now focuses the current page's main region without changing the selected screen.
 - Browser QA used the localhost origin, isolated from the user's 127.0.0.1 progress.
 
 ## Limits
