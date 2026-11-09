@@ -1,0 +1,2924 @@
+{
+  "topics": 39,
+  "conditions": 46,
+  "questions": 259,
+  "families": 259,
+  "oral": 129,
+  "formats": {
+    "single": 165,
+    "multi": 39,
+    "short": 46,
+    "order": 2,
+    "numeric": 4,
+    "match": 3
+  },
+  "difficulty": {
+    "foundation": 10,
+    "application": 195,
+    "judgment": 54
+  },
+  "topicCoverage": [
+    {
+      "id": "p01",
+      "title": "Hyperthyroidism and hypothyroidism",
+      "label": "W+O",
+      "conditions": [
+        "Hyperthyroidism",
+        "Hypothyroidism"
+      ],
+      "questionCount": 16,
+      "familyCount": 16,
+      "oralCount": 6,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "assessment",
+          "status": "assessed-in-bank",
+          "writtenItems": 5
+        },
+        {
+          "id": "management",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "nursing",
+          "status": "assessed-in-bank",
+          "writtenItems": 4
+        },
+        {
+          "id": "emergencies",
+          "status": "assessed-in-bank",
+          "writtenItems": 6
+        },
+        {
+          "id": "teaching",
+          "status": "assessed-in-bank",
+          "writtenItems": 5
+        },
+        {
+          "id": "medication",
+          "status": "assessed-in-bank",
+          "writtenItems": 6
+        },
+        {
+          "id": "interpretation",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "procedure",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "comparison",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "evaluation",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        }
+      ],
+      "limits": [
+        "PDF4008 vs4013: antithyroid/radioiodine role",
+        "PDF4012 Table52-3 vs prose and PDF4011 Chart52-6: which thionamides inhibit T4-to-T3 conversion"
+      ]
+    },
+    {
+      "id": "p02",
+      "title": "Addison's disease",
+      "label": "W+O",
+      "conditions": [
+        "Addison disease"
+      ],
+      "questionCount": 8,
+      "familyCount": 8,
+      "oralCount": 3,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "assessment",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "management",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "nursing",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "emergencies",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "teaching",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "medication",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "interpretation",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "procedure",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "comparison",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "evaluation",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        }
+      ],
+      "limits": [
+        "Scope image absent",
+        "No verified numerical cortisol/ACTH intervals or full stimulation protocol",
+        "No universal crisis infusion or dose algorithm",
+        "No individualized stress multiplier or universal emergency injection route supplied"
+      ]
+    },
+    {
+      "id": "p03",
+      "title": "Cushing's syndrome",
+      "label": "W+O",
+      "conditions": [
+        "Cushing syndrome"
+      ],
+      "questionCount": 8,
+      "familyCount": 8,
+      "oralCount": 3,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "assessment",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "management",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "nursing",
+          "status": "assessed-in-bank",
+          "writtenItems": 4
+        },
+        {
+          "id": "emergencies",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "teaching",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "medication",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "interpretation",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "procedure",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "comparison",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "evaluation",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        }
+      ],
+      "limits": [
+        "Scope image absent",
+        "Glossary PDF3967 narrower than main-section etiology PDF4056",
+        "PDF4058 prints dexamethasone1mg or8mg and cortisol less than5mg/dL; protocol/cutoff unresolved and not endorsed",
+        "Complete inhibitor-drug profiles and universal treatment regimens unverified"
+      ]
+    },
+    {
+      "id": "p04",
+      "title": "Pheochromocytoma",
+      "label": "W+O",
+      "conditions": [
+        "Pheochromocytoma"
+      ],
+      "questionCount": 8,
+      "familyCount": 8,
+      "oralCount": 3,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "assessment",
+          "status": "assessed-in-bank",
+          "writtenItems": 4
+        },
+        {
+          "id": "management",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "nursing",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "emergencies",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "teaching",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "medication",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "interpretation",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "procedure",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "comparison",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "evaluation",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        }
+      ],
+      "limits": [
+        "Scope image absent",
+        "PDF4046 norepinephrine normal-range wording unclear",
+        "PDF4046 epinephrine conventional/SI pairs nonproportional; no recalculated conversion or ambiguous test question",
+        "PDF4048 nifedipine capsule wording recorded without independent self-administration instruction; no internal contradictory statement verified",
+        "Full clonidine/reference intervals/specimen storage/drug protocols not verified"
+      ]
+    },
+    {
+      "id": "p05",
+      "title": "Diabetes mellitus",
+      "label": "W+O",
+      "conditions": [
+        "Diabetes mellitus"
+      ],
+      "questionCount": 12,
+      "familyCount": 12,
+      "oralCount": 3,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "assessment",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "management",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "nursing",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "emergencies",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "teaching",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "medication",
+          "status": "assessed-in-bank",
+          "writtenItems": 4
+        },
+        {
+          "id": "interpretation",
+          "status": "assessed-in-bank",
+          "writtenItems": 4
+        },
+        {
+          "id": "procedure",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "comparison",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "evaluation",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        }
+      ],
+      "limits": [
+        "Scope image absent",
+        "Regular-insulin meal timing narrative3876 vs table3877",
+        "Long-acting table timing mapping unclear; preserve no-mix exception",
+        "Morning NPH adjustment labels differ narrative/table3882",
+        "HHS osmolality narrative3923 vs table3922 different units/cutoffs",
+        "DKA initial sequence and dextrose-fluid wording qualified3919-3921",
+        "Foot callus instructions and timed/random renal-albumin wording flagged",
+        "No universal individualized dose/infusion protocol supplied"
+      ]
+    },
+    {
+      "id": "p06",
+      "title": "Hyperparathyroidism and hypoparathyroidism",
+      "label": "O",
+      "conditions": [
+        "Hyperparathyroidism",
+        "Hypoparathyroidism"
+      ],
+      "questionCount": 0,
+      "familyCount": 0,
+      "oralCount": 6,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "assessment",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "management",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "nursing",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "emergencies",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "teaching",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "medication",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "interpretation",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "procedure",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "comparison",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "evaluation",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        }
+      ],
+      "limits": [
+        "Scope image absent",
+        "Hypercalcemic crisis numbers Ch52>13 vs Ch13>=17 with symptoms possible lower",
+        "Routine vs general acute fluid/diet and loop context differ",
+        "VitaminD/calcitriol wording4038 unclear; approval-status statement edition-specific",
+        "Carpopedal posture descriptions differ; Fig13-7 PDF865 versus source crossref13-6",
+        "No universal PTH normal range or patient-specific infusion/maintenance protocol verified"
+      ]
+    },
+    {
+      "id": "p07",
+      "title": "Syndrome of inappropriate antidiuretic hormone secretion (SIADH)",
+      "label": "O",
+      "conditions": [
+        "SIADH"
+      ],
+      "questionCount": 0,
+      "familyCount": 0,
+      "oralCount": 3,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "assessment",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "management",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "nursing",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "emergencies",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "teaching",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "medication",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "interpretation",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "procedure",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "comparison",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "evaluation",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        }
+      ],
+      "limits": [
+        "Scope image absent",
+        "Edema statements842/844 conflict",
+        "SIADH hypernatremia wording842 differs from main3985 definition",
+        "Normal ADH osmolality-stimulus wording840-841 vs3979 differs",
+        "Normal serum osmolality818 vs4118 differs",
+        "Correction numbers844(12mEq/day) vs5193(1.3mEq/hr) different time bases; not universal algorithm",
+        "Hypertonic-saline context844-845 and5193 qualified",
+        "No complete formal diagnostic exclusion or patient-specific treatment algorithm verified"
+      ]
+    },
+    {
+      "id": "p08",
+      "title": "Diabetes insipidus",
+      "label": "O",
+      "conditions": [
+        "Diabetes insipidus"
+      ],
+      "questionCount": 0,
+      "familyCount": 0,
+      "oralCount": 3,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "assessment",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "management",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "nursing",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "emergencies",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "teaching",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "medication",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "interpretation",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "procedure",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "comparison",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "evaluation",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        }
+      ],
+      "limits": [
+        "Scope image absent",
+        "Normal serum osmolality818 vs4118 differs",
+        "ADH osmolality stimulus840-841 vs3979 differs",
+        "Chlorpropamide/thiazide adverse-effect wording3984 ambiguous",
+        "Thiazide overlap3984-3985 prevents blanket renal-DI treatment-failure claim",
+        "Serum-osmolality parenthetical unit849 differs; no conversion attempted",
+        "Complete formal differential-test protocols, full drug profiles and patient-specific replacement regimens not verified"
+      ]
+    },
+    {
+      "id": "p09",
+      "title": "Multiple myeloma",
+      "label": "W+O",
+      "conditions": [
+        "Multiple myeloma"
+      ],
+      "questionCount": 8,
+      "familyCount": 8,
+      "oralCount": 3,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "assessment",
+          "status": "assessed-in-bank",
+          "writtenItems": 4
+        },
+        {
+          "id": "management",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "nursing",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "emergencies",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "teaching",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "medication",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "interpretation",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "procedure",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "comparison",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "evaluation",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        }
+      ],
+      "limits": [
+        "Scope image absent",
+        "Ixazomib formulation wording2690 unresolved",
+        "Duloxetine class wording2696 flagged without outside correction",
+        "VTE prophylaxis2689 versus2694 contextualized",
+        "Hypercalcemia cutoffs869-870 versus1120 differ",
+        "Dietary calcium restriction871 versus no restriction1120 conflicts",
+        "Fluid intake suggestions distinguished from urine output3L/day2693",
+        "Complete stage/diagnostic thresholds, full drug profiles and individualized treatment algorithms not verified"
+      ]
+    },
+    {
+      "id": "p10",
+      "title": "Breast cancer",
+      "label": "W+O",
+      "conditions": [
+        "Breast cancer"
+      ],
+      "questionCount": 8,
+      "familyCount": 8,
+      "oralCount": 3,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "assessment",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "management",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "nursing",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "emergencies",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "teaching",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "medication",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "interpretation",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "procedure",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "comparison",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "evaluation",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        }
+      ],
+      "limits": [
+        "Scope image absent",
+        "Fever pair4577 >40C [100.4F] inconsistent; not used as cutoff",
+        "ALND lifelong arm precaution/lifting wording4575-4576 versus recovery lifting4-6weeks4582 qualified",
+        "Showering4578 explicitly depends on surgeon, drains and reconstruction",
+        "Screening intervals4544 versus4545 differ; no universal current schedule selected",
+        "MRI general metal wording4546-4547 qualified by titanium clip4549 and metal-port expander4598",
+        "Smoking risk wording4559 internally differs",
+        "AI adrenal-production shorthand4592 qualified by peripheral-conversion explanation4593",
+        "Complete breast-specific TNM, biomarker cutoffs, drug profiles and individualized treatment protocols not verified"
+      ]
+    },
+    {
+      "id": "p11",
+      "title": "Colon cancer",
+      "label": "W+O",
+      "conditions": [
+        "Colorectal cancer"
+      ],
+      "questionCount": 8,
+      "familyCount": 8,
+      "oralCount": 3,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "assessment",
+          "status": "assessed-in-bank",
+          "writtenItems": 5
+        },
+        {
+          "id": "management",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "nursing",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "emergencies",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "teaching",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "medication",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "interpretation",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "procedure",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "comparison",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "evaluation",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        }
+      ],
+      "limits": [
+        "Scope image absent",
+        "CEA3273 versus3561 diagnostic certainty conflicts; no numeric reference interval verified",
+        "Capecitabine route/equivalence and MMR-P wording3566 unresolved",
+        "Oxaplatin3568 spelling crosschecked with oxaliplatin1044/1051",
+        "Neuropathy recovery3568 qualified by possible persistence1051",
+        "T4-sized3566 qualified by invasion-based stage chart3563",
+        "Diet/pouch and stage-specific surveillance context differences retained",
+        "Detailed appliance-change/irrigation/continent-pouch procedures only externally referenced; not invented",
+        "Complete colon-vs-rectal radiation rule, full drug profiles, individualized fluids and complete stoma-color ischemia algorithm not verified"
+      ]
+    },
+    {
+      "id": "p12",
+      "title": "Hodgkin lymphoma/Hodgkin's disease",
+      "label": "W+O",
+      "conditions": [
+        "Hodgkin lymphoma"
+      ],
+      "questionCount": 8,
+      "familyCount": 8,
+      "oralCount": 3,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "assessment",
+          "status": "assessed-in-bank",
+          "writtenItems": 6
+        },
+        {
+          "id": "management",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "nursing",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "emergencies",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "teaching",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "medication",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "interpretation",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "procedure",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "comparison",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "evaluation",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        }
+      ],
+      "limits": [
+        "Scope image absent",
+        "Full Hodgkin-specific stageI-IV boundaries, formalA/Bsuffixrules and bulky-disease measurements not verified",
+        "B symptoms>10percent weightloss given without timewindow or numerical fevercutoff in reviewed passage",
+        "Cause/EBV role remains uncertain per2669",
+        "Treatment/PET and therapyapproval wording retained as edition context",
+        "No complete biopsy protocol, ABVD dose/hold schedule or individual drug safety profile verified",
+        "Late-effect population latencies not converted into individualized surveillance schedule",
+        "No complete emergency oxygen/fluid/drug protocol supplied",
+        "Full stage-by-stage Hodgkin staging criteria were not verified; not assessed as settled facts."
+      ]
+    },
+    {
+      "id": "p13",
+      "title": "Leukemia",
+      "label": "W+O",
+      "conditions": [
+        "Leukemia"
+      ],
+      "questionCount": 8,
+      "familyCount": 8,
+      "oralCount": 3,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "assessment",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "management",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "nursing",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "emergencies",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "teaching",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "medication",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "interpretation",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "procedure",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "comparison",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "evaluation",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        }
+      ],
+      "limits": [
+        "Scope image absent",
+        "AML WBC leukostasis expression2625 unclear; not converted",
+        "CML phase wording2627-2628 and complete phase thresholds unresolved",
+        "CLL CMV antiviral name/comparison2636 unclear; not used as prescription",
+        "Complete drug, staging/response and individual emergency/transfusion protocols unverified"
+      ]
+    },
+    {
+      "id": "p14",
+      "title": "Pancreatic cancer",
+      "label": "O",
+      "conditions": [
+        "Pancreatic cancer"
+      ],
+      "questionCount": 0,
+      "familyCount": 0,
+      "oralCount": 3,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "assessment",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "management",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "nursing",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "emergencies",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "teaching",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "medication",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "interpretation",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "procedure",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "comparison",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "evaluation",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        }
+      ],
+      "limits": [
+        "Scope image absent",
+        "Pain trigger/posture wording3827 internally differs",
+        "Pylorus-preserving procedure expansion3833 unclear",
+        "Complete TNM, marker cutoffs, drug profiles, individualized drainage and emergency regimens unverified"
+      ]
+    },
+    {
+      "id": "p15",
+      "title": "Liver cancer",
+      "label": "O",
+      "conditions": [
+        "Liver cancer"
+      ],
+      "questionCount": 0,
+      "familyCount": 0,
+      "oralCount": 3,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "assessment",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "management",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "nursing",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "emergencies",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "teaching",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "medication",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "interpretation",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "procedure",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "comparison",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "evaluation",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        }
+      ],
+      "limits": [
+        "Scope image absent",
+        "Radiation TARE expansion3744 versus TACE3745 unclear",
+        "Complete staging, imaging diagnostic algorithm, drug profiles and device/emergency protocols unverified"
+      ]
+    },
+    {
+      "id": "p16",
+      "title": "Lung cancer",
+      "label": "O",
+      "conditions": [
+        "Lung cancer"
+      ],
+      "questionCount": 0,
+      "familyCount": 0,
+      "oralCount": 3,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "assessment",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "management",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "nursing",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "emergencies",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "teaching",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "medication",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "interpretation",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "procedure",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "comparison",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "evaluation",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        }
+      ],
+      "limits": [
+        "Scope image absent",
+        "Full lung TNM/SCLC stage criteria and complete targeted-drug safety profiles unverified",
+        "Symptom timing and operation-specific positioning qualified",
+        "Histologic percent presentation1736 not recombined",
+        "Complete oxygen, drainage and emergency algorithms unverified"
+      ]
+    },
+    {
+      "id": "p17",
+      "title": "HIV/AIDS",
+      "label": "W+O",
+      "conditions": [
+        "HIV/AIDS"
+      ],
+      "questionCount": 8,
+      "familyCount": 8,
+      "oralCount": 3,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "assessment",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "management",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "nursing",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "emergencies",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "teaching",
+          "status": "assessed-in-bank",
+          "writtenItems": 4
+        },
+        {
+          "id": "medication",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "interpretation",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "procedure",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "comparison",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "evaluation",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        }
+      ],
+      "limits": [
+        "Scope image absent",
+        "CD4 ranges2776/2778 differ",
+        "Marker prognostic rankings2782 differ",
+        "Prevention and nonlatex wording2766-2767 differ",
+        "Protease numerical step references2776/2783 differ",
+        "Incomplete differentiation sentence2780 qualified with table2781",
+        "Cryptococcal induction drug names2801 conflict",
+        "Detailed pediatric/percent staging, full drug safety/doses and individualized OI/PEP/PrEP algorithms unverified"
+      ]
+    },
+    {
+      "id": "p18",
+      "title": "Systemic lupus erythematosus",
+      "label": "W+O",
+      "conditions": [
+        "Systemic lupus erythematosus"
+      ],
+      "questionCount": 8,
+      "familyCount": 8,
+      "oralCount": 3,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "assessment",
+          "status": "assessed-in-bank",
+          "writtenItems": 4
+        },
+        {
+          "id": "management",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "nursing",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "emergencies",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "teaching",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "medication",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "interpretation",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "procedure",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "comparison",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "evaluation",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        }
+      ],
+      "limits": [
+        "Scope image absent",
+        "ANA specificity wording2931 differs from positive-healthy/other-disease table2904",
+        "Complete nephritis criteria, antibody cutoffs, biopsy care, full drug profiles and individual emergency regimens unverified"
+      ]
+    },
+    {
+      "id": "p19",
+      "title": "Idiopathic thrombocytopenic purpura/immune thrombocytopenia (ITP)",
+      "label": "O",
+      "conditions": [
+        "Immune thrombocytopenia"
+      ],
+      "questionCount": 0,
+      "familyCount": 0,
+      "oralCount": 3,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "assessment",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "management",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "nursing",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "emergencies",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "teaching",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "medication",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "interpretation",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "procedure",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "comparison",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "evaluation",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        }
+      ],
+      "limits": [
+        "Scope image absent",
+        "Different count thresholds retain bleeding/clinical context",
+        "Broad injection-avoidance2565 qualified with prescribed IVIG/romiplostim2563-2564",
+        "TPO-agent duration2564 variable",
+        "Complete exclusion criteria/drug profiles/procedure and emergency algorithms unverified"
+      ]
+    },
+    {
+      "id": "p20",
+      "title": "Chronic obstructive pulmonary disease (COPD)",
+      "label": "W+O",
+      "conditions": [
+        "COPD"
+      ],
+      "questionCount": 8,
+      "familyCount": 8,
+      "oralCount": 3,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "assessment",
+          "status": "assessed-in-bank",
+          "writtenItems": 4
+        },
+        {
+          "id": "management",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "nursing",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "emergencies",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "teaching",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "medication",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "interpretation",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "procedure",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "comparison",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "evaluation",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        }
+      ],
+      "limits": [
+        "Scope image absent",
+        "GOLD gradeII/I overlap80percent and gradeIII operator1789 unclear",
+        "Oxygen1795-1797 context retained; no universal flow or outside saturation range substituted",
+        "Complete drug profiles, diagnostic reversibility cutoffs, individual antibiotic/ventilation/procedure algorithms unverified"
+      ]
+    },
+    {
+      "id": "p21",
+      "title": "Bronchial asthma",
+      "label": "W+O",
+      "conditions": [
+        "Bronchial asthma"
+      ],
+      "questionCount": 8,
+      "familyCount": 8,
+      "oralCount": 3,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "assessment",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "management",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "nursing",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "emergencies",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "teaching",
+          "status": "assessed-in-bank",
+          "writtenItems": 4
+        },
+        {
+          "id": "medication",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "interpretation",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "procedure",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "comparison",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "evaluation",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        }
+      ],
+      "limits": [
+        "Scope image absent",
+        "Actionplan1832 red<50percent/yellow50-79 conflicts with prose1833-1834 red<60/yellow60-80",
+        "Reversibility1819 qualified by remodeling1820-1821",
+        "pMDI/nebulization wording1838 unclear",
+        "Complete diagnostic thresholds, full drug profiles and individualized emergency/ventilation regimens unverified"
+      ]
+    },
+    {
+      "id": "p22",
+      "title": "Acute respiratory distress syndrome (ARDS)",
+      "label": "W+O",
+      "conditions": [
+        "ARDS"
+      ],
+      "questionCount": 8,
+      "familyCount": 8,
+      "oralCount": 3,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "assessment",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "management",
+          "status": "assessed-in-bank",
+          "writtenItems": 4
+        },
+        {
+          "id": "nursing",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "emergencies",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "teaching",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "medication",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "interpretation",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "procedure",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "comparison",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "evaluation",
+          "status": "assessed-in-bank",
+          "writtenItems": 4
+        }
+      ],
+      "limits": [
+        "Scope image absent",
+        "Refractory-hypoxemia/PEEP wording1705 versus improves1708 differs",
+        "Oxygen saturation1708>90 versusgeneralvent1491-1492>92 differs",
+        "Complete formal severity criteria, drug profiles, individualized ventilation/fluid/prone/emergency algorithms unverified"
+      ]
+    },
+    {
+      "id": "p23",
+      "title": "Emphysema",
+      "label": "W+O",
+      "conditions": [
+        "Emphysema"
+      ],
+      "questionCount": 8,
+      "familyCount": 8,
+      "oralCount": 3,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "assessed-in-bank",
+          "writtenItems": 5
+        },
+        {
+          "id": "assessment",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "management",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "nursing",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "emergencies",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "teaching",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "medication",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "interpretation",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "procedure",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "comparison",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "evaluation",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        }
+      ],
+      "limits": [
+        "Scope image absent",
+        "Inherited COPD grade notation/oxygen-context qualifications retained",
+        "Complete emphysema-specific diagnostic thresholds, drug profiles and individualized oxygen/surgery/emergency protocols unverified"
+      ]
+    },
+    {
+      "id": "p24",
+      "title": "Pulmonary embolism",
+      "label": "W+O",
+      "conditions": [
+        "Pulmonary embolism"
+      ],
+      "questionCount": 8,
+      "familyCount": 8,
+      "oralCount": 3,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "assessment",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "management",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "nursing",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "emergencies",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "teaching",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "medication",
+          "status": "assessed-in-bank",
+          "writtenItems": 5
+        },
+        {
+          "id": "interpretation",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "procedure",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "comparison",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "evaluation",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        }
+      ],
+      "limits": [
+        "Scope image absent",
+        "Age risks1718/2352 differ",
+        "VQ terminology1721/1430 differs",
+        "Fondaparinux oralgroup1723 versusSC2360-2361",
+        "UFH alwaysIV2362 qualified byroutes2357",
+        "IVCfilter1725 broad statements unresolved",
+        "Unclear kabikinase1724 generic pairing not corrected externally",
+        "Antidote status edition-specific; full drug/diagnostic/procedural/emergency algorithms unverified"
+      ]
+    },
+    {
+      "id": "p25",
+      "title": "Pleural effusion",
+      "label": "W+O",
+      "conditions": [
+        "Pleural effusion"
+      ],
+      "questionCount": 8,
+      "familyCount": 8,
+      "oralCount": 3,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "assessment",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "management",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "nursing",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "emergencies",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "teaching",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "medication",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "interpretation",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "procedure",
+          "status": "assessed-in-bank",
+          "writtenItems": 4
+        },
+        {
+          "id": "comparison",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "evaluation",
+          "status": "assessed-in-bank",
+          "writtenItems": 4
+        }
+      ],
+      "limits": [
+        "Scope image absent",
+        "Normalpleuralfluid1697 5-15mL vs1524 <=20mL differs",
+        "Full fluid ratios/cutoffs, thoracentesis protocols, drainage limits and sclerosant profiles unverified; procedure checklist externally referenced"
+      ]
+    },
+    {
+      "id": "p26",
+      "title": "Chronic bronchitis",
+      "label": "W+O",
+      "conditions": [
+        "Chronic bronchitis"
+      ],
+      "questionCount": 8,
+      "familyCount": 8,
+      "oralCount": 3,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "assessment",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "management",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "nursing",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "emergencies",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "teaching",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "medication",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "interpretation",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "procedure",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "comparison",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "evaluation",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        }
+      ],
+      "limits": [
+        "Scope image absent",
+        "Inherited COPD grade/oxygen qualifications retained",
+        "Complete drug profiles, numeric diagnostic cutoffs and individual procedure/emergency algorithms unverified"
+      ]
+    },
+    {
+      "id": "p27",
+      "title": "Pneumothorax",
+      "label": "W+O",
+      "conditions": [
+        "Pneumothorax"
+      ],
+      "questionCount": 8,
+      "familyCount": 8,
+      "oralCount": 3,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "assessment",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "management",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "nursing",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "emergencies",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "teaching",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "medication",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "interpretation",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "procedure",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "comparison",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "evaluation",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        }
+      ],
+      "limits": [
+        "Scope image absent",
+        "Suction1763 mmHg versus1528 cmH2O differs",
+        "Needle/dressing descriptions edition-specific and incomplete as protocols",
+        "Complete diagnostic size cutoffs/drug profiles/procedure/home activity/emergency protocols unverified"
+      ]
+    },
+    {
+      "id": "p28",
+      "title": "Pneumonia",
+      "label": "W+O",
+      "conditions": [
+        "Pneumonia"
+      ],
+      "questionCount": 8,
+      "familyCount": 8,
+      "oralCount": 3,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "assessment",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "management",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "nursing",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "emergencies",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "teaching",
+          "status": "assessed-in-bank",
+          "writtenItems": 5
+        },
+        {
+          "id": "medication",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "interpretation",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "procedure",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "comparison",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "evaluation",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        }
+      ],
+      "limits": [
+        "Scope image absent",
+        "CAP/HAP48hboundary overlap1649",
+        "HCAP/vaccine/regimen status edition-specific",
+        "Vancomycin-only1653 differs from1662/1665 alternatives",
+        "Complete severity algorithms/drug profiles/procedure and emergency regimens unverified"
+      ]
+    },
+    {
+      "id": "p29",
+      "title": "Rib fracture",
+      "label": "W+O",
+      "conditions": [
+        "Rib fracture"
+      ],
+      "questionCount": 8,
+      "familyCount": 8,
+      "oralCount": 3,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "assessment",
+          "status": "assessed-in-bank",
+          "writtenItems": 4
+        },
+        {
+          "id": "management",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "nursing",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "emergencies",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "teaching",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "medication",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "interpretation",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "procedure",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "comparison",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "evaluation",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        }
+      ],
+      "limits": [
+        "Scope image absent",
+        "Sedation/pain wording1753 qualified by respiratory monitoring",
+        "Binder/surgery/timeline source context retained",
+        "Complete drug profiles/procedure/discharge activity protocols unverified"
+      ]
+    },
+    {
+      "id": "p30",
+      "title": "Obstructive sleep apnea",
+      "label": "W",
+      "conditions": [
+        "Obstructive sleep apnea"
+      ],
+      "questionCount": 8,
+      "familyCount": 8,
+      "oralCount": 0,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "assessment",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "management",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "nursing",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "emergencies",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "teaching",
+          "status": "assessed-in-bank",
+          "writtenItems": 4
+        },
+        {
+          "id": "medication",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "interpretation",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "procedure",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "comparison",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "evaluation",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        }
+      ],
+      "limits": [
+        "No full severity staging, drug safety monographs, pressure titration or emergency protocol verified"
+      ]
+    },
+    {
+      "id": "p31",
+      "title": "Empyema",
+      "label": "O",
+      "conditions": [
+        "Empyema"
+      ],
+      "questionCount": 0,
+      "familyCount": 0,
+      "oralCount": 3,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "assessment",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "management",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "nursing",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "emergencies",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "teaching",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "medication",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "interpretation",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "procedure",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "comparison",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "evaluation",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        }
+      ],
+      "limits": [
+        "No complete thoracentesis checklist, specific antibiotic/intrapleural regimen or home clamping/irrigation procedure verified; suction-unit discrepancy recorded"
+      ]
+    },
+    {
+      "id": "p32",
+      "title": "Cystic fibrosis",
+      "label": "O",
+      "conditions": [
+        "Cystic fibrosis"
+      ],
+      "questionCount": 0,
+      "familyCount": 0,
+      "oralCount": 3,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "assessment",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "management",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "nursing",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "emergencies",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "teaching",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "medication",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "interpretation",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "procedure",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "comparison",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "evaluation",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        }
+      ],
+      "limits": [
+        "No sweat-chloride threshold, full drug safety or device/emergency protocol verified; ibuprofen age discrepancy preserved"
+      ]
+    },
+    {
+      "id": "p33",
+      "title": "Hypervolemia and hypovolemia",
+      "label": "W+O",
+      "conditions": [
+        "Hypervolemia",
+        "Hypovolemia"
+      ],
+      "questionCount": 12,
+      "familyCount": 12,
+      "oralCount": 6,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "assessment",
+          "status": "assessed-in-bank",
+          "writtenItems": 4
+        },
+        {
+          "id": "management",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "nursing",
+          "status": "assessed-in-bank",
+          "writtenItems": 5
+        },
+        {
+          "id": "emergencies",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "teaching",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "medication",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "interpretation",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "procedure",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "comparison",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "evaluation",
+          "status": "assessed-in-bank",
+          "writtenItems": 4
+        }
+      ],
+      "limits": [
+        "Complete infusion/diuretic/shock protocols unverified; dehydration and sodium/edema wording flagged"
+      ]
+    },
+    {
+      "id": "p34",
+      "title": "Hypernatremia and hyponatremia",
+      "label": "W+O",
+      "conditions": [
+        "Hypernatremia",
+        "Hyponatremia"
+      ],
+      "questionCount": 12,
+      "familyCount": 12,
+      "oralCount": 6,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "assessment",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "management",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "nursing",
+          "status": "assessed-in-bank",
+          "writtenItems": 4
+        },
+        {
+          "id": "emergencies",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "teaching",
+          "status": "assessed-in-bank",
+          "writtenItems": 4
+        },
+        {
+          "id": "medication",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "interpretation",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "procedure",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "comparison",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "evaluation",
+          "status": "assessed-in-bank",
+          "writtenItems": 4
+        }
+      ],
+      "limits": [
+        "Full severe-symptom/drug protocols unverified; SIADH, edema, thirst and correction wording preserved"
+      ]
+    },
+    {
+      "id": "p35",
+      "title": "Hyperkalemia and hypokalemia",
+      "label": "W+O",
+      "conditions": [
+        "Hyperkalemia",
+        "Hypokalemia"
+      ],
+      "questionCount": 12,
+      "familyCount": 12,
+      "oralCount": 6,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "assessment",
+          "status": "assessed-in-bank",
+          "writtenItems": 4
+        },
+        {
+          "id": "management",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "nursing",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "emergencies",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "teaching",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "medication",
+          "status": "assessed-in-bank",
+          "writtenItems": 4
+        },
+        {
+          "id": "interpretation",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "procedure",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "comparison",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "evaluation",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        }
+      ],
+      "limits": [
+        "Full infusion/drug protocols unverified; hyperkalemia threshold and calcium preparation wording flagged"
+      ]
+    },
+    {
+      "id": "p36",
+      "title": "Hypercalcemia and hypocalcemia",
+      "label": "W+O",
+      "conditions": [
+        "Hypercalcemia",
+        "Hypocalcemia"
+      ],
+      "questionCount": 12,
+      "familyCount": 12,
+      "oralCount": 6,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "assessment",
+          "status": "assessed-in-bank",
+          "writtenItems": 4
+        },
+        {
+          "id": "management",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "nursing",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "emergencies",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "teaching",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "medication",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "interpretation",
+          "status": "assessed-in-bank",
+          "writtenItems": 4
+        },
+        {
+          "id": "procedure",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "comparison",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "evaluation",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        }
+      ],
+      "limits": [
+        "Table/prose calcium thresholds conflict; full dosing and product calculation unverified; immobility and magnesium wording flagged"
+      ]
+    },
+    {
+      "id": "p37",
+      "title": "Hyperphosphatemia and hypophosphatemia",
+      "label": "O",
+      "conditions": [
+        "Hyperphosphatemia",
+        "Hypophosphatemia"
+      ],
+      "questionCount": 0,
+      "familyCount": 0,
+      "oralCount": 6,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "assessment",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "management",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "nursing",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "emergencies",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "teaching",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "medication",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "interpretation",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "procedure",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "comparison",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "evaluation",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        }
+      ],
+      "limits": [
+        "Potassium/phosphorus wording, calcium-magnesium/product unit and vitaminD/binder ambiguity flagged; full drug protocols unverified"
+      ]
+    },
+    {
+      "id": "p38",
+      "title": "Acid–base balance",
+      "label": "W",
+      "conditions": [
+        "Acid-base balance"
+      ],
+      "questionCount": 7,
+      "familyCount": 7,
+      "oralCount": 0,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        },
+        {
+          "id": "assessment",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "management",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "nursing",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "emergencies",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "teaching",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "medication",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "interpretation",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "procedure",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "comparison",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "evaluation",
+          "status": "assessed-in-bank",
+          "writtenItems": 3
+        }
+      ],
+      "limits": [
+        "PaCO2/anion-gap/normal-pH compensation differences and respiratory wording preserved; full treatment protocols unverified"
+      ]
+    },
+    {
+      "id": "p39",
+      "title": "Arterial blood gas (ABG) analysis",
+      "label": "W",
+      "conditions": [
+        "ABG analysis"
+      ],
+      "questionCount": 8,
+      "familyCount": 8,
+      "oralCount": 0,
+      "objectives": [
+        {
+          "id": "mechanism",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "assessment",
+          "status": "assessed-in-bank",
+          "writtenItems": 2
+        },
+        {
+          "id": "management",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "nursing",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "emergencies",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "teaching",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "medication",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "interpretation",
+          "status": "assessed-in-bank",
+          "writtenItems": 6
+        },
+        {
+          "id": "procedure",
+          "status": "assessed-in-bank",
+          "writtenItems": 1
+        },
+        {
+          "id": "comparison",
+          "status": "not-yet-assessed-in-written-bank",
+          "writtenItems": 0
+        },
+        {
+          "id": "evaluation",
+          "status": "assessed-in-bank",
+          "writtenItems": 4
+        }
+      ],
+      "limits": [
+        "Full sampling checklist and individualized emergency prescriptions unverified; five constructed worked examples verified"
+      ]
+    }
+  ]
+}
