@@ -1,49 +1,62 @@
 # Wardnotes
 
-A personal medical-surgical nursing study desk: detailed source-cited notes, topic-specific and mixed exams, meaningful retakes, and oral appraisal practice.
+A personal medical-surgical nursing study desk, with source-cited teaching, varied examinations, oral appraisal and an error notebook.
 
-## Included
+## Included in v2
 
-- 39 study parts covering 46 conditions.
-- 259 reviewed written questions in six response formats: single best answer, multiple response, guided written explanation, ordering, matching and numerical calculation.
-- 129 oral appraisal prompts with models, essential-point checklists and follow-ups.
-- Unseen-family selection, explicit reuse, difficulty/topic choices, linked cases, optional timing, flag/review, autosave/resume and detailed every-option rationales.
-- Versioned attempt snapshots, unseen-versus-reused performance, local backup/import and separate printable student questions and rationale keys.
-- Responsive, keyboard-usable interfaces and a visible coverage/source-limit report.
+- 39 study parts, 46 conditions and 308 measurable objectives.
+- 343 written items in six response formats; 267 families, 76 additional within-family items and 9 linked progressive cases.
+- 149 oral sets with concise models, fuller explanations, saved essential-point rubrics and examiner follow-ups.
+- Topic and individual-condition selection, difficulty, optional timing, exposure-aware retakes and explicit reuse.
+- First-response scoring, separate corrections, optional confidence, an original-mistake notebook and a review queue.
+- Stable teaching-section links, bookmarks, separate printable questions and keys, and validated progress backup/import.
 
-Retakes use a finite reviewed bank; they do not invent clinical questions live or promise unlimited novelty. Related clinical concepts intentionally recur. The builder shows available unused families and any shortening/reuse before starting.
+The bank is finite. A new item in an encountered family is related practice, not previously unseen knowledge. Clinical source-review records are educational authoring records, not independent clinical or psychometric validation. The coverage report retains source gaps and unassessed objectives.
 
-## Run
+## Open and run
 
-Requires Node.js 22+. There are no external packages to install.
+Private hosted Site: https://wardnotes-nursing-reviewer-lenard.congenialmixer2.chatgpt.site/
+
+The hosted gate requires the owner's ChatGPT sign-in. The application requires no GitHub login, paid API or runtime AI service. Hosting identity does not synchronize progress.
+
+Requires Node.js 22+. No external packages are needed.
 
 ```sh
 npm start
-```
-
-Open the printed Local URL. The site must be served over HTTP(S), not opened as a local HTML file.
-
-```sh
 npm test
 npm run validate
 ```
 
-The deployable site is the entire `dist/` directory. See [deployment instructions](docs/DEPLOYMENT.md) and [architecture](docs/ARCHITECTURE.md).
+Open the printed Local URL. Serve the app over HTTP(S); double-clicking index.html is unsupported. The complete deployable app is dist/.
 
-## Clinical grounding
+## Scores that preserve the evidence
 
-The only clinical authority is the uploaded Brunner & Suddarth's Textbook of Medical-Surgical Nursing, 14th edition (2018). All teaching/questions are original paraphrases. Citations are one-based PDF page positions in the 6,112-page upload, not printed pagination. Relevant passages were reviewed; the entire textbook was not read.
+Practice freezes the first response when feedback is requested, including all steps of a linked case before revealing any model. Later corrections remain visible but do not replace the score. Exam responses can be revised until final submission; answers remain hidden beforehand. Deadlines apply on every screen and after reload/resume. Finalization is idempotent.
 
-Source disagreements, missing scope-image cross-check and unverified drug/procedure details remain visible. Full stage-by-stage Hodgkin criteria were not verified and are not tested as settled facts. See the in-app Source guide, [coverage blueprint](docs/COVERAGE_BLUEPRINT.md), [actual coverage](docs/COVERAGE_REPORT.json) and [source audit](dist/data/audit.json). Clinical source-review records are not an independent professional or psychometric validation.
+Single choice, multiple response, matching and ordering use exact-response scoring without negative marks. Numeric tolerance is item-specific. Written/oral rubrics are guided self-assessment outside automatic scoring. There is no official pass mark, automated speech grading, mastery diagnosis or guaranteed examination result.
 
-The original textbook, source PDFs, research intermediates, personal progress and credentials are excluded from Git and deployment. Existing source PDFs are not offered as downloads.
+## Migration and local data
 
-## Progress and assessment
+V2 reads the prior wardnotes.progress.v1 record when no v2 record exists, then saves separately under wardnotes.progress.v2. The original browser record remains untouched. Historical item versions and reported scores remain visible. Missing legacy first-response evidence is labelled unavailable and excluded from new unaided-performance summaries; it is never reconstructed.
 
-Progress is saved in this browser/device, not synchronized across devices. Export a backup from My progress before clearing browser data or moving to another origin. Import validates the backup and asks before replacing the current local record. Browser-storage failure is shown rather than silently reported as saved.
+An origin-scoped Web Lock allows one editing tab; other tabs can read and can claim editing after the first closes. Revision checks also reject stale saves. Editing requires a modern browser with Web Locks on HTTPS or loopback. Backups validate content and data shapes before a confirmed replacement. Invalid records are surfaced without silently replacing them with empty progress.
 
-Automatic questions earn one point for a complete correct response, without negative marks; numeric tolerance is item-specific. Short answers and oral prompts use guided self-assessment outside the automatic score. There is no official pass mark, automatic speech grading, claimed mastery diagnosis or guaranteed examination result. This personal study app is not a secured proctored exam system.
+Progress stays in this browser/device and origin. Export before clearing data, switching domains or moving devices. The error notebook preserves original mistakes; review scheduling never changes an examination score.
 
-## Repository status
+## Clinical authority and privacy
 
-Implementation is prepared on a feature branch of the private repository. Public hosting, repository visibility changes and merging into the default branch require the owner's approval. A hosting preview's audience is separate from repository visibility.
+Only the uploaded Brunner & Suddarth's Textbook of Medical-Surgical Nursing, 14th edition (2018), is used clinically. Citations use one-based positions in the 6,112-page PDF, not printed pagination. Content and scenarios are original paraphrases. Relevant passages and necessary tables were checked; the entire textbook was not read. Source disagreements, unavailable drug/procedure details, missing scope-image cross-check and incomplete full Hodgkin staging remain explicit.
+
+Textbook files, source PDFs, research extracts/images, personal progress and credentials are excluded from Git and deployment. This personal study app delivers answers to the browser and is not a secured proctored examination system.
+
+## Reports and maintenance
+
+- docs/COVERAGE_REPORT.json: actual objective/mode coverage and source limits.
+- docs/ITEM_REVIEW_REPORT.json: dispositions and source-review records.
+- docs/UPGRADE_BEFORE_AFTER.json: actual growth from v1.
+- docs/TEST_REPORT.md and docs/VALIDATION.json: software checks and verification limits.
+- docs/ARCHITECTURE.md and docs/DEPLOYMENT.md: implementation, storage and hosting.
+
+Canonical content is the validated JSON in dist/data. scripts/upgrade-content.mjs integrates separately reviewed authoring inputs; it is not required to run the app. The older Python scripts are historical v1 authoring helpers, dependent on the private source workspace; do not run them against the v2 bank.
+
+Changes remain on a feature branch and draft PR. Public release, visibility changes and default-branch merge require explicit owner approval.

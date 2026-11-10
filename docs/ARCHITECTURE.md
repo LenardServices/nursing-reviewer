@@ -1,32 +1,26 @@
-# Wardnotes architecture
+# Architecture
 
-The application is a buildless, dependency-free static website. `dist/` is the complete deployable app; a Node.js 22+ development server is provided. It needs no runtime AI service, database server, account or paid API.
+Wardnotes remains a buildless static app with no runtime dependencies, database or AI generation. dist/ is the complete deployable site.
 
-## Modules and content
+- app.mjs: routing, study/exam/oral/notebook interfaces, safe text rendering, backup/print and browser edit ownership.
+- engine.mjs: stable-ID grading, seeded family/case selection, exposure tracking and structural question validation.
+- learning.mjs: schema migration, revision-checked persistence, immutable pre-feedback evidence, deadlines/finalization, error records, review scheduling and oral histories.
+- data/: teaching, written and oral items, measurable objectives, actual coverage and item/source audits.
 
-- `dist/app.mjs`: routing, accessible response controls, study rendering, assessment setup, results, oral rehearsal and print views. All source/response strings are HTML-escaped before rendering. No untrusted HTML is evaluated.
-- `dist/engine.mjs`: selection, stable-ID shuffling, grading, progress serialization, schema validation and summaries. The module has no DOM dependency and can be tested directly.
-- `dist/data/topics.json`: all 39 topic parts, 46 condition identities, study sections, source map and source limits.
-- `dist/data/questions.json`: reviewed written assessment items, stable family IDs, versions, supported answers, every-option rationale and PDF citations.
-- `dist/data/oral.json`: guided oral prompts, models, checklists and follow-ups.
-- `dist/data/coverage.json` and `audit.json`: actual bank availability, learning objectives and source-review limits.
+## Evidence and history
 
-## Retakes
+Question snapshots retain original versions. Practice feedback captures the first response and confidence before models are exposed; a linked case captures all steps together. Subsequent responses are corrections. Exam evidence is the final response before submission. Legacy scores remain historically reported; absent first-response data are unavailable, not inferred.
 
-Question selection uses source-reviewed items, not runtime clinical generation. Unseen-family mode excludes previously encountered families. Reuse is explicit. With reuse permitted, unseen families take priority, followed by least-used/least-recent families. The weak-area option prioritizes prior incorrect decisions within the same exposure tier. Selection balances available selected topics. Cases are atomic and retain step order; option shuffling never changes stable answer IDs. Finite pools and shortened sessions are disclosed before starting.
+Selection distinguishes objective, family and item identity. Unseen mode excludes encountered families. Variant mode requires an encountered family and an unseen individual item. Weak mode prioritizes actual missed objectives and prefers less-exposed variants. One family appears at most once within a session, and linked cases remain whole and ordered. The interface gates later case steps until earlier responses exist and delays feedback until all case responses exist.
 
-## Scoring and records
+## Persistence and concurrency
 
-Single choice, multiple response, matching and ordering use exact-response scoring without negative marks. Numerical calculations use item-specific units and tolerance. Short answers and oral models use guided self-assessment and are not included in automatic scores. No school pass mark, psychometric validation or automatic mastery claim is made.
+The v1 localStorage record is a read-only migration source. V2 uses a separate key and retains original snapshots. A lifetime Web Lock permits one editing tab per origin; read-only tabs can inspect the same data. Revision comparison rejects stale commits. No cloud sync is claimed. Storage/import errors are visible and do not trigger a blank-record overwrite. Backup inputs validate ID syntax, response shapes, rubrics and schedules before replacement.
 
-Each attempt saves the exact question versions and displayed answers as snapshots. Results separate previously unseen from reused question performance. A family is marked encountered when its question is displayed, not merely when selected. Local progress uses browser storage, with explicit save-failure messages and validated JSON export/import. Import replaces local progress after user confirmation. History remains associated with the saved content version. This is device-local storage, not cross-device synchronization.
+Review records reference immutable attempt/item snapshots. Self-reported review intervals are transparent: mistakes start due in 1 day; Again resets to 1 day; a first Understood schedules 3 days, later intervals double to a 30-day cap. Objective evidence is labelled limited below 3 scored responses or 2 families, and older after 14 days. These display rules are not validated mastery thresholds.
 
-## Source boundaries
+## Content boundaries
 
-All clinical content is original paraphrase grounded in the uploaded 2018 textbook. The original PDF and earlier source PDFs are excluded from the repository. Source contradictions are retained. Full Hodgkin stage-by-stage criteria and other unavailable drug/procedure details remain gaps; inclusion of a core review does not imply complete verification. A written objective can remain unassessed even when teaching content exists.
+Original paraphrases cite one-based PDF pages from the uploaded 2018 textbook. Required W/O modes are tracked independently for specific condition objectives. Source verification, teaching presence, assessment presence and learner evidence remain separate. Retained disputes and incomplete Hodgkin staging are visible. No unchecked live clinical generation is available.
 
-This is a personal study tool. Answers are delivered to the browser and are not secured as a proctored high-stakes examination. It does not claim automated speech scoring or reliable automatic free-text grading.
-
-## Authoring and validation
-
-Authoring scripts in `scripts/*.py` read private source-workspace files outside this repository; they are not required to run the delivered app. The committed JSON bank is the deployable source. Source extraction, research intermediates, textbook files, credentials, progress backups and screenshots remain excluded. `npm run validate` checks schema, classification/condition availability and restricted file types. `npm test` checks selection, cases, stable answers, grading, backup behavior and version snapshots.
+Historical authoring helpers are separate from the runnable app. The validator works without Git using the committed baseline manifest, so an extracted source bundle can run its checks. Source and deploy checks exclude restricted files and potential embedded secrets. This is a personal educational tool, not a secured high-stakes assessment service.

@@ -1,12 +1,12 @@
-export const APP_VERSION='1.0.0';
-export const STORAGE_KEY='wardnotes.progress.v1';
+export const APP_VERSION='2.0.0';
+export const STORAGE_KEY='wardnotes.progress.v2';
 export function seeded(seed){let s=2166136261;for(const c of String(seed))s=Math.imul(s^c.charCodeAt(0),16777619);return()=>{s+=0x6D2B79F5;let t=Math.imul(s^s>>>15,s|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296;};}
 export function shuffle(array,rng=Math.random){const a=[...array];for(let i=a.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
-export function freshProgress(){return{schema:1,families:{},questions:{},attempts:[],active:null,oral:[],bookmarks:[]};}
+export function freshProgress(){return{schema:2,revision:0,families:{},questions:{},objectives:{},attempts:[],active:null,oral:[],bookmarks:[],reviewNotes:{},reviews:{},rubrics:{}};}
 export function readProgress(storage){try{const raw=storage.getItem(STORAGE_KEY);return raw?validateBackup(JSON.parse(raw)):freshProgress();}catch{return freshProgress();}}
 export function saveProgress(storage,p){storage.setItem(STORAGE_KEY,JSON.stringify(p));}
 export function validateBackup(p){
- if(!p||p.schema!==1||!Array.isArray(p.attempts)||!p.families||!p.questions)throw Error('This is not a compatible Wardnotes progress backup.');
+ if(!p||![1,2].includes(p.schema)||!Array.isArray(p.attempts)||!p.families||!p.questions)throw Error('This is not a compatible Wardnotes progress backup.');
  if(p.attempts.length>10000||!Array.isArray(p.oral)||!Array.isArray(p.bookmarks))throw Error('The backup structure is invalid.');
  for(const map of [p.families,p.questions])for(const [k,v]of Object.entries(map)){if(['__proto__','constructor','prototype'].includes(k)||!Number.isFinite(v.count)||v.count<0||!Number.isFinite(v.lastSeen))throw Error('Invalid exposure record.');}
  for(const a of [...p.attempts,...(p.active?[p.active]:[])]){
@@ -33,16 +33,18 @@ export function poolInfo(bank,topicIds,progress,difficulty='all'){
 }
 export function selectQuestions(bank,config,progress,seed){
  const rng=seeded(seed),ids=config.topicIds,desired=Math.max(1,Math.min(200,Number(config.count)||10));
- const eligible=bank.filter(q=>ids.includes(q.topicId)&&(config.difficulty==='all'||!config.difficulty||q.difficulty===config.difficulty));
+ const eligible=bank.filter(q=>ids.includes(q.topicId)&&(config.difficulty==='all'||!config.difficulty||q.difficulty===config.difficulty)&&(!config.format||config.format==='all'||(config.format==='case'?q.caseId:q.type===config.format))&&(!config.conditions?.length||config.conditions.includes(q.condition))&&(!config.objectiveIds?.length||q.objectiveIds.some(id=>config.objectiveIds.includes(id)))&&(!config.questionIds?.length||config.questionIds.includes(q.id)));
  // Cases are atomic units; select a single variant per family, preserving case steps.
  const units=new Map();for(const q of eligible){const key=q.caseId||q.familyId;if(!units.has(key))units.set(key,[]);units.get(key).push(q);}
  const candidates=[];
  for(const [key,list]of units){const isCase=list.some(q=>q.caseId);if(isCase){const all=bank.filter(q=>q.caseId===key);if(all.length!==list.length)continue;}
-  const group=isCase?[...list].sort((a,b)=>a.caseStep-b.caseStep):[shuffle(list,rng)[0]];
+  const choices=shuffle(list,rng).sort((a,b)=>(progress.questions[a.id]?.count||0)-(progress.questions[b.id]?.count||0));
+  const group=isCase?[...list].sort((a,b)=>a.caseStep-b.caseStep):[choices[0]];
   const exposure=Math.max(...group.map(q=>progress.families[q.familyId]?.count||0));
   const last=Math.max(...group.map(q=>progress.families[q.familyId]?.lastSeen||0));
   if(config.selection==='unseen'&&exposure)continue;
-  const weak=group.some(q=>progress.attempts.some(a=>a.items.some(i=>i.id===q.id&&grade(i,a.responses[i.id]).correct===false)));
+  if(config.selection==='variant'&&(!group.every(q=>progress.families[q.familyId]?.count)||group.some(q=>progress.questions[q.id]?.count)))continue;
+  const weak=group.some(q=>progress.attempts.some(a=>a.scoringVersion===2&&a.items.some(i=>(i.familyId===q.familyId||i.objectiveIds.some(id=>q.objectiveIds.includes(id)))&&grade(i,Object.hasOwn(a.firstResponses||{},i.id)?a.firstResponses[i.id]:a.responses[i.id]).correct===false)));
   candidates.push({group,exposure,last,tie:rng(),weak});
  }
  candidates.sort((a,b)=>(config.selection==='weak'?Number(b.weak)-Number(a.weak):0)||a.exposure-b.exposure||a.last-b.last||a.tie-b.tie);
@@ -50,15 +52,16 @@ export function selectQuestions(bank,config,progress,seed){
  while(chosen.length<desired){const fit=candidates.filter(c=>c.group.length<=desired-chosen.length&&!c.group.some(q=>usedFamilies.has(q.familyId)));
   if(!fit.length)break;
   // Prefer coverage of the least-represented selected topic within the unseen tier.
-  const tier=Math.min(...fit.map(c=>c.exposure));const ranked=fit.filter(c=>c.exposure===tier).sort((a,b)=>(counts[a.group[0].topicId]||0)-(counts[b.group[0].topicId]||0)||(config.selection==='weak'?Number(b.weak)-Number(a.weak):0)||a.last-b.last||a.tie-b.tie);
+  const focus=config.selection==='weak'&&fit.some(c=>c.weak)?fit.filter(c=>c.weak):fit;
+  const tier=Math.min(...focus.map(c=>c.exposure));const ranked=focus.filter(c=>c.exposure===tier).sort((a,b)=>(counts[a.group[0].topicId]||0)-(counts[b.group[0].topicId]||0)||(config.selection==='weak'?Number(b.weak)-Number(a.weak):0)||a.last-b.last||a.tie-b.tie);
   const pick=ranked[0];for(const q of pick.group){chosen.push(structuredClone(q));usedFamilies.add(q.familyId);counts[q.topicId]=(counts[q.topicId]||0)+1;}
   candidates.splice(candidates.indexOf(pick),1);
  }
- return{items:chosen,requested:desired,actual:chosen.length,repeated:chosen.filter(q=>progress.families[q.familyId]?.count).length,topicCounts:counts};
+ return{items:chosen,requested:desired,actual:chosen.length,repeated:chosen.filter(q=>progress.families[q.familyId]?.count).length,exactRepeats:chosen.filter(q=>progress.questions[q.id]?.count).length,topicCounts:counts};
 }
 export function registerSeen(progress,items,now=Date.now()){
  const next=structuredClone(progress);for(const key of new Set(items.map(q=>q.familyId))){const p=next.families[key]||{count:0,lastSeen:0};next.families[key]={count:p.count+1,lastSeen:now};}
- for(const q of items){const p=next.questions[q.id]||{count:0,lastSeen:0};next.questions[q.id]={count:p.count+1,lastSeen:now,version:q.version};}return next;
+ next.objectives??={};for(const q of items){const p=next.questions[q.id]||{count:0,lastSeen:0};next.questions[q.id]={count:p.count+1,lastSeen:now,version:q.version};}for(const id of new Set(items.flatMap(q=>q.objectiveIds||[]))){const o=next.objectives[id]||{count:0,lastSeen:0};next.objectives[id]={count:o.count+1,lastSeen:now};}return next;
 }
 export function summarize(attempt){let correct=0,auto=0,guided=0;const topics={},objectives={};
  for(const q of attempt.items){const g=grade(q,attempt.responses[q.id]);if(!g.auto){guided++;continue;}auto++;correct+=g.score;
@@ -67,6 +70,9 @@ export function summarize(attempt){let correct=0,auto=0,guided=0;const topics={}
 }
 export function validateQuestion(q){
  const errors=[];for(const key of ['id','topicId','condition','familyId','type','difficulty','verification'])if(!q[key])errors.push('Missing '+key);
+ const safeId=v=>typeof v==='string'&&/^[A-Za-z0-9_.:-]{1,220}$/.test(v)&&!['__proto__','constructor','prototype'].includes(v);
+ if(![q.id,q.topicId,q.familyId,...(q.objectiveIds||[]),...(q.options||[]).map(o=>o.id),...(q.prompts||[]).map(p=>p.id)].every(safeId))errors.push('Invalid stable ID');
+ if(q.lesson&&(!safeId(q.lesson.topicId)||q.lesson.topicId!==q.topicId||!Number.isInteger(q.lesson.sectionIndex)||q.lesson.sectionIndex<0))errors.push('Invalid teaching link');
  if(!['single','multi','short','numeric','order','match'].includes(q.type))errors.push('Unknown response type');
  if(!['foundation','application','judgment'].includes(q.difficulty))errors.push('Unknown difficulty');
  if(!q.stem?.trim()||!q.objectiveIds?.length||!q.citations?.length||!Number.isInteger(q.version))errors.push('Missing stem/objective/citation/version');

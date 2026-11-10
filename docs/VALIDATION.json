@@ -1,9 +1,13 @@
 {
-  "date": "2026-11-09T17:34:59.816Z",
+  "date": "2026-11-10T11:04:21.663Z",
   "topics": 39,
   "conditions": 46,
-  "questions": 259,
-  "families": 259,
-  "oral": 129,
-  "errors": []
+  "questions": 343,
+  "families": 267,
+  "oral": 149,
+  "objectives": 308,
+  "cases": 9,
+  "reviewedOriginalItems": 259,
+  "errors": [],
+  "warnings": []
 }
