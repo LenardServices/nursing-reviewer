@@ -1,32 +1,13 @@
-# Preview and deployment
+# Local preview and owner-private hosting
 
-## Local preview
+Use Node.js 22+ and run npm start. No installation of packages is required. Open the exact loopback URL printed by the server. localhost and 127.0.0.1, different ports, different devices and different hosted domains have distinct browser progress.
 
-Install Node.js 22 or newer. No dependency installation is required.
+Run npm test and npm run validate before packaging. The latter checks current content against docs/BASELINE_ITEMS.json and does not require Git history. Serve dist/ over HTTPS with correct JavaScript/JSON MIME types. The app needs Web Locks to allow editing safely.
 
-```sh
-npm start
-```
+The existing Site is bound in .openai/hosting.json. Preserve its project_id, static directory and owner-only access. The GitHub repository is private; repository privacy and hosting audience are separate. The owner-private Site may require ChatGPT email verification; GitHub login is not needed to study.
 
-Open the exact Local URL printed by the server (default `http://127.0.0.1:4173/`). The process binds to loopback, so it does not expose a server to the local network. Use the same origin each time to retain the same browser progress. `localhost` and `127.0.0.1` have separate browser storage.
+For an authorized Site update, use the Sites source helper with credentials in memory/stdin only, push the exact source, package unchanged checked assets and deploy the saved version through the owner-private operation. Never upload the textbook, source PDFs, research images/extracts, progress backups or credentials. Never merge the default branch, change visibility or deploy publicly without explicit approval.
 
-The site fetches local JSON files and ES modules. Serve it over HTTP(S); double-clicking `index.html` is not supported. Stop the development server with Ctrl+C when finished. If a host sandbox prevents browser access, use the platform's authorized local preview/network mechanism rather than claiming testing succeeded.
+Before moving origins or clearing data, export progress. Import validates both v1 and v2 backups, confirms replacement, preserves snapshots and labels missing historical evidence. The original v1 browser key is retained during automatic migration. Only one tab per origin edits progress at a time; close it and claim editing in another tab when needed.
 
-## Static hosting
-
-The complete site is `dist/`. Use a static host that serves `index.html`, CSS, ES modules and JSON. Relative asset paths allow deployment under a repository subpath. No build command, runtime secret or server database is required. A production server should return the correct JSON and JavaScript MIME types and support HTTPS.
-
-The repository starts private. Hosting privacy is separate from repository privacy. No public deployment, visibility change or default-branch merge is authorized merely by creating this repository. Prepare the preview and tested changes, then obtain the user's explicit approval before a public release. Do not upload the textbook, source PDFs or personal progress backups. A private hosting preview may require the owner's authenticated session.
-
-## Verify before publishing
-
-```sh
-npm test
-npm run validate
-```
-
-Open the app at the intended base path. Check a study part, a selected-topic examination, a retake, resume, rationale review, an oral prompt and the printable output. Test desktop and phone widths. Confirm that the finite pool and local-storage limitations remain visible. The content verification report documents gaps; passing software checks does not establish independent clinical or psychometric validation.
-
-## Backup and migration
-
-From My progress, export the JSON backup before changing domains, clearing browser data or moving devices. Import on the new origin, confirming replacement after safeguarding existing data. No automatic synchronization is claimed.
+Print / save PDF opens a same-tab document that survives reload. Student questions and rationale keys are separate; case context and source qualifications are included. Actual PDF export uses the browser's Print command.

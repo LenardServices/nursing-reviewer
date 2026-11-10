@@ -1,0 +1,44 @@
+{
+  "before": {
+    "questions": 259,
+    "families": 259,
+    "variantItems": 0,
+    "familiesWithVariants": 0,
+    "cases": 1,
+    "oral": 129,
+    "formats": {
+      "single": 165,
+      "multi": 39,
+      "short": 46,
+      "order": 2,
+      "numeric": 4,
+      "match": 3
+    },
+    "difficulty": {
+      "foundation": 10,
+      "application": 195,
+      "judgment": 54
+    }
+  },
+  "after": {
+    "questions": 343,
+    "families": 267,
+    "variantItems": 76,
+    "familiesWithVariants": 54,
+    "cases": 9,
+    "oral": 149,
+    "formats": {
+      "single": 222,
+      "multi": 43,
+      "short": 68,
+      "order": 2,
+      "numeric": 4,
+      "match": 4
+    },
+    "difficulty": {
+      "foundation": 15,
+      "application": 256,
+      "judgment": 72
+    }
+  }
+}

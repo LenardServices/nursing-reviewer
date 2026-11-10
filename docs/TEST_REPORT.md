@@ -1,28 +1,33 @@
-# Verification report
+# Wardnotes v2 verification
 
-Final delivery checks, 10 November 2026.
+Checked 10 November 2026. Baseline: feat/app commit c38d743. Upgrade: feat/reviewer-learning-upgrade.
 
-## Automated
+## Automated checks
 
-The 14 engine tests pass. They cover stable answer IDs after option shuffling, selection without bank mutation, unseen retakes and exhaustion, explicit reuse, family deduplication, topic balance and difficulty, linked-case sequencing, all automatic response formats, guided responses outside automatic scoring, versioned snapshots, backup validation and malformed question rejection.
+All 32 engine/learning regression tests pass. They exercise stable answers after shuffling, six grading formats, seeded selection, exposure and exhaustion, family deduplication, related variants, condition and format filtering, weak-objective selection, whole ordered cases, immutable pre-feedback answers and separate corrections, linked-case capture, editable pre-submission Exam answers, absolute deadlines and idempotent completion, v1/v2 migration, versioned snapshots, stale-save rejection, invalid backups and attribute/route injection rejection, oral draft/rubric/history, scheduling and limited-evidence summaries.
 
-The content validator reports zero errors for 39 parts, 46 conditions, 259 written questions/families and 129 oral prompts. It checks assessment classifications, required metadata, option/answer references, citations, rationale completeness and forbidden deployment files. This checks structure and consistency; it does not establish independent clinical validity.
+Content validation reports zero errors and zero warnings for 39 parts, 46 conditions, 343 written items, 267 families, 149 oral sets, 308 objectives and 9 linked cases. Every one of the 259 original written items has a review disposition. Checks include IDs, answers/options, citations, classifications, condition/objective/lesson mappings, version increments, rationale fields, oral follow-ups, case order and restricted deployment/source files. Full Hodgkin stage-by-stage assignment remains the single unassessed objective. Other textbook disagreements and unavailable protocol details remain explicit limits; structural validation does not establish clinical accuracy.
 
-## Observed browser behavior
+## Observed browser checks
 
-- Desktop dashboard and source-cited study reader rendered, including tables and topic navigation.
-- Selected-topic examination saved an answer across reload, withheld feedback before submission and separated one guided response from the automatic score.
-- A subsequent unseen-only examination used different stems from both prior questions. The builder displayed the remaining finite pool.
-- A 40-question practice session exercised single choice, multiple response, matching, ordering, numeric and written response controls with feedback and unanswered review.
-- Oral practice accepted notes, revealed its model/checklist, recorded rehearsal and retained notes after reload.
-- Progress backup export produced a JSON download. Backup data validation and historical versions are covered by engine tests; replacing a user's real browser progress was not performed.
-- Separate printable student and rationale views rendered in the same tab and survived reload. The student paper contains response instructions and no feedback; the key expands every option rationale. This avoids dependence on popup permission.
-- Phone viewport 390 × 844 was checked. A grid minimum-width overflow was corrected; dashboard, examination builder and study table pages subsequently had equal document and viewport widths. Navigation and wide clinical tables scroll within their own containers.
-- Desktop viewport 1280 × 900 had no document overflow. Keyboard activation of Skip to content now focuses the current page's main region without changing the selected screen.
-- Browser QA used the localhost origin, isolated from the user's 127.0.0.1 progress.
+- A wrong Practice answer was checked, changed to the supported answer, saved/reloaded and submitted. The first-response score remained 0%.
+- A real one-minute examination expired while the final review screen was open and reported Deadline reached.
+- A disposable v1 backup retained its original question snapshot and 100% historical reported score while missing unaided evidence was labelled unavailable and excluded from new performance summaries. Real user records were not replaced for this test.
+- An additional tab opened read-only while the original held the editing lock. Revision-conflict preservation is also tested independently.
+- A three-step clinical case blocked skipping unanswered earlier steps and disabled early feedback. All three responses were captured together. Correcting the first answer after feedback left the result at 2/3, not 3/3.
+- A different item in that encountered family was offered from the error notebook and explicitly labelled related practice. Its completed result reported 0 new-family and 1 encountered-family items.
+- Error notes survived reload; a self-reported review event changed the due date without changing the original score.
+- Oral notes and checked essential points survived reload. Draft notes were not labelled completed. Recording a rehearsal retained missed points/history. Another oral prompt and its notes resumed at the same stable route after reload.
+- Written rubric checks survived reload and stayed outside automatic scoring. Duplicate model text was removed from the rendered feedback.
+- Exact teaching links and bookmarks returned to the relevant section. Outdated thyroid PDF-production instructions were removed.
+- Printable student questions contained case context and source qualifications with no feedback. Separate rationale keys expanded all option explanations and included objectives/citations.
+- Keyboard focus remained on the selected response after rendering. Navigation highlights distinguished Practice from Exam.
+- Phone 390x844 checks had zero document overflow for dashboard, exam builder, oral practice, coverage and notebook. Desktop 1280x900 had zero document overflow. Wide tables/navigation scroll within their containers. Temporary viewport overrides were reset.
 
-## Limits
+Browser regression work used isolated local origins and disposable copies. A separate saved local exam was preserved when encountered; subsequent tests moved to a fresh origin.
 
-Clinical source audits and untested objectives remain visible in the coverage report and Source guide. Full Hodgkin stage-by-stage criteria are not verified. The scope image was not supplied. There is no independent professional or psychometric validation, automatic speech grading, cross-device synchronization or unlimited question generation. A finite bank can run out of unseen questions.
+## Limits and delivery checks
 
-Browser print-to-PDF depends on the user's browser. Separate printable question and key views are provided; PDF files are not bundled with the app.
+Source audits are educational authoring records based on relevant uploaded-textbook passages and necessary tables/images. They are not independent professional or psychometric validation. Difficulty labels, evidence thresholds and review intervals are transparent editorial rules, not validated predictions of examination success. No automatic speech/free-text grading, unlimited scenario generation or cross-device synchronization is claimed.
+
+Actual print-to-PDF output depends on the browser; same-tab print views were inspected. The owner-private deployment result is verified through Sites at delivery. Source synchronization and packaging use the checked static assets; publication does not change the repository's default branch or Site audience.
