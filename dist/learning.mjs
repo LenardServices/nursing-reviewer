@@ -1,4 +1,5 @@
-import {APP_VERSION,STORAGE_KEY,freshProgress,validateBackup,grade,answered} from './engine.mjs';
+import {APP_VERSION,STORAGE_KEY,freshProgress,validateBackup,grade,answered} from './engine.mjs?v=3.1.0';
+import {validateRepairRecords} from './repair-data.mjs?v=3.1.0';
 const copy=v=>v===undefined?undefined:structuredClone(v);
 export const DAY=86400000;
 export function migrateProgress(raw){
@@ -25,6 +26,7 @@ export function migrateProgress(raw){
   for(const values of [a.confidence,a.firstConfidence])if(Object.values(values).some(v=>!['unset','low','medium','high'].includes(v)))throw Error('Invalid confidence rating.');
   for(const responses of [a.responses,a.firstResponses])for(const[id,r]of Object.entries(responses)){const q=a.items.find(q=>q.id===id);if(!q)throw Error('Unknown saved response.');let valid=true;if(['single','multi','order'].includes(q.type))valid=Array.isArray(r)&&r.every(id=>q.options.some(o=>o.id===id));else if(q.type==='match')valid=r&&typeof r==='object'&&!Array.isArray(r)&&Object.entries(r).every(([id,v])=>q.prompts.some(x=>x.id===id)&&(v===''||q.options.some(o=>o.id===v)));else if(q.type==='short')valid=typeof r==='string';else if(q.type==='numeric')valid=(typeof r==='number'&&Number.isFinite(r))||(typeof r==='string'&&(r.trim()===''||Number.isFinite(Number(r))));if(!valid)throw Error('Invalid saved response shape.');}
  }
+ validateRepairRecords(p);
  return p;
 }
 export function loadProgress(storage){const raw=storage.getItem(STORAGE_KEY)||storage.getItem('wardnotes.progress.v1');return raw?migrateProgress(JSON.parse(raw)):freshProgress();}

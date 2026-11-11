@@ -1,6 +1,6 @@
 # Wardnotes
 
-Medical-surgical nursing study desk, version 3.0.0.
+Medical-surgical nursing study desk, version 3.1.0.
 
 **Live reviewer:** https://lenardservices.github.io/wardnotes-web/
 
@@ -15,6 +15,7 @@ Medical-surgical nursing study desk, version 3.0.0.
 - Saved exam blueprints with topic/condition/format/skill filters, relative topic emphasis, length and time settings.
 - Optional pre-feedback explanations with self-assessed reasoning rubrics, condition-context comparisons and local quality reports.
 - Separate local learner profiles, progress backup/import and backup reminders.
+- Decision review of actual saved answers: self-reported causes, correct-but-unsure targets, next-step cues, source-linked spoken rehearsals and unused related practice.
 
 ## Run and check
 
@@ -46,6 +47,7 @@ Textbook PDFs, private source extracts/images, credentials and personal progress
 
 ## Maintenance and reports
 
+- docs/DECISION_REVIEW.md: v3.1 use, data safeguards, 68 passing tests and browser verification limits.
 - docs/V3_BEFORE_AFTER.json: actual bank growth, expanded condition coverage and an editorial option-length screen.
 - docs/V3_TEST_REPORT.md: regression and observed browser verification.
 - docs/COVERAGE_REPORT.json and docs/ITEM_REVIEW_REPORT.json: objective/mode availability, source limits and item reviews.
