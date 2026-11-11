@@ -1,4 +1,4 @@
-import {SKILLS,reasoningBreakdown,transferQueue,deferTransfer,transferConfig,dailyPlan,saveBlueprint,cleanBlueprint,backupDue,markBackupExport,addQualityFlag} from './insights.mjs';
+import {SKILLS,reasoningBreakdown,transferQueue,deferTransfer,transferConfig,dailyPlan,saveBlueprint,cleanBlueprint,backupDue,markBackupExport,addQualityFlag} from './insights.mjs?v=3.1.0';
 
 export function createFeatureUI(ctx){
  const {esc,link,head,shell,cites,toast}=ctx;

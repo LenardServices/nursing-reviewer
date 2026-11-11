@@ -1,8 +1,8 @@
-export const APP_VERSION='3.0.0';
+export const APP_VERSION='3.1.0';
 export const STORAGE_KEY='wardnotes.progress.v2';
 export function seeded(seed){let s=2166136261;for(const c of String(seed))s=Math.imul(s^c.charCodeAt(0),16777619);return()=>{s+=0x6D2B79F5;let t=Math.imul(s^s>>>15,s|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296;};}
 export function shuffle(array,rng=Math.random){const a=[...array];for(let i=a.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
-export function freshProgress(){return{schema:2,revision:0,families:{},questions:{},objectives:{},attempts:[],active:null,oral:[],bookmarks:[],reviewNotes:{},reviews:{},rubrics:{},transferChecks:{},reasoningRubrics:{},blueprints:[],questionFlags:[],preferences:{}};}
+export function freshProgress(){return{schema:2,revision:0,families:{},questions:{},objectives:{},attempts:[],active:null,oral:[],bookmarks:[],reviewNotes:{},reviews:{},rubrics:{},transferChecks:{},reasoningRubrics:{},blueprints:[],questionFlags:[],preferences:{},mistakeAnalysis:{},decisionTeachbacks:{}};}
 export function readProgress(storage){try{const raw=storage.getItem(STORAGE_KEY);return raw?validateBackup(JSON.parse(raw)):freshProgress();}catch{return freshProgress();}}
 export function saveProgress(storage,p){storage.setItem(STORAGE_KEY,JSON.stringify(p));}
 export function validateBackup(p){

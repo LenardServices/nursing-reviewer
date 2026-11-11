@@ -1,6 +1,7 @@
-import {grade} from './engine.mjs';
-import {DAY,errorsFor,evidenceResponse} from './learning.mjs';
+import {grade} from './engine.mjs?v=3.1.0';
+import {DAY,errorsFor,evidenceResponse} from './learning.mjs?v=3.1.0';
 
+import {learningDecisions} from './repair.mjs?v=3.1.0';
 export const SKILLS={recognize:'Recognize cues',explain:'Explain mechanisms',prioritize:'Prioritize care',evaluate:'Evaluate outcomes'};
 export function reasoningBreakdown(progress){
  const rows=Object.fromEntries([...Object.keys(SKILLS),'unclassified'].map(k=>[k,{skill:k,total:0,correct:0,newFamily:0,confidentErrors:0,families:new Set(),last:0}]));
@@ -29,6 +30,7 @@ export function dailyPlan(progress,bank,topics,oral,now=Date.now()){
  const add=(id,weight,reason,goals=[])=>{const r=ranks.get(id);if(!r)return;r.priority+=weight;if(!r.reasons.includes(reason))r.reasons.push(reason);goals.forEach(g=>r.objectives.add(g));};
  for(const e of errors){add(e.q.topicId,e.review.due<=now?4:1,e.review.due<=now?'Mistakes due for review':'A past decision needs another look',e.q.objectiveIds);if(e.confidence==='high')add(e.q.topicId,3,'A confident mistake needs checking',e.q.objectiveIds);}
  for(const e of checks.filter(e=>e.status==='ready'))add(e.q.topicId,6,'A delayed understanding check is ready',e.q.objectiveIds);
+ for(const e of learningDecisions(progress).filter(e=>e.uncertainCorrect))add(e.q.topicId,2,'A correct answer marked unsure needs explanation',e.q.objectiveIds);
  for(const r of progress.oral){const h=r.history?.at(-1),o=oral.find(o=>o.id===r.id);if(o&&h?.missed?.length)add(o.topicId,2,'Your oral rubric has points to revisit',o.objectiveIds);}
  for(const t of topics){const items=bank.filter(q=>q.topicId===t.id),seen=items.filter(q=>progress.questions[q.id]?.count).length;if(items.length&&seen<items.length)add(t.id,0.1*(1-seen/items.length),'Explore assessed material you have not encountered');}
  return [...ranks.values()].filter(r=>r.priority>0).sort((a,b)=>b.priority-a.priority||a.topicId.localeCompare(b.topicId)).slice(0,3).map(r=>({...r,objectives:[...r.objectives],readyChecks:checks.filter(e=>e.q.topicId===r.topicId&&e.status==='ready').length}));
@@ -44,7 +46,7 @@ export function saveBlueprint(progress,name,config,now=Date.now()){
  const record={id:'preset-'+now+'-'+progress.blueprints.length,name,config:clean};progress.blueprints.push(record);return record;
 }
 export function backupDue(progress,now=Date.now()){
- const count=progress.attempts.length+progress.oral.reduce((n,r)=>n+(r.history?.length||0),0),last=progress.preferences?.lastBackupAt||0,since=count-(progress.preferences?.lastBackupCount||0);
+ const count=progress.attempts.length+progress.oral.reduce((n,r)=>n+(r.history?.length||0),0)+Object.values(progress.decisionTeachbacks||{}).reduce((n,r)=>n+(r.history?.length||0),0)+Object.keys(progress.mistakeAnalysis||{}).length,last=progress.preferences?.lastBackupAt||0,since=count-(progress.preferences?.lastBackupCount||0);
  return{count,since,due:count>0&&(since>=5||!last||now-last>=7*DAY)};
 }
 export function markBackupExport(progress,now=Date.now()){progress.preferences??={};progress.preferences.lastBackupAt=now;progress.preferences.lastBackupCount=backupDue(progress,now).count;}

@@ -28,3 +28,7 @@ Historical authoring helpers are separate from the runnable app. The validator w
 ## V3 extensions
 
 insights.mjs computes delayed checks, study priorities, task evidence, sanitized presets and backup/report records. profiles.mjs wraps the existing storage interface with separate local learner namespaces while preserving the default v2/v1 keys. features-ui.mjs supplies the new screens and hooks. Reasoning is captured alongside first-response evidence; optional extension data is validated during import. Selection accepts editorial task filters and relative topic emphasis without splitting cases or bypassing exposure tiers. The original lifetime editor lock and revision checks remain.
+
+## V3.1 decision review
+
+repair-data.mjs validates optional cause and teach-back records against completed scored snapshots. repair.mjs derives actual first-response targets, distinguishes correct-but-unsure answers, selects unused related standalone items and links same-condition oral prompts. repair-ui.mjs supplies review and self-assessed spoken-rehearsal screens. Original attempts are not rewritten. New records remain in the selected profile and ordinary backup; recorded review activity contributes to backup reminders. Browser assets use release-version URLs. No exam-date planner or additional service is introduced.
