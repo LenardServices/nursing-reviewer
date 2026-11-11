@@ -1,8 +1,8 @@
-export const APP_VERSION='2.0.0';
+export const APP_VERSION='3.0.0';
 export const STORAGE_KEY='wardnotes.progress.v2';
 export function seeded(seed){let s=2166136261;for(const c of String(seed))s=Math.imul(s^c.charCodeAt(0),16777619);return()=>{s+=0x6D2B79F5;let t=Math.imul(s^s>>>15,s|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296;};}
 export function shuffle(array,rng=Math.random){const a=[...array];for(let i=a.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
-export function freshProgress(){return{schema:2,revision:0,families:{},questions:{},objectives:{},attempts:[],active:null,oral:[],bookmarks:[],reviewNotes:{},reviews:{},rubrics:{}};}
+export function freshProgress(){return{schema:2,revision:0,families:{},questions:{},objectives:{},attempts:[],active:null,oral:[],bookmarks:[],reviewNotes:{},reviews:{},rubrics:{},transferChecks:{},reasoningRubrics:{},blueprints:[],questionFlags:[],preferences:{}};}
 export function readProgress(storage){try{const raw=storage.getItem(STORAGE_KEY);return raw?validateBackup(JSON.parse(raw)):freshProgress();}catch{return freshProgress();}}
 export function saveProgress(storage,p){storage.setItem(STORAGE_KEY,JSON.stringify(p));}
 export function validateBackup(p){
@@ -33,7 +33,7 @@ export function poolInfo(bank,topicIds,progress,difficulty='all'){
 }
 export function selectQuestions(bank,config,progress,seed){
  const rng=seeded(seed),ids=config.topicIds,desired=Math.max(1,Math.min(200,Number(config.count)||10));
- const eligible=bank.filter(q=>ids.includes(q.topicId)&&(config.difficulty==='all'||!config.difficulty||q.difficulty===config.difficulty)&&(!config.format||config.format==='all'||(config.format==='case'?q.caseId:q.type===config.format))&&(!config.conditions?.length||config.conditions.includes(q.condition))&&(!config.objectiveIds?.length||q.objectiveIds.some(id=>config.objectiveIds.includes(id)))&&(!config.questionIds?.length||config.questionIds.includes(q.id)));
+ const eligible=bank.filter(q=>(!config.skill||config.skill==='all'||q.skill===config.skill)&&ids.includes(q.topicId)&&(config.difficulty==='all'||!config.difficulty||q.difficulty===config.difficulty)&&(!config.format||config.format==='all'||(config.format==='case'?q.caseId:q.type===config.format))&&(!config.conditions?.length||config.conditions.includes(q.condition))&&(!config.objectiveIds?.length||q.objectiveIds.some(id=>config.objectiveIds.includes(id)))&&(!config.questionIds?.length||config.questionIds.includes(q.id)));
  // Cases are atomic units; select a single variant per family, preserving case steps.
  const units=new Map();for(const q of eligible){const key=q.caseId||q.familyId;if(!units.has(key))units.set(key,[]);units.get(key).push(q);}
  const candidates=[];
@@ -53,7 +53,7 @@ export function selectQuestions(bank,config,progress,seed){
   if(!fit.length)break;
   // Prefer coverage of the least-represented selected topic within the unseen tier.
   const focus=config.selection==='weak'&&fit.some(c=>c.weak)?fit.filter(c=>c.weak):fit;
-  const tier=Math.min(...focus.map(c=>c.exposure));const ranked=focus.filter(c=>c.exposure===tier).sort((a,b)=>(counts[a.group[0].topicId]||0)-(counts[b.group[0].topicId]||0)||(config.selection==='weak'?Number(b.weak)-Number(a.weak):0)||a.last-b.last||a.tie-b.tie);
+  const tier=Math.min(...focus.map(c=>c.exposure));const ranked=focus.filter(c=>c.exposure===tier).sort((a,b)=>(counts[a.group[0].topicId]||0)/(Math.max(1,Math.min(5,Number(config.topicWeights?.[a.group[0].topicId])||1)))-(counts[b.group[0].topicId]||0)/(Math.max(1,Math.min(5,Number(config.topicWeights?.[b.group[0].topicId])||1)))||(config.selection==='weak'?Number(b.weak)-Number(a.weak):0)||a.last-b.last||a.tie-b.tie);
   const pick=ranked[0];for(const q of pick.group){chosen.push(structuredClone(q));usedFamilies.add(q.familyId);counts[q.topicId]=(counts[q.topicId]||0)+1;}
   candidates.splice(candidates.indexOf(pick),1);
  }
@@ -69,7 +69,7 @@ export function summarize(attempt){let correct=0,auto=0,guided=0;const topics={}
  }return{correct,auto,guided,percent:auto?Math.round(100*correct/auto):null,topics,objectives};
 }
 export function validateQuestion(q){
- const errors=[];for(const key of ['id','topicId','condition','familyId','type','difficulty','verification'])if(!q[key])errors.push('Missing '+key);
+ const errors=[];if(q.skill&&!['recognize','explain','prioritize','evaluate'].includes(q.skill))errors.push('Unknown reasoning skill');for(const key of ['id','topicId','condition','familyId','type','difficulty','verification'])if(!q[key])errors.push('Missing '+key);
  const safeId=v=>typeof v==='string'&&/^[A-Za-z0-9_.:-]{1,220}$/.test(v)&&!['__proto__','constructor','prototype'].includes(v);
  if(![q.id,q.topicId,q.familyId,...(q.objectiveIds||[]),...(q.options||[]).map(o=>o.id),...(q.prompts||[]).map(p=>p.id)].every(safeId))errors.push('Invalid stable ID');
  if(q.lesson&&(!safeId(q.lesson.topicId)||q.lesson.topicId!==q.topicId||!Number.isInteger(q.lesson.sectionIndex)||q.lesson.sectionIndex<0))errors.push('Invalid teaching link');

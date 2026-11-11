@@ -24,3 +24,7 @@ Review records reference immutable attempt/item snapshots. Self-reported review 
 Original paraphrases cite one-based PDF pages from the uploaded 2018 textbook. Required W/O modes are tracked independently for specific condition objectives. Source verification, teaching presence, assessment presence and learner evidence remain separate. Retained disputes and incomplete Hodgkin staging are visible. No unchecked live clinical generation is available.
 
 Historical authoring helpers are separate from the runnable app. The validator works without Git using the committed baseline manifest, so an extracted source bundle can run its checks. Source and deploy checks exclude restricted files and potential embedded secrets. This is a personal educational tool, not a secured high-stakes assessment service.
+
+## V3 extensions
+
+insights.mjs computes delayed checks, study priorities, task evidence, sanitized presets and backup/report records. profiles.mjs wraps the existing storage interface with separate local learner namespaces while preserving the default v2/v1 keys. features-ui.mjs supplies the new screens and hooks. Reasoning is captured alongside first-response evidence; optional extension data is validated during import. Selection accepts editorial task filters and relative topic emphasis without splitting cases or bypassing exposure tiers. The original lifetime editor lock and revision checks remain.
