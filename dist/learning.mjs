@@ -3,6 +3,13 @@ const copy=v=>v===undefined?undefined:structuredClone(v);
 export const DAY=86400000;
 export function migrateProgress(raw){
  const p=validateBackup(raw);p.schema=2;p.revision??=0;p.objectives??={};p.reviewNotes??={};p.reviews??={};p.rubrics??={};
+ p.transferChecks??={};p.reasoningRubrics??={};p.blueprints??=[];p.questionFlags??=[];p.preferences??={};
+ for(const name of ['transferChecks','reasoningRubrics','preferences'])if(!p[name]||typeof p[name]!=='object'||Array.isArray(p[name])||Object.keys(p[name]).some(k=>['__proto__','constructor','prototype'].includes(k)))throw Error('Invalid '+name+' record.');
+ for(const r of Object.values(p.transferChecks))if(!r||!Number.isFinite(r.due)||!Number.isFinite(r.scheduledAt))throw Error('Invalid delayed check.');
+ for(const r of Object.values(p.reasoningRubrics))if(!Array.isArray(r)||r.some(i=>!Number.isInteger(i)||i<0||i>3)||new Set(r).size!==r.length)throw Error('Invalid reasoning rubric.');
+ if(!Array.isArray(p.blueprints)||p.blueprints.length>30||p.blueprints.some(b=>!b||!/^preset-[A-Za-z0-9-]{1,100}$/.test(b.id)||typeof b.name!=='string'||!b.name.trim()||b.name.length>80||!b.config||!Array.isArray(b.config.topicIds)||!b.config.topicIds.length||b.config.topicIds.some(id=>!/^p\d{2}$/.test(id))||!Number.isInteger(b.config.count)||b.config.count<1||b.config.count>200||!Number.isInteger(b.config.minutes)||b.config.minutes<0||b.config.minutes>240))throw Error('Invalid saved blueprint.');
+ if(!Array.isArray(p.questionFlags)||p.questionFlags.length>1000||p.questionFlags.some(f=>!f||typeof f.id!=='string'||typeof f.questionId!=='string'||!Number.isInteger(f.version)||!['Ambiguous wording','Suspected source error','Weak answer choices','Explanation needs work'].includes(f.category)||typeof f.notes!=='string'||f.notes.length>4000||!Number.isFinite(f.at)))throw Error('Invalid question quality report.');
+ for(const n of ['lastBackupAt','lastBackupCount'])if(p.preferences[n]!==undefined&&(!Number.isFinite(p.preferences[n])||p.preferences[n]<0))throw Error('Invalid backup reminder.');
  if(!Number.isInteger(p.revision)||p.revision<0)throw Error('Invalid progress revision.');
  for(const name of ['objectives','reviewNotes','reviews','rubrics'])if(!p[name]||typeof p[name]!=='object'||Array.isArray(p[name]))throw Error('Invalid '+name+' record.');
  for(const name of ['objectives','reviewNotes','reviews','rubrics'])for(const key of Object.keys(p[name]))if(['__proto__','constructor','prototype'].includes(key))throw Error('Invalid saved record key.');
@@ -13,7 +20,7 @@ export function migrateProgress(raw){
  for(const a of [...p.attempts,...(p.active?[p.active]:[])]){
   if(!/^[A-Za-z0-9_.:-]{1,220}$/.test(a.id))throw Error('Invalid saved attempt ID.');
   if(a.scoringVersion!==2){a.legacyEvidence=true;a.evidenceUnavailable=a.config.mode==='practice';}
-  a.firstResponses??={};a.confidence??={};a.firstConfidence??={};a.corrections??={};a.committedAt??={};
+  a.reasoning??={};a.firstReasoning??={};for(const record of [a.reasoning,a.firstReasoning])if(!record||typeof record!=='object'||Array.isArray(record)||Object.entries(record).some(([id,text])=>!a.items.some(q=>q.id===id)||typeof text!=='string'||text.length>20000))throw Error('Invalid saved reasoning.');a.firstResponses??={};a.confidence??={};a.firstConfidence??={};a.corrections??={};a.committedAt??={};
   for(const name of ['firstResponses','confidence','firstConfidence','corrections','committedAt'])if(typeof a[name]!=='object'||Array.isArray(a[name])||!a[name])throw Error('Invalid attempt evidence.');
   for(const values of [a.confidence,a.firstConfidence])if(Object.values(values).some(v=>!['unset','low','medium','high'].includes(v)))throw Error('Invalid confidence rating.');
   for(const responses of [a.responses,a.firstResponses])for(const[id,r]of Object.entries(responses)){const q=a.items.find(q=>q.id===id);if(!q)throw Error('Unknown saved response.');let valid=true;if(['single','multi','order'].includes(q.type))valid=Array.isArray(r)&&r.every(id=>q.options.some(o=>o.id===id));else if(q.type==='match')valid=r&&typeof r==='object'&&!Array.isArray(r)&&Object.entries(r).every(([id,v])=>q.prompts.some(x=>x.id===id)&&(v===''||q.options.some(o=>o.id===v)));else if(q.type==='short')valid=typeof r==='string';else if(q.type==='numeric')valid=(typeof r==='number'&&Number.isFinite(r))||(typeof r==='string'&&(r.trim()===''||Number.isFinite(Number(r))));if(!valid)throw Error('Invalid saved response shape.');}
@@ -29,15 +36,16 @@ export function commitProgress(storage,p){
 export function deadlineExpired(a,now=Date.now()){return !!a?.deadline&&now>=a.deadline;}
 export function createAttempt(items,config,p,id,now=Date.now()){
  const minutes=Number(config.minutes)||0;
- return{id,contentVersion:APP_VERSION,scoringVersion:2,startedAt:now,deadline:minutes>0?now+minutes*60000:null,config:copy(config),items:copy(items),responses:{},firstResponses:{},corrections:{},committedAt:{},confidence:{},firstConfidence:{},flags:[],revealed:[],seenIds:[],index:0,previouslySeen:items.filter(q=>p.families[q.familyId]?.count).map(q=>q.familyId),previouslySeenItems:items.filter(q=>p.questions[q.id]?.count).map(q=>q.id),repeated:items.filter(q=>p.families[q.familyId]?.count).length};
+ return{id,contentVersion:APP_VERSION,scoringVersion:2,startedAt:now,deadline:minutes>0?now+minutes*60000:null,config:copy(config),items:copy(items),responses:{},firstResponses:{},reasoning:{},firstReasoning:{},corrections:{},committedAt:{},confidence:{},firstConfidence:{},flags:[],revealed:[],seenIds:[],index:0,previouslySeen:items.filter(q=>p.families[q.familyId]?.count).map(q=>q.familyId),previouslySeenItems:items.filter(q=>p.questions[q.id]?.count).map(q=>q.id),repeated:items.filter(q=>p.families[q.familyId]?.count).length};
 }
 export function captureFeedback(a,qid,now=Date.now()){
  if(deadlineExpired(a,now))throw Error('The time limit has been reached.');
  const q=a.items.find(q=>q.id===qid);if(!q||a.config.mode!=='practice')throw Error('Feedback is available in Practice only.');
  const group=q.caseId?a.items.filter(i=>i.caseId===q.caseId):[q];
+ if(a.config.defend&&group.some(i=>i.type!=='short'&&!a.reasoning?.[i.id]?.trim()))throw Error('Explain your decision before feedback; linked cases require reasoning for every automatic step.');
  if(!group.every(i=>answered(i,a.responses[i.id])))throw Error('Complete every linked step before revealing feedback.');
  // Freeze every case response together, before any explanation can reveal later steps.
- for(const item of group){if(!Object.hasOwn(a.firstResponses,item.id)&&!a.legacyEvidence){a.firstResponses[item.id]=copy(a.responses[item.id]);a.firstConfidence[item.id]=a.confidence[item.id]||'unset';a.committedAt[item.id]=now;}if(!a.revealed.includes(item.id))a.revealed.push(item.id);}
+ for(const item of group){if(!Object.hasOwn(a.firstResponses,item.id)&&!a.legacyEvidence){a.firstResponses[item.id]=copy(a.responses[item.id]);a.firstConfidence[item.id]=a.confidence[item.id]||'unset';a.committedAt[item.id]=now;a.firstReasoning??={};a.firstReasoning[item.id]=a.reasoning?.[item.id]||'';}if(!a.revealed.includes(item.id))a.revealed.push(item.id);}
 }
 export function setResponse(a,qid,response,now=Date.now()){
  if(deadlineExpired(a,now))throw Error('The time limit has been reached.');
@@ -58,7 +66,7 @@ export function evidenceSummary(a){
 }
 export function completeAttempt(p,reason='submitted',now=Date.now()){
  const a=p.active;if(!a)return null;if(p.attempts.some(x=>x.id===a.id)){p.active=null;return null;}
- if(!a.legacyEvidence)for(const q of a.items)if(!Object.hasOwn(a.firstResponses,q.id)){a.firstResponses[q.id]=copy(a.responses[q.id]);a.firstConfidence[q.id]=a.confidence[q.id]||'unset';a.committedAt[q.id]=now;}
+ if(!a.legacyEvidence)for(const q of a.items)if(!Object.hasOwn(a.firstResponses,q.id)){a.firstResponses[q.id]=copy(a.responses[q.id]);a.firstConfidence[q.id]=a.confidence[q.id]||'unset';a.committedAt[q.id]=now;a.firstReasoning??={};a.firstReasoning[q.id]=a.reasoning?.[q.id]||'';}
  a.finishedAt=now;a.finishReason=deadlineExpired(a,now)?'time expired':reason;p.attempts.unshift(a);p.active=null;
  for(const q of a.items){const e=evidenceResponse(a,q);if(!e.available||!grade(q,e.response).auto)continue;const g=grade(q,e.response);if(!g.correct){const key=a.id+':'+q.id;p.reviews[key]??={due:now+DAY,intervalDays:1,events:[]};}}
  return a;

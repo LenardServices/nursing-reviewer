@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "baselineCommit": "c38d743",
   "before": {
     "questions": 259,
@@ -10169,5 +10169,2052 @@
       ],
       "statement": "Not found or could not be verified in the uploaded textbook."
     }
-  ]
+  ],
+  "v3": {
+    "baselineCommit": "0d663a8b107a3dfec21238e4a70d71c5a18d25c9",
+    "before": {
+      "questions": 343,
+      "families": 267,
+      "variantItems": 76,
+      "familiesWithVariants": 54,
+      "cases": 9,
+      "oral": 149,
+      "formats": {
+        "single": 222,
+        "multi": 43,
+        "short": 68,
+        "order": 2,
+        "numeric": 4,
+        "match": 4
+      },
+      "difficulty": {
+        "foundation": 15,
+        "application": 256,
+        "judgment": 72
+      },
+      "skills": {
+        "recognize": 0,
+        "explain": 0,
+        "prioritize": 0,
+        "evaluate": 0
+      }
+    },
+    "after": {
+      "questions": 470,
+      "families": 352,
+      "variantItems": 118,
+      "familiesWithVariants": 96,
+      "cases": 15,
+      "oral": 149,
+      "formats": {
+        "single": 331,
+        "multi": 43,
+        "short": 86,
+        "order": 2,
+        "numeric": 4,
+        "match": 4
+      },
+      "difficulty": {
+        "foundation": 20,
+        "application": 336,
+        "judgment": 114
+      },
+      "skills": {
+        "recognize": 189,
+        "explain": 145,
+        "prioritize": 68,
+        "evaluate": 68
+      }
+    },
+    "added": 127,
+    "revised": 60,
+    "reviews": [
+      {
+        "id": "v3-hyperpara-bone-stone",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          4031,
+          4032,
+          4033
+        ]
+      },
+      {
+        "id": "v3-hyperpara-lab-confirm",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          4032,
+          4033
+        ]
+      },
+      {
+        "id": "v3-hyperpara-mobility",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          4032,
+          4034
+        ]
+      },
+      {
+        "id": "v3-hyperpara-vomiting",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          4033,
+          4034,
+          4036,
+          4037
+        ]
+      },
+      {
+        "id": "v3-hyperpara-overload-review",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          4036,
+          4037
+        ]
+      },
+      {
+        "id": "v3-hyperpara-explain-postop",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          4034
+        ]
+      },
+      {
+        "id": "v3-hypopara-lab-pattern",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          4037,
+          4038
+        ]
+      },
+      {
+        "id": "v3-hypopara-airway-first",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          4037,
+          4038,
+          4039
+        ]
+      },
+      {
+        "id": "v3-hypopara-digitalis",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          4039
+        ]
+      },
+      {
+        "id": "v3-hypopara-environment",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          4038,
+          4039
+        ]
+      },
+      {
+        "id": "v3-hypopara-diet-teachback",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          4038,
+          4039
+        ]
+      },
+      {
+        "id": "v3-hypopara-home-response",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          4038,
+          4039
+        ]
+      },
+      {
+        "id": "v3-siadh-paired-pattern",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          3985,
+          3986
+        ]
+      },
+      {
+        "id": "v3-siadh-restriction-purpose",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          3985,
+          3986
+        ]
+      },
+      {
+        "id": "v3-siadh-monitor-trends",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          3986
+        ]
+      },
+      {
+        "id": "v3-siadh-seizure-priority",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          842,
+          844,
+          845,
+          846
+        ]
+      },
+      {
+        "id": "v3-siadh-cause-history",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          3985,
+          3986
+        ]
+      },
+      {
+        "id": "v3-siadh-safe-correction",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          842,
+          844,
+          845,
+          846
+        ]
+      },
+      {
+        "id": "v3-di-water-loss",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          3983,
+          3984,
+          3985
+        ]
+      },
+      {
+        "id": "v3-di-drink-access",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          850
+        ]
+      },
+      {
+        "id": "v3-di-deprivation-stop",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          3984
+        ]
+      },
+      {
+        "id": "v3-di-renal-response",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          3983,
+          3984,
+          3985
+        ]
+      },
+      {
+        "id": "v3-di-response-not-only-output",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          850,
+          3985
+        ]
+      },
+      {
+        "id": "v3-di-home-demonstration",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          3985
+        ]
+      },
+      {
+        "id": "v3-hyper-delay-reassessment",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          4012
+        ]
+      },
+      {
+        "id": "v3-hyper-baseline-gap",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          4012,
+          4013
+        ]
+      },
+      {
+        "id": "v3-hyper-relapse-teachback",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          4012,
+          4013
+        ]
+      },
+      {
+        "id": "v3-hypo-after-radioiodine",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          3989,
+          3995,
+          3997
+        ]
+      },
+      {
+        "id": "v3-hypo-sedation-assess",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          3998,
+          4000,
+          4003
+        ]
+      },
+      {
+        "id": "v3-hypo-warming-compare",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          4000
+        ]
+      },
+      {
+        "id": "v3-hypo-anticoagulation-change",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          4000
+        ]
+      },
+      {
+        "id": "v3-add-volume-trend",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          4053,
+          4054
+        ]
+      },
+      {
+        "id": "v3-add-recovery-activity",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          4054,
+          4056
+        ]
+      },
+      {
+        "id": "v3-cush-functional-plan",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          4063,
+          4064
+        ]
+      },
+      {
+        "id": "v3-pheo-glucose-transition",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          4045,
+          4049
+        ]
+      },
+      {
+        "id": "v3-dm-sampling-gap",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          3874
+        ]
+      },
+      {
+        "id": "v3-neck-calcium-step1",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          4037,
+          4038,
+          4039
+        ]
+      },
+      {
+        "id": "v3-neck-calcium-step2",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          4027,
+          4028,
+          4037,
+          4038,
+          4039
+        ]
+      },
+      {
+        "id": "v3-neck-calcium-step3",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          4038,
+          4039
+        ]
+      },
+      {
+        "id": "v3-siadh-course-step1",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          842,
+          844,
+          3985,
+          3986
+        ]
+      },
+      {
+        "id": "v3-siadh-course-step2",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          842,
+          844,
+          845,
+          846
+        ]
+      },
+      {
+        "id": "v3-siadh-course-step3",
+        "action": "add",
+        "reason": "Adds a distinct source-supported written task for coverage, transfer, or progressive-case assessment.",
+        "sourcePages": [
+          844,
+          845,
+          846,
+          3986
+        ]
+      },
+      {
+        "id": "endo-hyper-mechanism",
+        "action": "revise",
+        "reason": "Replaces obvious or mismatched distractors with neighboring actions/explanations and a clearer cue-based task; preserves family and answer identity.",
+        "sourcePages": [
+          3989,
+          4006,
+          4007
+        ]
+      },
+      {
+        "id": "endo-hyper-drug-delay",
+        "action": "revise",
+        "reason": "Replaces obvious or mismatched distractors with neighboring actions/explanations and a clearer cue-based task; preserves family and answer identity.",
+        "sourcePages": [
+          4012
+        ]
+      },
+      {
+        "id": "endo-hyper-baseline",
+        "action": "revise",
+        "reason": "Replaces obvious or mismatched distractors with neighboring actions/explanations and a clearer cue-based task; preserves family and answer identity.",
+        "sourcePages": [
+          4012,
+          4013
+        ]
+      },
+      {
+        "id": "endo-hyper-toxicity",
+        "action": "revise",
+        "reason": "Replaces obvious or mismatched distractors with neighboring actions/explanations and a clearer cue-based task; preserves family and answer identity.",
+        "sourcePages": [
+          4013
+        ]
+      },
+      {
+        "id": "endo-hyper-relapse",
+        "action": "revise",
+        "reason": "Replaces obvious or mismatched distractors with neighboring actions/explanations and a clearer cue-based task; preserves family and answer identity.",
+        "sourcePages": [
+          4012,
+          4013
+        ]
+      },
+      {
+        "id": "endo-hypo-pattern",
+        "action": "revise",
+        "reason": "Replaces obvious or mismatched distractors with neighboring actions/explanations and a clearer cue-based task; preserves family and answer identity.",
+        "sourcePages": [
+          3989,
+          3997,
+          4032,
+          4051,
+          4052
+        ]
+      },
+      {
+        "id": "endo-hypo-sedative",
+        "action": "revise",
+        "reason": "Replaces obvious or mismatched distractors with neighboring actions/explanations and a clearer cue-based task; preserves family and answer identity.",
+        "sourcePages": [
+          3998,
+          4000,
+          4003
+        ]
+      },
+      {
+        "id": "endo-hypo-warming",
+        "action": "revise",
+        "reason": "Replaces obvious or mismatched distractors with neighboring actions/explanations and a clearer cue-based task; preserves family and answer identity.",
+        "sourcePages": [
+          4000
+        ]
+      },
+      {
+        "id": "endo-hypo-interactions",
+        "action": "revise",
+        "reason": "Replaces obvious or mismatched distractors with neighboring actions/explanations and a clearer cue-based task; preserves family and answer identity.",
+        "sourcePages": [
+          4000
+        ]
+      },
+      {
+        "id": "endo-add-primary",
+        "action": "revise",
+        "reason": "Replaces obvious or mismatched distractors with neighboring actions/explanations and a clearer cue-based task; preserves family and answer identity.",
+        "sourcePages": [
+          4051,
+          4052
+        ]
+      },
+      {
+        "id": "endo-add-hormone",
+        "action": "revise",
+        "reason": "Replaces obvious or mismatched distractors with neighboring actions/explanations and a clearer cue-based task; preserves family and answer identity.",
+        "sourcePages": [
+          4051,
+          4052,
+          4056
+        ]
+      },
+      {
+        "id": "endo-add-volume",
+        "action": "revise",
+        "reason": "Replaces obvious or mismatched distractors with neighboring actions/explanations and a clearer cue-based task; preserves family and answer identity.",
+        "sourcePages": [
+          4053,
+          4054
+        ]
+      },
+      {
+        "id": "endo-add-crisis",
+        "action": "revise",
+        "reason": "Replaces obvious or mismatched distractors with neighboring actions/explanations and a clearer cue-based task; preserves family and answer identity.",
+        "sourcePages": [
+          4052,
+          4053
+        ]
+      },
+      {
+        "id": "endo-add-activity",
+        "action": "revise",
+        "reason": "Replaces obvious or mismatched distractors with neighboring actions/explanations and a clearer cue-based task; preserves family and answer identity.",
+        "sourcePages": [
+          4054,
+          4056
+        ]
+      },
+      {
+        "id": "endo-cush-causes",
+        "action": "revise",
+        "reason": "Replaces obvious or mismatched distractors with neighboring actions/explanations and a clearer cue-based task; preserves family and answer identity.",
+        "sourcePages": [
+          4056,
+          4063
+        ]
+      },
+      {
+        "id": "endo-cush-infection",
+        "action": "revise",
+        "reason": "Replaces obvious or mismatched distractors with neighboring actions/explanations and a clearer cue-based task; preserves family and answer identity.",
+        "sourcePages": [
+          4063,
+          4065
+        ]
+      },
+      {
+        "id": "endo-cush-activity",
+        "action": "revise",
+        "reason": "Replaces obvious or mismatched distractors with neighboring actions/explanations and a clearer cue-based task; preserves family and answer identity.",
+        "sourcePages": [
+          4063,
+          4064
+        ]
+      },
+      {
+        "id": "endo-pheo-recognition",
+        "action": "revise",
+        "reason": "Replaces obvious or mismatched distractors with neighboring actions/explanations and a clearer cue-based task; preserves family and answer identity.",
+        "sourcePages": [
+          3911,
+          4006,
+          4007,
+          4045,
+          4046,
+          4057
+        ]
+      },
+      {
+        "id": "endo-pheo-glucose",
+        "action": "revise",
+        "reason": "Replaces obvious or mismatched distractors with neighboring actions/explanations and a clearer cue-based task; preserves family and answer identity.",
+        "sourcePages": [
+          3850,
+          3851,
+          4045,
+          4057
+        ]
+      },
+      {
+        "id": "endo-dm-unawareness",
+        "action": "revise",
+        "reason": "Replaces obvious or mismatched distractors with neighboring actions/explanations and a clearer cue-based task; preserves family and answer identity.",
+        "sourcePages": [
+          3911,
+          3912,
+          3913
+        ]
+      },
+      {
+        "id": "v3-p14-bile-cluster",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives.",
+        "sourcePages": [
+          3832
+        ]
+      },
+      {
+        "id": "v3-p14-bile-nutrition",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives.",
+        "sourcePages": [
+          3832,
+          3835,
+          3836
+        ]
+      },
+      {
+        "id": "v3-p14-operation-specific",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives.",
+        "sourcePages": [
+          3832,
+          3833,
+          3835,
+          3836
+        ]
+      },
+      {
+        "id": "v3-p14-postop-monitoring",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives.",
+        "sourcePages": [
+          3833,
+          3835
+        ]
+      },
+      {
+        "id": "v3-p14-home-evidence",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives.",
+        "sourcePages": [
+          3835,
+          3836
+        ]
+      },
+      {
+        "id": "v3-p14-recovery-explain",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives.",
+        "sourcePages": [
+          3833,
+          3835,
+          3836
+        ]
+      },
+      {
+        "id": "v3-p15-metastatic-origin",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives.",
+        "sourcePages": [
+          3742,
+          3743
+        ]
+      },
+      {
+        "id": "v3-p15-no-jaundice",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives.",
+        "sourcePages": [
+          3743,
+          3744
+        ]
+      },
+      {
+        "id": "v3-p15-drain-clean-care",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives.",
+        "sourcePages": [
+          3748,
+          3749
+        ]
+      },
+      {
+        "id": "v3-p15-irrigation-return-demo",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives.",
+        "sourcePages": [
+          3749
+        ]
+      },
+      {
+        "id": "v3-p15-postop-trend",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives.",
+        "sourcePages": [
+          3748
+        ]
+      },
+      {
+        "id": "v3-p15-home-evaluation",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives.",
+        "sourcePages": [
+          3748,
+          3749
+        ]
+      },
+      {
+        "id": "v3-p16-obstruction-infection",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives.",
+        "sourcePages": [
+          1741
+        ]
+      },
+      {
+        "id": "v3-p16-resectability-reserve",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives.",
+        "sourcePages": [
+          1741,
+          1742
+        ]
+      },
+      {
+        "id": "v3-p16-bronchoscopy-prep",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives.",
+        "sourcePages": [
+          1433,
+          1434
+        ]
+      },
+      {
+        "id": "v3-p16-bronchoscopy-recovery",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives.",
+        "sourcePages": [
+          1434
+        ]
+      },
+      {
+        "id": "v3-p16-analgesia-function",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives.",
+        "sourcePages": [
+          1534,
+          1539
+        ]
+      },
+      {
+        "id": "v3-p16-response-evaluation",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives.",
+        "sourcePages": [
+          1534,
+          1539
+        ]
+      },
+      {
+        "id": "v3-p19-bleeding-context",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives.",
+        "sourcePages": [
+          2562,
+          2563,
+          2565
+        ]
+      },
+      {
+        "id": "v3-p19-clumping-result",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives.",
+        "sourcePages": [
+          2560
+        ]
+      },
+      {
+        "id": "v3-p19-splenectomy-followup",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives.",
+        "sourcePages": [
+          2564
+        ]
+      },
+      {
+        "id": "v3-p19-medication-reconcile",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives.",
+        "sourcePages": [
+          2563,
+          2565
+        ]
+      },
+      {
+        "id": "v3-p19-headache-change",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives.",
+        "sourcePages": [
+          2562,
+          2565
+        ]
+      },
+      {
+        "id": "v3-p19-evaluate-safe-outcome",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives.",
+        "sourcePages": [
+          2562,
+          2563,
+          2565
+        ]
+      },
+      {
+        "id": "v3-pan-case-perfusion",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives. Final plausibility pass distinguishes neighboring assessment and follow-up tasks using the current cues and timing.",
+        "sourcePages": [
+          3833,
+          3835
+        ]
+      },
+      {
+        "id": "v3-pan-case-organ-trend",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives. Final plausibility pass distinguishes neighboring assessment and follow-up tasks using the current cues and timing.",
+        "sourcePages": [
+          3835
+        ]
+      },
+      {
+        "id": "v3-pan-case-home-plan",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives. Final plausibility pass distinguishes neighboring assessment and follow-up tasks using the current cues and timing.",
+        "sourcePages": [
+          3835,
+          3836
+        ]
+      },
+      {
+        "id": "v3-itp-case-mucosa",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives. Final plausibility pass distinguishes neighboring assessment and follow-up tasks using the current cues and timing.",
+        "sourcePages": [
+          2562,
+          2563,
+          2565
+        ]
+      },
+      {
+        "id": "v3-itp-case-neurologic",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives. Final plausibility pass distinguishes neighboring assessment and follow-up tasks using the current cues and timing.",
+        "sourcePages": [
+          2565
+        ]
+      },
+      {
+        "id": "v3-itp-case-recovery",
+        "action": "add",
+        "reason": "New authored clinical decision with source-linked feedback and competing alternatives. Final plausibility pass distinguishes neighboring assessment and follow-up tasks using the current cues and timing.",
+        "sourcePages": [
+          2563,
+          2565
+        ]
+      },
+      {
+        "id": "onc-9-m-spike-differential",
+        "action": "revise",
+        "reason": "Context and alternatives revised to distinguish competing assessments, purposes or timing while retaining the original family. Final plausibility pass distinguishes neighboring assessment and follow-up tasks using the current cues and timing.",
+        "sourcePages": [
+          2683,
+          2688
+        ]
+      },
+      {
+        "id": "onc-9-nsaid-renal-review",
+        "action": "revise",
+        "reason": "Context and alternatives revised to distinguish competing assessments, purposes or timing while retaining the original family. Final plausibility pass distinguishes neighboring assessment and follow-up tasks using the current cues and timing.",
+        "sourcePages": [
+          2693
+        ]
+      },
+      {
+        "id": "onc-9-neuropathy-function",
+        "action": "revise",
+        "reason": "Context and alternatives revised to distinguish competing assessments, purposes or timing while retaining the original family. Final plausibility pass distinguishes neighboring assessment and follow-up tasks using the current cues and timing.",
+        "sourcePages": [
+          2695
+        ]
+      },
+      {
+        "id": "onc-9-transplant-goal",
+        "action": "revise",
+        "reason": "Context and alternatives revised to distinguish competing assessments, purposes or timing while retaining the original family. Final plausibility pass distinguishes neighboring assessment and follow-up tasks using the current cues and timing.",
+        "sourcePages": [
+          2688,
+          2689
+        ]
+      },
+      {
+        "id": "onc-10-imaging-tissue",
+        "action": "revise",
+        "reason": "Context and alternatives revised to distinguish competing assessments, purposes or timing while retaining the original family. Final plausibility pass distinguishes neighboring assessment and follow-up tasks using the current cues and timing.",
+        "sourcePages": [
+          4547
+        ]
+      },
+      {
+        "id": "onc-10-duct-invasion",
+        "action": "revise",
+        "reason": "Context and alternatives revised to distinguish competing assessments, purposes or timing while retaining the original family. Final plausibility pass distinguishes neighboring assessment and follow-up tasks using the current cues and timing.",
+        "sourcePages": [
+          4557
+        ]
+      },
+      {
+        "id": "onc-10-postoperative-bleeding",
+        "action": "revise",
+        "reason": "Context and alternatives revised to distinguish competing assessments, purposes or timing while retaining the original family. Final plausibility pass distinguishes neighboring assessment and follow-up tasks using the current cues and timing.",
+        "sourcePages": [
+          4576
+        ]
+      },
+      {
+        "id": "onc-10-tamoxifen-warnings",
+        "action": "revise",
+        "reason": "Context and alternatives revised to distinguish competing assessments, purposes or timing while retaining the original family. Final plausibility pass distinguishes neighboring assessment and follow-up tasks using the current cues and timing.",
+        "sourcePages": [
+          4592,
+          4594
+        ]
+      },
+      {
+        "id": "onc-11-cea-limit",
+        "action": "revise",
+        "reason": "Context and alternatives revised to distinguish competing assessments, purposes or timing while retaining the original family. Final plausibility pass distinguishes neighboring assessment and follow-up tasks using the current cues and timing.",
+        "sourcePages": [
+          3561
+        ]
+      },
+      {
+        "id": "onc-11-leakage-skin",
+        "action": "revise",
+        "reason": "Context and alternatives revised to distinguish competing assessments, purposes or timing while retaining the original family. Final plausibility pass distinguishes neighboring assessment and follow-up tasks using the current cues and timing.",
+        "sourcePages": [
+          3550,
+          3551
+        ]
+      },
+      {
+        "id": "onc-11-output-depletion",
+        "action": "revise",
+        "reason": "Context and alternatives revised to distinguish competing assessments, purposes or timing while retaining the original family. Final plausibility pass distinguishes neighboring assessment and follow-up tasks using the current cues and timing.",
+        "sourcePages": [
+          3555,
+          3571
+        ]
+      },
+      {
+        "id": "onc-12-lymphatic-pattern",
+        "action": "revise",
+        "reason": "Context and alternatives revised to distinguish competing assessments, purposes or timing while retaining the original family. Final plausibility pass distinguishes neighboring assessment and follow-up tasks using the current cues and timing.",
+        "sourcePages": [
+          2669,
+          2670,
+          2671
+        ]
+      },
+      {
+        "id": "onc-12-late-followup",
+        "action": "revise",
+        "reason": "Context and alternatives revised to distinguish competing assessments, purposes or timing while retaining the original family. Final plausibility pass distinguishes neighboring assessment and follow-up tasks using the current cues and timing.",
+        "sourcePages": [
+          2674,
+          2680,
+          2681
+        ]
+      },
+      {
+        "id": "onc-13-abnormal-count",
+        "action": "revise",
+        "reason": "Context and alternatives revised to distinguish competing assessments, purposes or timing while retaining the original family. Final plausibility pass distinguishes neighboring assessment and follow-up tasks using the current cues and timing.",
+        "sourcePages": [
+          2618,
+          2619
+        ]
+      },
+      {
+        "id": "onc-13-cml-target",
+        "action": "revise",
+        "reason": "Context and alternatives revised to distinguish competing assessments, purposes or timing while retaining the original family. Final plausibility pass distinguishes neighboring assessment and follow-up tasks using the current cues and timing.",
+        "sourcePages": [
+          2627,
+          2628
+        ]
+      },
+      {
+        "id": "onc-13-fluid-balance-evaluation",
+        "action": "revise",
+        "reason": "Context and alternatives revised to distinguish competing assessments, purposes or timing while retaining the original family. Final plausibility pass distinguishes neighboring assessment and follow-up tasks using the current cues and timing.",
+        "sourcePages": [
+          2640,
+          2641
+        ]
+      },
+      {
+        "id": "onc-17-cd4-viral-load",
+        "action": "revise",
+        "reason": "Context and alternatives revised to distinguish competing assessments, purposes or timing while retaining the original family. Final plausibility pass distinguishes neighboring assessment and follow-up tasks using the current cues and timing.",
+        "sourcePages": [
+          2782,
+          2784
+        ]
+      },
+      {
+        "id": "onc-17-art-count-context",
+        "action": "revise",
+        "reason": "Context and alternatives revised to distinguish competing assessments, purposes or timing while retaining the original family. Final plausibility pass distinguishes neighboring assessment and follow-up tasks using the current cues and timing.",
+        "sourcePages": [
+          2777,
+          2782,
+          2783
+        ]
+      },
+      {
+        "id": "onc-18-ana-context",
+        "action": "revise",
+        "reason": "Context and alternatives revised to distinguish competing assessments, purposes or timing while retaining the original family. Final plausibility pass distinguishes neighboring assessment and follow-up tasks using the current cues and timing.",
+        "sourcePages": [
+          2904,
+          2930,
+          2931
+        ]
+      },
+      {
+        "id": "onc-18-uv-teaching",
+        "action": "revise",
+        "reason": "Context and alternatives revised to distinguish competing assessments, purposes or timing while retaining the original family. Final plausibility pass distinguishes neighboring assessment and follow-up tasks using the current cues and timing.",
+        "sourcePages": [
+          2933
+        ]
+      },
+      {
+        "id": "v3-myeloma-protein-next-data",
+        "action": "add",
+        "reason": "Changes from an isolated M spike to new organ-effect data and asks why the evolving evidence matters.",
+        "sourcePages": [
+          2683,
+          2688
+        ]
+      },
+      {
+        "id": "v3-myeloma-analgesia-response",
+        "action": "add",
+        "reason": "Changes the task from choosing a safe initial action to evaluating persistent pain after that action.",
+        "sourcePages": [
+          2693
+        ]
+      },
+      {
+        "id": "v3-myeloma-neuropathy-teachback",
+        "action": "add",
+        "reason": "Uses home-task impairment and teach-back rather than merely recognizing numbness at the clinic.",
+        "sourcePages": [
+          2695
+        ]
+      },
+      {
+        "id": "v3-myeloma-fitness-selection",
+        "action": "add",
+        "reason": "Changes from explaining remission to interpreting individualized selection across two patients.",
+        "sourcePages": [
+          2688,
+          2689
+        ]
+      },
+      {
+        "id": "v3-breast-diagnostic-question",
+        "action": "add",
+        "reason": "Asks the learner to identify the information added by a test rather than repeat the initial mammogram/biopsy sequence.",
+        "sourcePages": [
+          4547
+        ]
+      },
+      {
+        "id": "v3-dcis-planning-data",
+        "action": "add",
+        "reason": "Moves from naming duct confinement to explaining additional management evidence within that diagnosis.",
+        "sourcePages": [
+          4557
+        ]
+      },
+      {
+        "id": "v3-tamoxifen-followup-report",
+        "action": "add",
+        "reason": "Tests transfer from recognizing a two-finding adverse cluster to correcting a specific reporting misconception.",
+        "sourcePages": [
+          4592,
+          4594
+        ]
+      },
+      {
+        "id": "v3-colon-marker-followup",
+        "action": "add",
+        "reason": "Moves from a non-elevated diagnostic marker to a changing follow-up marker with new symptoms.",
+        "sourcePages": [
+          3561
+        ]
+      },
+      {
+        "id": "v3-hodgkin-late-plan",
+        "action": "add",
+        "reason": "Uses the content of a survivorship plan rather than simply asking whether follow-up can stop.",
+        "sourcePages": [
+          2674,
+          2680,
+          2681
+        ]
+      },
+      {
+        "id": "v3-leukemia-count-teachback",
+        "action": "add",
+        "reason": "Converts an infection presentation into a teach-back explanation of cell number versus function.",
+        "sourcePages": [
+          2618,
+          2619
+        ]
+      },
+      {
+        "id": "v3-hiv-monitoring-purpose",
+        "action": "add",
+        "reason": "Tests recognition of the measurement target from a different patient question rather than a memorized paired definition.",
+        "sourcePages": [
+          2782,
+          2784
+        ]
+      },
+      {
+        "id": "v3-sle-prevention-evaluation",
+        "action": "add",
+        "reason": "Changes from selecting advice to evaluating a patient’s concrete prevention plan.",
+        "sourcePages": [
+          2933
+        ]
+      },
+      {
+        "id": "v3-empyema-restriction",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1701,
+          1702
+        ]
+      },
+      {
+        "id": "v3-empyema-masked-presentation",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1701
+        ]
+      },
+      {
+        "id": "v3-empyema-diagnostic-purpose",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1701
+        ]
+      },
+      {
+        "id": "v3-empyema-stage-choice",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1701,
+          1702
+        ]
+      },
+      {
+        "id": "v3-empyema-treatment-evaluation",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1701,
+          1702
+        ]
+      },
+      {
+        "id": "v3-empyema-home-plan",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation.",
+        "sourcePages": [
+          1702
+        ]
+      },
+      {
+        "id": "v3-cf-lung-nutrition",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1841,
+          1844
+        ]
+      },
+      {
+        "id": "v3-cf-culture-purpose",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1842,
+          1843
+        ]
+      },
+      {
+        "id": "v3-cf-drug-purpose",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1842,
+          1843
+        ]
+      },
+      {
+        "id": "v3-cf-enzyme-timing",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1844,
+          1845
+        ]
+      },
+      {
+        "id": "v3-cf-exacerbation-priority",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1842,
+          1843,
+          1845
+        ]
+      },
+      {
+        "id": "v3-cf-feasible-plan",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation.",
+        "sourcePages": [
+          1844,
+          1845
+        ]
+      },
+      {
+        "id": "v3-phos-high-tingling",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          882,
+          883
+        ]
+      },
+      {
+        "id": "v3-phos-high-renal-review",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          882,
+          883,
+          884
+        ]
+      },
+      {
+        "id": "v3-phos-high-food-plan",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          883
+        ]
+      },
+      {
+        "id": "v3-phos-high-otc",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          883,
+          884
+        ]
+      },
+      {
+        "id": "v3-phos-high-outcomes",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          882,
+          883,
+          884
+        ]
+      },
+      {
+        "id": "v3-phos-high-airway",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation.",
+        "sourcePages": [
+          866,
+          869,
+          882,
+          883
+        ]
+      },
+      {
+        "id": "v3-phos-low-refeeding-risk",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          879,
+          880,
+          881,
+          882
+        ]
+      },
+      {
+        "id": "v3-phos-low-muscle",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          878,
+          880,
+          881
+        ]
+      },
+      {
+        "id": "v3-phos-low-gradual-feeding",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          879,
+          881,
+          882
+        ]
+      },
+      {
+        "id": "v3-phos-low-iv-monitor",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          881,
+          882
+        ]
+      },
+      {
+        "id": "v3-phos-low-route",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          881,
+          882
+        ]
+      },
+      {
+        "id": "v3-phos-low-evaluation",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation.",
+        "sourcePages": [
+          880,
+          881,
+          882
+        ]
+      },
+      {
+        "id": "resp-p20-01-v3-negative-test-benefit",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1774,
+          1783,
+          1790
+        ]
+      },
+      {
+        "id": "resp-p20-02-v3-test-selection",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1783
+        ]
+      },
+      {
+        "id": "resp-p20-08-v3-technique-correction",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1803
+        ]
+      },
+      {
+        "id": "resp-p21-01-v3-between-episode-explanation",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1774,
+          1819,
+          1825
+        ]
+      },
+      {
+        "id": "resp-p21-04-v3-invalid-attempt",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1833,
+          1834
+        ]
+      },
+      {
+        "id": "resp-p22-01-v3-shunt-versus-dead-space",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1706,
+          1719
+        ]
+      },
+      {
+        "id": "resp-p22-08-v3-oxygenation-circulation",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1708,
+          1709
+        ]
+      },
+      {
+        "id": "resp-p24-01-v3-right-heart-consequence",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1719
+        ]
+      },
+      {
+        "id": "resp-p24-02-v3-risk-before-reassurance",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1720
+        ]
+      },
+      {
+        "id": "resp-p24-03-v3-expectation-after-dose",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1723,
+          2356
+        ]
+      },
+      {
+        "id": "core-fv-w2-v3-reassess-during-replacement",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          830,
+          831
+        ]
+      },
+      {
+        "id": "core-k-w3-v3-recurrent-deficit-review",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          852,
+          856,
+          857
+        ]
+      },
+      {
+        "id": "v3-case-empyema-1",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1701
+        ]
+      },
+      {
+        "id": "v3-case-empyema-2",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1701,
+          1702
+        ]
+      },
+      {
+        "id": "v3-case-empyema-3",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation.",
+        "sourcePages": [
+          1701,
+          1702
+        ]
+      },
+      {
+        "id": "v3-case-cf-1",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1841,
+          1842,
+          1843,
+          1845
+        ]
+      },
+      {
+        "id": "v3-case-cf-2",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1842,
+          1843
+        ]
+      },
+      {
+        "id": "v3-case-cf-3",
+        "action": "add",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation.",
+        "sourcePages": [
+          1841,
+          1844,
+          1845
+        ]
+      },
+      {
+        "id": "resp-p20-01",
+        "action": "revise",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1774,
+          1783,
+          1790
+        ]
+      },
+      {
+        "id": "resp-p20-02",
+        "action": "revise",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1783
+        ]
+      },
+      {
+        "id": "resp-p20-08",
+        "action": "revise",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1803
+        ]
+      },
+      {
+        "id": "resp-p21-01",
+        "action": "revise",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1774,
+          1819,
+          1825
+        ]
+      },
+      {
+        "id": "resp-p21-02",
+        "action": "revise",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1825
+        ]
+      },
+      {
+        "id": "resp-p21-04",
+        "action": "revise",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1833,
+          1834
+        ]
+      },
+      {
+        "id": "resp-p22-01",
+        "action": "revise",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1706
+        ]
+      },
+      {
+        "id": "resp-p22-02",
+        "action": "revise",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1708,
+          1709
+        ]
+      },
+      {
+        "id": "resp-p22-08",
+        "action": "revise",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1708,
+          1709
+        ]
+      },
+      {
+        "id": "resp-p24-01",
+        "action": "revise",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1719
+        ]
+      },
+      {
+        "id": "resp-p24-02",
+        "action": "revise",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1720
+        ]
+      },
+      {
+        "id": "resp-p24-03",
+        "action": "revise",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          1723,
+          2356
+        ]
+      },
+      {
+        "id": "core-fv-w1",
+        "action": "revise",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          827,
+          828,
+          831
+        ]
+      },
+      {
+        "id": "core-fv-w2",
+        "action": "revise",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          830,
+          831
+        ]
+      },
+      {
+        "id": "core-fv-w6",
+        "action": "revise",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          838,
+          839
+        ]
+      },
+      {
+        "id": "core-k-w1",
+        "action": "revise",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          852,
+          853,
+          854,
+          855
+        ]
+      },
+      {
+        "id": "core-k-w3",
+        "action": "revise",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          852,
+          856,
+          857
+        ]
+      },
+      {
+        "id": "core-k-w6",
+        "action": "revise",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          851,
+          860,
+          861
+        ]
+      },
+      {
+        "id": "core-ca-w2",
+        "action": "revise",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          863,
+          866,
+          867
+        ]
+      },
+      {
+        "id": "core-ca-w3",
+        "action": "revise",
+        "reason": "Original source-based task and option review; stronger decision context, distinct target and every-option explanation. Final parallel-option pass uses clinically relevant competing purposes or assessments; timing and the stated task distinguish the best answer.",
+        "sourcePages": [
+          867,
+          868
+        ]
+      },
+      {
+        "id": "v3-cf-genotype-selection",
+        "action": "add",
+        "reason": "Closes the expanded written-mode gap for genotype-specific CFTR treatment selection while distinguishing protein-function improvement from inherited gene correction. No drug choice, dosing or current approval claim is assessed.",
+        "sourcePages": [
+          1844
+        ]
+      }
+    ],
+    "sourceChecks": [
+      {
+        "pages": [
+          4031,
+          4032,
+          4033,
+          4034,
+          4036,
+          4037,
+          4038,
+          4039
+        ],
+        "note": "Reviewed complete extracted parathyroid pages: hormone/mineral pattern, stable mobility/hydration, crisis overload context, postoperative reversal, tetany, cardiac calcium/digitalis precautions, chronic teaching. Direct original PDF page4037 reread.",
+        "authority": "Brunner & Suddarth 14th edition uploaded PDF; one-based PDF pages",
+        "method": "Complete relevant verified source extracts reviewed; direct original PDF spot reread."
+      },
+      {
+        "pages": [
+          3983,
+          3984,
+          3985,
+          3986,
+          842,
+          844,
+          845,
+          846,
+          849,
+          850
+        ],
+        "note": "Reviewed complete source extracts for DI/SIADH and sodium management: paired findings, water access, supervised deprivation stopping signs, differentiated nephrogenic care, neurologic deterioration, correction hazards. No universal rate adopted.",
+        "authority": "Brunner & Suddarth 14th edition uploaded PDF; one-based PDF pages",
+        "method": "Complete relevant verified source extracts reviewed; direct original PDF spot reread."
+      },
+      {
+        "pages": [
+          3989,
+          3997,
+          3998,
+          3999,
+          4000,
+          4003,
+          4006,
+          4007,
+          4010,
+          4011,
+          4012,
+          4013,
+          4018,
+          4027,
+          4028
+        ],
+        "note": "Reviewed thyroid excerpts for mechanism, early drug delay, baseline monitoring, infection warning, replacement cardiac/respiratory precautions, and warming. Source conflicts remain excluded from new questions.",
+        "authority": "Brunner & Suddarth 14th edition uploaded PDF; one-based PDF pages",
+        "method": "Complete relevant verified source extracts reviewed; direct original PDF spot reread."
+      },
+      {
+        "pages": [
+          4051,
+          4052,
+          4053,
+          4054,
+          4056,
+          4057,
+          4063,
+          4064,
+          4065,
+          4045,
+          4046,
+          4047,
+          4048,
+          4049
+        ],
+        "note": "Reviewed complete relevant adrenal extracts: primary/secondary patterns, stable orthostatic assessment versus crisis support, gradual activity, Cushing masked infection, catecholamine glucose and postoperative reversal.",
+        "authority": "Brunner & Suddarth 14th edition uploaded PDF; one-based PDF pages",
+        "method": "Complete relevant verified source extracts reviewed; direct original PDF spot reread."
+      },
+      {
+        "pages": [
+          3850,
+          3851,
+          3869,
+          3874,
+          3910,
+          3911,
+          3912,
+          3913
+        ],
+        "note": "Reviewed diabetes excerpts for autonomic warning loss and A1C-versus-spot-sampling distinction; no new dose algorithm.",
+        "authority": "Brunner & Suddarth 14th edition uploaded PDF; one-based PDF pages",
+        "method": "Complete relevant verified source extracts reviewed; direct original PDF spot reread."
+      },
+      {
+        "pages": [
+          1433,
+          1434,
+          1522,
+          1534,
+          1539,
+          1735,
+          1736,
+          1741,
+          1742
+        ],
+        "note": "Complete textbook pages extracted directly for lung mechanism, functional reserve, bronchoscopy and post-thoracotomy response; dose and positioning conflicts not extended."
+      },
+      {
+        "pages": [
+          2560,
+          2561,
+          2562,
+          2563,
+          2564,
+          2565
+        ],
+        "note": "Complete pages read for artifact, ITP wet/dry bleeding, patient context, neurologic warning, practical precautions and splenectomy limits. Routine platelet-transfusion discouragement is not converted into a never rule; no doses added."
+      },
+      {
+        "pages": [
+          3742,
+          3743,
+          3744,
+          3745,
+          3746,
+          3748,
+          3749
+        ],
+        "note": "Complete pages checked for primary versus metastatic liver tumors, obstruction, postoperative monitoring and actual prescribed biliary catheter care. Source TARE/TACE wording not used as a test item."
+      },
+      {
+        "pages": [
+          3827,
+          3828,
+          3829,
+          3830,
+          3832,
+          3833,
+          3835,
+          3836
+        ],
+        "note": "Complete pages checked for pancreatic obstruction, malabsorption, postoperative physiology and home function; source pain and procedure-name discrepancies excluded from decisive answers."
+      },
+      {
+        "pages": [
+          2618,
+          2619,
+          2627,
+          2628,
+          2640,
+          2641,
+          2669,
+          2670,
+          2671,
+          2674,
+          2680,
+          2681,
+          2683,
+          2688,
+          2689,
+          2693,
+          2695,
+          2777,
+          2782,
+          2783,
+          2784,
+          2904,
+          2930,
+          2931,
+          2933,
+          3550,
+          3551,
+          3555,
+          3561,
+          3571,
+          4547,
+          4557,
+          4576,
+          4592,
+          4594
+        ],
+        "note": "Existing oncology/immune families rechecked using source extracts and complete relevant PDF pages; cases do not assign unverified Hodgkin stage criteria and source-specific qualifications remain."
+      },
+      {
+        "pages": [
+          2903,
+          2904,
+          2930,
+          2931
+        ],
+        "note": "Rendered and visually inspected Table 38-1 across PDF pages 2903-2904. ANA positivity in several other diseases and some healthy adults is visible. The conflicting exceptional-specificity phrase in SLE prose remains flagged; no accuracy percentage was invented."
+      },
+      {
+        "pages": [
+          2693,
+          2695,
+          4576,
+          3551,
+          3555,
+          2562,
+          2563,
+          2565,
+          3833,
+          3835,
+          2933
+        ],
+        "note": "Final competing-action review replaced irrelevant or conspicuously unsafe distractors with neighboring pain, device, measurement, fatigue, medicine, hemostasis and organ-surveillance tasks. Correct answers and original source limits retained; timing/current-cue distinctions explain why alternatives are lower priority or incomplete."
+      },
+      {
+        "pages": [
+          1700,
+          1701,
+          1702
+        ],
+        "notes": "Complete text directly extracted and checked: empyema progression, muted presentation, CT/thoracentesis, stage-dependent drainage, decortication, expansion outcomes and home drain teaching. No unverified antibiotic/intrapleural/home clamping protocol added."
+      },
+      {
+        "pages": [
+          1840,
+          1841,
+          1842,
+          1843,
+          1844,
+          1845
+        ],
+        "notes": "Complete text directly checked: CFTR mechanism, culture-guided exacerbation treatment, distinct dornase/clearance/nutrition goals, enzymes with meals and reassessed home capacity. Ibuprofen age conflict and unverified current approvals remain excluded."
+      },
+      {
+        "pages": [
+          878,
+          879,
+          880,
+          881,
+          882,
+          883,
+          884,
+          866,
+          869
+        ],
+        "notes": "Complete phosphorus pages checked with linked calcium/airway passage. Avoided erroneous potassium wording in phosphorus-deficiency paragraph and disputed calcium–magnesium product statement; no product-threshold item or dosing algorithm authored."
+      },
+      {
+        "pages": [
+          1774,
+          1783,
+          1790,
+          1803,
+          1819,
+          1825,
+          1833,
+          1834,
+          1706,
+          1708,
+          1709,
+          1719,
+          1720,
+          1723,
+          2356,
+          827,
+          828,
+          830,
+          831,
+          838,
+          839,
+          851,
+          852,
+          853,
+          855,
+          856,
+          857,
+          860,
+          861,
+          863,
+          866,
+          867,
+          868
+        ],
+        "notes": "Directly extracted complete cited text for the new variant decisions and existing distractor revisions; existing lesson/source limitations preserved. Page854 is a figure/table page with no meaningful extracted text and is not used as additional support."
+      },
+      {
+        "pages": [
+          1844
+        ],
+        "notes": "Complete page directly re-read for objective p32-genotype-drug-selection: mutation-specific CFTR modulator examples improve protein/salt-water function without correcting the gene. Historical age/approval examples and the separate ibuprofen age discrepancy are not used to prescribe or assess present-day eligibility."
+      }
+    ]
+  }
 }

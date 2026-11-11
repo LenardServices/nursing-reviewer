@@ -40,7 +40,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p01-hyper-nutrition-objective",
@@ -70,7 +74,11 @@
         "oralItems": 2,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p01-hyper-drug-delay-objective",
@@ -96,11 +104,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p01-hyper-baseline-objective",
@@ -127,11 +139,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p01-hyper-toxicity-objective",
@@ -161,7 +177,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p01-hyper-neck-objective",
@@ -192,7 +212,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p01-hyper-storm-objective",
@@ -223,7 +247,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p01-hyper-relapse-objective",
@@ -250,11 +278,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p01-hypo-pattern-objective",
@@ -281,11 +313,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p01-hypo-history-objective",
@@ -315,7 +351,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p01-hypo-cardiac-objective",
@@ -346,7 +386,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p01-hypo-sedative-objective",
@@ -374,11 +418,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p01-hypo-coma-objective",
@@ -410,7 +458,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p01-hypo-warming-objective",
@@ -436,11 +488,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p01-hypo-adherence-objective",
@@ -471,7 +527,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p01-hypo-interactions-objective",
@@ -497,11 +557,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p01-explain-the-purpose-and-dose-specific-precautions-of-radioiodine-treatment",
@@ -531,7 +595,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       }
     ],
     "sourceMap": "PDF 3986-4030, including visually inspected Chart52-4 and Table52-3",
@@ -540,7 +608,7 @@
       "PDF4012 Table52-3 vs prose and PDF4011 Chart52-6: which thionamides inhibit T4-to-T3 conversion"
     ],
     "study": [
-      "# Start here\nThis part covers Hyperthyroidism and Hypothyroidism. Read the physiology and clinical connections, compare the conditions, then explain a decision without looking. Use the learning objectives above to focus your review.\n20 written items and 11 oral prompts are available for this part. Source citations and verification limits remain attached to the explanations.",
+      "# Start here\nThis part covers Hyperthyroidism and Hypothyroidism. Read the physiology and clinical connections, compare the conditions, then explain a decision without looking. Use the learning objectives above to focus your review.\n27 written items and 11 oral prompts are available for this part. Source citations and verification limits remain attached to the explanations.",
       "# THYROID FOUNDATION AND TESTS\n## The feedback loop\nThe hypothalamus releases **thyroid-releasing hormone (TRH)**, which stimulates the anterior pituitary to release **thyroid-stimulating hormone (TSH)**. TSH stimulates thyroid production and release of **thyroxine (T4)** and **triiodothyronine (T3)**. Rising circulating thyroid hormone inhibits further TSH release; falling thyroid hormone increases TSH stimulation. **Euthyroid** means normal thyroid hormone production. (Ch. 52, PDF pp. 3987-3989; Fig. 52-4.)\n\n**Sequence:** hypothalamic TRH -> pituitary TSH -> thyroid T4/T3 -> cellular metabolic activity; circulating T4/T3 -> negative feedback to the pituitary.\n\nThyroid hormones influence oxygen consumption, heat production, vascular resistance, growth, and many organ functions. Excess hormone accelerates metabolism and heightens responses to circulating catecholamines, including epinephrine and norepinephrine. Deficiency slows body functions. This explains why the disorders affect temperature, pulse, bowel activity, energy, and cognition together. (Ch. 52, PDF p. 3989.)\n\n## Reference values stated in this edition\n| Test | Textbook reference range | Why it matters |\n| --- | --- | --- |\n| Serum TSH | 0.4-4.5 mU/L | Primary screening test; the text questions applying the standard range unchanged to older adults. (PDF pp. 3991, 3997.) |\n| Free T4 | 0.9-1.7 ng/dL; 11.5-21.8 pmol/L | Unbound thyroxine; elevated in hyperthyroidism and decreased in hypothyroidism. (PDF pp. 3991-3992.) |\n| Total T4 | 5.4-11.5 micrograms/dL | Includes bound and free hormone; illness, binding changes, and drugs may alter results. (PDF p. 3992.) |\n| Total T3 | 80-200 ng/dL; 1.2-3.1 nmol/L | May identify hyperthyroidism when T4 remains within its range. (PDF p. 3992.) |\n| T3 resin uptake | 25%-35%; relative uptake fraction 0.25-0.35 | Indirect measure of available hormone-binding sites, not the serum T3 concentration. (PDF p. 3993.) |\n\n**Interpretation:** the text directly identifies low TSH with elevated free T4 in hyperthyroidism (PDF pp. 4007-4008). In primary thyroid failure, the feedback mechanism predicts reduced thyroid hormone with increased TSH stimulation; this is an application of the physiology on PDF pages 3987-3989. Central hypothyroidism originates in the pituitary/hypothalamus, so do not assume the same feedback response in every hypothyroid patient (PDF p. 3996).\n\n## Test preparation and procedural care\nCollect a history of thyroid therapy, iodine-containing contrast or preparations, supplements containing kelp/seaweed, and drugs such as amiodarone. Document agents that may affect results in the record and laboratory requisition; do not invent a universal withholding interval. (PDF pp. 3994-3996; Chart 52-2.)\n\nRadioactive iodine uptake measures thyroid uptake after a tracer; thyroid scanning maps distribution and function. Fine-needle aspiration samples a thyroid mass when indicated. The reviewed passage does not give a complete before/during/after nursing protocol for every test: **Not found or could not be verified in the uploaded textbook** within these reviewed sections. (PDF pp. 3993-3995.)",
       "# HYPERTHYROIDISM [W+O]\n## 1. Definition\nHyperthyroidism is excessive thyroid hormone synthesis and secretion and is described as a form of **thyrotoxicosis**, the thyroid-hormone excess state. In plain language, body processes run too rapidly. The section also describes hormone-excess presentations with thyroid inflammation or excessive thyroid hormone ingestion. (Ch. 52, PDF pp. 4006-4007.)\n\n## 2. Causes and risk factors\n- **Graves disease:** the most common cause in the section. Circulating immunoglobulins abnormally stimulate thyroid activity; it is an autoimmune disorder.\n- **Toxic multinodular goiter** and **toxic adenoma:** hormone-producing nodular disease. A goiter is an enlarged thyroid.\n- Other listed causes/presentations include thyroiditis and excessive thyroid hormone intake. Excessive replacement therapy can produce manifestations in someone being treated for hypothyroidism.\n- Graves disease is more common in women. Stress, emotional shock, or infection may precede it, but the text states that the significance of these relationships is not understood; do not present them as proven direct causes. (PDF pp. 4006-4007.)\n\n## 3. Pathophysiology: connect cause to findings\n**Graves autoimmune stimulation -> excess T4/T3 -> accelerated cellular metabolism and greater catecholamine responsiveness -> increased heat production, increased cardiac activity, nervousness/tremor, and increased nutritional requirements.** (PDF pp. 3989, 4006-4007.)\n\n**Increased metabolic demand + increased gastrointestinal activity -> increased appetite but continuing weight loss; diarrhea and sweating -> additional fluid losses.** This is why nutrition, weight, fluid balance, and heart function are assessed together. (PDF pp. 4007, 4017-4018.)\n\n## 4. Signs, symptoms, and deterioration\n| Domain | Findings and clinical meaning |\n| --- | --- |\n| Neurologic / emotional | Nervousness often presents first; irritability, hyperexcitability, apprehension, fine hand tremor, and difficulty resting. |\n| Heat / skin | Heat intolerance, sweating, and warm moist skin; some patients also report dry skin and itching. |\n| Cardiovascular | Palpitations, rapid pulse at rest and exertion, increased pulse pressure, and dysrhythmias. Severe untreated disease may cause myocardial hypertrophy and heart failure. |\n| Nutrition / muscles | Weight loss despite increased appetite; fatigue and weakness, including difficulty rising from a chair or climbing stairs. |\n| Eyes / reproduction | Ophthalmopathy may include exophthalmos, meaning protruding eyes; ocular changes may persist despite treatment. Amenorrhea may occur. |\n\nSource for the table: Ch. 52, PDF pp. 4006-4007. Older adults may instead show anorexia, weight loss, isolated atrial fibrillation, apathy, or worsening angina/heart failure without classic eye signs (PDF pp. 4014-4015).\n\n**Emergency warning:** fever, marked tachycardia, and altered mental status with exaggerated systemic symptoms suggest thyroid storm. Do not dismiss these as ordinary anxiety. (Chart 52-6, PDF pp. 4010-4011.)",
       "# HYPERTHYROIDISM | ASSESS AND TREAT\n## 5. Assessment and diagnostics\nAsk about appetite/weight changes, sweating, bowel activity, sleep, stress, emotional changes, thyroid medication use, and functional weakness. Include family observations because behavior changes may be prominent. Assess pulse/rhythm, blood pressure, heart sounds, peripheral pulses, nutritional status, eyes/vision, and psychological status. (Ch. 52, PDF p. 4017.)\n\nThe gland may be enlarged and soft, with a **thrill** (palpable vibration) or **bruit** (audible vascular sound), reflecting increased blood flow. Use gentle assessment: vigorous thyroid palpation is a listed thyroid-storm precipitant. (PDF pp. 3990, 4007, 4010.)\n\nThe described diagnostic pattern is **decreased TSH, increased free T4, and increased radioactive iodine uptake**. Uptake/scan studies help distinguish causes; avoid making the uptake pattern a substitute for establishing the cause in every hormone-excess presentation. Review the shared test table for ranges and interfering agents. (PDF pp. 4007-4008, 4015.)\n\n## 6. Medical management: purpose and monitoring\n| Treatment | Purpose | Important nursing considerations |\n| --- | --- | --- |\n| Methimazole (MMI; Tapazole) or propylthiouracil (PTU) | Thionamides inhibit thyroid hormone synthesis. | Obtain ordered baseline complete blood count (CBC), including white blood cell differential, and liver profile. Follow symptoms, pulse, weight, goiter size, and thyroid tests. Relief may take weeks because existing hormone remains active. |\n| Beta-adrenergic blockers: propranolol, atenolol, metoprolol | Reduce adrenergic manifestations such as tachycardia, tremor, nervousness, and heat intolerance. | Monitor cardiac status. Table 52-3 directs withholding for bradycardia or decreased cardiac output and caution with heart failure. |\n| Iodine / iodide preparations: potassium iodide, Lugol's solution, saturated solution of potassium iodide (SSKI) | Short-term inhibition of hormone release; used in selected storm or surgical preparation regimens. | Administer as prescribed. The text describes dilution in milk/juice and use of a straw to reduce tooth staining. Watch for iodine toxicity. |\n| Radioactive iodine (iodine-131) | Destroys thyroid cells, reducing hormone output. | Monitor for early worsening and later hypothyroidism. Pregnancy and household exposure precautions are essential. |\n\nSources: Ch. 52, PDF pp. 4008-4014; Table 52-3, PDF p. 4012. The conversion-of-T4-to-T3 wording is inconsistent between table and prose; see the source notes rather than generalizing the mechanism to both thionamides.\n\n**Serious thionamide warning:** fever, sore throat/pharyngitis, mouth ulcers, or another sign of infection can indicate **agranulocytosis**, a marked reduction in granulocytes. The text directs stopping the medication, notifying the primary provider immediately, and obtaining hematologic studies. Rash, urticaria, and thrombocytopenia are also described. PTU has a hepatic-injury risk. (PDF pp. 4012-4013, 4015.)\n\n**Pregnancy note from this edition:** PTU is recommended in the first trimester rather than MMI; because of PTU hepatotoxicity risk, the text describes changing to MMI afterward and during breastfeeding. These are prescribed treatment decisions. (PDF p. 4013.)",
@@ -555,21 +623,22 @@
     ],
     "sourceStatus": "core reviewed; explicit verification limits retained",
     "bankStatus": "available with source limits",
-    "questionCount": 20,
+    "questionCount": 27,
     "familyCount": 17,
     "oralCount": 11,
     "conditionCoverage": [
       {
         "condition": "Hyperthyroidism",
-        "written": 11,
+        "written": 14,
         "oral": 8
       },
       {
         "condition": "Hypothyroidism",
-        "written": 9,
+        "written": 13,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "W+O"
   },
   {
     "id": "p02",
@@ -610,7 +679,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p02-add-labs-objective",
@@ -641,7 +714,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p02-add-hormone-objective",
@@ -671,7 +748,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p02-add-volume-objective",
@@ -698,11 +779,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p02-add-procedure-objective",
@@ -734,7 +819,11 @@
         "oralItems": 2,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p02-add-crisis-objective",
@@ -765,7 +854,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p02-add-activity-objective",
@@ -792,11 +885,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p02-add-home-objective",
@@ -827,7 +924,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       }
     ],
     "sourceMap": "Chapter52: PDF4051-4056 Addison;4040-4044 adrenal physiology;3974-3975 diagnostic principles;4070-4075 corticosteroid therapy; Tables52-4/52-5 visually inspected",
@@ -850,16 +951,17 @@
     ],
     "sourceStatus": "core reviewed; explicit verification limits retained",
     "bankStatus": "available with source limits",
-    "questionCount": 9,
+    "questionCount": 11,
     "familyCount": 8,
     "oralCount": 3,
     "conditionCoverage": [
       {
         "condition": "Addison disease",
-        "written": 9,
+        "written": 11,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "W+O"
   },
   {
     "id": "p03",
@@ -900,7 +1002,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p03-cush-catabolism-objective",
@@ -931,7 +1037,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p03-cush-infection-objective",
@@ -962,7 +1072,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p03-cush-skin-objective",
@@ -994,7 +1108,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p03-cush-activity-objective",
@@ -1021,11 +1139,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p03-cush-monitoring-objective",
@@ -1056,7 +1178,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p03-cush-withdrawal-objective",
@@ -1087,7 +1213,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p03-cush-coping-objective",
@@ -1119,7 +1249,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       }
     ],
     "sourceMap": "Chapter52 PDF4056-4068; Chart52-11 PDF4058-4060 visually inspected; home checklist52-12 PDF4066-4067; glossary3967; Chapter66 transsphenoidal care PDF5229-5231; previous adrenal and corticosteroid sources reused",
@@ -1145,16 +1279,17 @@
     ],
     "sourceStatus": "core reviewed; explicit verification limits retained",
     "bankStatus": "available with source limits",
-    "questionCount": 10,
+    "questionCount": 11,
     "familyCount": 8,
     "oralCount": 3,
     "conditionCoverage": [
       {
         "condition": "Cushing syndrome",
-        "written": 10,
+        "written": 11,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "W+O"
   },
   {
     "id": "p04",
@@ -1195,7 +1330,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p04-pheo-glucose-objective",
@@ -1221,11 +1360,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p04-pheo-sampling-objective",
@@ -1255,7 +1398,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p04-pheo-tests-objective",
@@ -1286,7 +1433,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p04-pheo-blockade-objective",
@@ -1316,7 +1467,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p04-pheo-orthostasis-objective",
@@ -1347,7 +1502,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p04-pheo-postop-objective",
@@ -1377,7 +1536,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p04-pheo-bilateral-objective",
@@ -1407,7 +1570,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       }
     ],
     "sourceMap": "Chapter52 PDF4044-4051 full pheochromocytoma passage and images4046/4048/4049; reused adrenal physiology4040-4044 and insufficiency4051-4055; Ch59 glossary4615 retrograde ejaculation",
@@ -1434,16 +1601,17 @@
     ],
     "sourceStatus": "core reviewed; explicit verification limits retained",
     "bankStatus": "available with source limits",
-    "questionCount": 9,
+    "questionCount": 10,
     "familyCount": 8,
     "oralCount": 3,
     "conditionCoverage": [
       {
         "condition": "Pheochromocytoma",
-        "written": 9,
+        "written": 10,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "W+O"
   },
   {
     "id": "p05",
@@ -1485,7 +1653,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p05-dm-exercise-objective",
@@ -1516,7 +1688,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p05-dm-oral-rescue-objective",
@@ -1548,7 +1724,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p05-dm-nonoral-rescue-objective",
@@ -1580,7 +1760,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p05-dm-unawareness-objective",
@@ -1612,7 +1796,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p05-dm-potassium-objective",
@@ -1643,7 +1831,11 @@
         "oralItems": 2,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p05-dm-resolution-objective",
@@ -1673,7 +1865,11 @@
         "oralItems": 2,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p05-dm-a1c-objective",
@@ -1699,11 +1895,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p05-dm-type2-objective",
@@ -1734,7 +1934,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p05-dm-sickday-objective",
@@ -1764,7 +1968,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p05-dm-insulin-rate-objective",
@@ -1794,7 +2002,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p05-dm-behavior-objective",
@@ -1825,7 +2037,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       }
     ],
     "sourceMap": "Chapter51 PDF3843-3961 relevant passages with parallel source review; image Tables51-3/4/5/6/7/8 and nursing charts inspected; verified hospital hypoglycemia15min repeat statement PDF3956",
@@ -1873,23 +2089,24 @@
     ],
     "sourceStatus": "core reviewed; explicit verification limits retained",
     "bankStatus": "available with source limits",
-    "questionCount": 16,
+    "questionCount": 17,
     "familyCount": 12,
     "oralCount": 8,
     "conditionCoverage": [
       {
         "condition": "Diabetes mellitus",
-        "written": 16,
+        "written": 17,
         "oral": 8
       }
-    ]
+    ],
+    "originalLabel": "W+O"
   },
   {
     "id": "p06",
     "part": 6,
     "title": "Hyperparathyroidism and hypoparathyroidism",
     "group": "Endocrine",
-    "label": "O",
+    "label": "W+O",
     "conditions": [
       "Hyperparathyroidism",
       "Hypoparathyroidism"
@@ -1918,13 +2135,17 @@
         ],
         "sourceStatus": "reviewed against cited uploaded PDF passages",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "endo-oral-hyperpara-nursing-objective",
@@ -1948,13 +2169,17 @@
         ],
         "sourceStatus": "reviewed against cited uploaded PDF passages",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 1,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "endo-oral-hyperpara-priority-objective",
@@ -1978,13 +2203,17 @@
         ],
         "sourceStatus": "reviewed against cited uploaded PDF passages",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "endo-oral-hypopara-concept-objective",
@@ -2009,13 +2238,17 @@
         ],
         "sourceStatus": "reviewed against cited uploaded PDF passages",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "endo-oral-hypopara-nursing-objective",
@@ -2039,13 +2272,17 @@
         ],
         "sourceStatus": "reviewed against cited uploaded PDF passages",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 3,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "endo-oral-hypopara-priority-objective",
@@ -2070,13 +2307,17 @@
         ],
         "sourceStatus": "reviewed against cited uploaded PDF passages",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 4,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "p06-explain-postoperative-monitoring-for-a-shift-from-high-to-low-calcium",
@@ -2099,13 +2340,17 @@
         ],
         "sourceStatus": "source-checked teaching and dedicated oral assessment available",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 1,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       }
     ],
     "sourceMap": "Chapter52 PDF4030-4040; related neck surgery4027-4029; Chapter13 calcium863-872; Fig13-7 PDF865 and key wordings visually checked",
@@ -2134,28 +2379,30 @@
     ],
     "sourceStatus": "core reviewed; explicit verification limits retained",
     "bankStatus": "available with source limits",
-    "questionCount": 0,
-    "familyCount": 0,
+    "questionCount": 15,
+    "familyCount": 15,
     "oralCount": 7,
     "conditionCoverage": [
       {
         "condition": "Hyperparathyroidism",
-        "written": 0,
+        "written": 6,
         "oral": 4
       },
       {
         "condition": "Hypoparathyroidism",
-        "written": 0,
+        "written": 9,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "O",
+    "practiceExpansion": "Written practice added beyond the original oral-only assessment scope."
   },
   {
     "id": "p07",
     "part": 7,
     "title": "Syndrome of inappropriate antidiuretic hormone secretion (SIADH)",
     "group": "Endocrine",
-    "label": "O",
+    "label": "W+O",
     "conditions": [
       "SIADH"
     ],
@@ -2190,13 +2437,17 @@
         ],
         "sourceStatus": "reviewed against cited uploaded PDF passages",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 4,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "endo-oral-siadh-nursing-objective",
@@ -2228,13 +2479,17 @@
         ],
         "sourceStatus": "reviewed against cited uploaded PDF passages",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "endo-oral-siadh-priority-objective",
@@ -2260,13 +2515,17 @@
         ],
         "sourceStatus": "reviewed against cited uploaded PDF passages",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 3,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       }
     ],
     "sourceMap": "Chapter52 PDF3979 and3983-3986; Chapter13 osmolality818 and sodium840-847; Chapter53 PDF4118; Chapter66 SIADH5193; key images and Table13-6 visually checked",
@@ -2295,23 +2554,25 @@
     ],
     "sourceStatus": "core reviewed; explicit verification limits retained",
     "bankStatus": "available with source limits",
-    "questionCount": 0,
-    "familyCount": 0,
+    "questionCount": 9,
+    "familyCount": 9,
     "oralCount": 3,
     "conditionCoverage": [
       {
         "condition": "SIADH",
-        "written": 0,
+        "written": 9,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "O",
+    "practiceExpansion": "Written practice added beyond the original oral-only assessment scope."
   },
   {
     "id": "p08",
     "part": 8,
     "title": "Diabetes insipidus",
     "group": "Endocrine",
-    "label": "O",
+    "label": "W+O",
     "conditions": [
       "Diabetes insipidus"
     ],
@@ -2346,13 +2607,17 @@
         ],
         "sourceStatus": "reviewed against cited uploaded PDF passages",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 1,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "endo-oral-di-nursing-objective",
@@ -2384,13 +2649,17 @@
         ],
         "sourceStatus": "reviewed against cited uploaded PDF passages",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 3,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "endo-oral-di-priority-objective",
@@ -2422,13 +2691,17 @@
         ],
         "sourceStatus": "reviewed against cited uploaded PDF passages",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 1,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "p08-explain-why-central-and-nephrogenic-di-require-differentiated-treatment",
@@ -2453,13 +2726,17 @@
         ],
         "sourceStatus": "source-checked teaching and dedicated oral follow-up available",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 1,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       }
     ],
     "sourceMap": "Chapter52 PDF3979 and3983-3986; Chapter13 PDF818,827-830,840-842,846-850; Chapter53 PDF4118; Chapter66 PDF5230-5231. Main DI pages3983-3985 and849 visually inspected; independent DI source and draft audit; final PDF rendered and checked.",
@@ -2486,16 +2763,18 @@
     ],
     "sourceStatus": "core reviewed; explicit verification limits retained",
     "bankStatus": "available with source limits",
-    "questionCount": 0,
-    "familyCount": 0,
+    "questionCount": 6,
+    "familyCount": 6,
     "oralCount": 3,
     "conditionCoverage": [
       {
         "condition": "Diabetes insipidus",
-        "written": 0,
+        "written": 6,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "O",
+    "practiceExpansion": "Written practice added beyond the original oral-only assessment scope."
   },
   {
     "id": "p09",
@@ -2536,7 +2815,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p09-m-spike-differential",
@@ -2563,11 +2846,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p09-nsaid-renal-review",
@@ -2593,11 +2880,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p09-neuropathy-function",
@@ -2623,11 +2914,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p09-infection-teachback",
@@ -2659,7 +2954,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p09-transplant-goal",
@@ -2686,11 +2985,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p09-crab-explain",
@@ -2723,7 +3026,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p09-cord-warning",
@@ -2761,7 +3068,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p09-bone-kidney-home-plan",
@@ -2792,7 +3103,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       }
     ],
     "sourceMap": "Ch34 PDF2681-2696 main myeloma section; Ch32 PDF2459-2462 marrow procedures; Ch15 infection1106-1109 and raster Table15-13 spinal compression1119/hypercalcemia1120; Ch13 calcium863,869-872. Figures34-10/11 and Table34-5 inspected; independent drug and emergency audits; all final pages rendered and visually checked.",
@@ -2823,16 +3138,17 @@
     ],
     "sourceStatus": "core reviewed; explicit verification limits retained",
     "bankStatus": "available with source limits",
-    "questionCount": 11,
+    "questionCount": 15,
     "familyCount": 9,
     "oralCount": 3,
     "conditionCoverage": [
       {
         "condition": "Multiple myeloma",
-        "written": 11,
+        "written": 15,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "W+O"
   },
   {
     "id": "p10",
@@ -2868,11 +3184,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p10-duct-invasion",
@@ -2898,11 +3218,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p10-different-receptors",
@@ -2933,7 +3257,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p10-postoperative-bleeding",
@@ -2963,7 +3291,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p10-drain-demonstration",
@@ -2994,7 +3326,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p10-tamoxifen-warnings",
@@ -3021,11 +3357,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p10-taxane-reaction",
@@ -3065,7 +3405,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p10-local-systemic",
@@ -3100,7 +3444,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p10-arm-skin-protection",
@@ -3131,7 +3479,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       }
     ],
     "sourceMap": "Ch58 PDF4531-4552,4556-4604,4608-4609 relevant assessment, diagnosis, risks, staging, surgery, nursing, systemic therapy, reconstruction and survivorship passages; Ch15 PDF1041-1045,1055-1056 infusion emergencies. Tables58-1,58-3,58-4,58-5,58-6,58-7 and arm/drain/exercise charts visually inspected. Independent diagnostic, surgical/nursing and drug-treatment audits completed; minor unverified MRI-noise detail removed. All final pages rendered and visually checked.",
@@ -3170,16 +3522,17 @@
     ],
     "sourceStatus": "core reviewed; explicit verification limits retained",
     "bankStatus": "available with source limits",
-    "questionCount": 13,
+    "questionCount": 16,
     "familyCount": 9,
     "oralCount": 3,
     "conditionCoverage": [
       {
         "condition": "Breast cancer",
-        "written": 13,
+        "written": 16,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "W+O"
   },
   {
     "id": "p11",
@@ -3220,7 +3573,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p11-cea-limit",
@@ -3246,11 +3603,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p11-anatomy-output",
@@ -3283,7 +3644,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p11-leakage-skin",
@@ -3314,7 +3679,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p11-irrigation-selection",
@@ -3344,7 +3713,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p11-output-depletion",
@@ -3375,7 +3748,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p11-postoperative-warning",
@@ -3407,7 +3784,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p11-teachback-readiness",
@@ -3441,7 +3822,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p11-colon-treatment-purpose",
@@ -3473,7 +3858,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       }
     ],
     "sourceMap": "Ch47 glossary3475, cancer3557-3574, ostomy3542-3557, Chart47-10 raster3563, nursing Chart47-7 raster3544-3546, postoperative Table47-6 raster3576-3577; Ch43 stool3273-3274 and colonoscopy3287-3292; Ch15 antineoplastic Table15-7 raster1042-1043,1044-1045,1051. Independent diagnostic, drug/staging and ostomy/nursing audits. All final pages rendered and visually checked.",
@@ -3511,16 +3900,17 @@
     ],
     "sourceStatus": "core reviewed; explicit verification limits retained",
     "bankStatus": "available with source limits",
-    "questionCount": 14,
+    "questionCount": 15,
     "familyCount": 9,
     "oralCount": 3,
     "conditionCoverage": [
       {
         "condition": "Colorectal cancer",
-        "written": 14,
+        "written": 15,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "W+O"
   },
   {
     "id": "p12",
@@ -3561,7 +3951,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p12-lymphatic-pattern",
@@ -3593,7 +3987,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p12-b-symptoms",
@@ -3624,7 +4022,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p12-treatment-fever",
@@ -3655,7 +4057,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p12-abvd-components",
@@ -3685,7 +4091,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p12-late-followup",
@@ -3713,11 +4123,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p12-chest-mass-targets",
@@ -3748,7 +4162,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p12-stage-limits",
@@ -3780,7 +4198,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p12-treatment-risk-balance",
@@ -3812,7 +4234,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p12-full-stage-criteria",
@@ -3847,7 +4273,11 @@
           "W",
           "O"
         ],
-        "assessmentStatus": "Assessment not available for W + O"
+        "assessmentStatus": "Assessment not available for W + O",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       }
     ],
     "sourceMap": "Ch34 PDF2615 glossary,2668-2675 Hodgkin core,2675/2678-2681 comparison/shared nursing; Ch32 PDF2454; Ch15 PDF1021-1022,1028 general biopsy/surgical care;1035-1037 radiation;Table15-7 raster1042-1043;1041,1044-1045,1048-1050,1052-1056 drug/nursing;Chart15-7 raster1080 infection care;1104-1109 fertility, psychosocial and infection;Table15-13 raster1118-1119 SVCS. Late effects chart15-4 read1053-1054. Primary text, drug and emergency tables checked directly; all17 final pages rendered/visually checked with full-size inspection of drug, teaching and oral pages.",
@@ -3879,16 +4309,17 @@
     ],
     "sourceStatus": "core reviewed; explicit verification limits retained",
     "bankStatus": "available with source limits",
-    "questionCount": 11,
+    "questionCount": 12,
     "familyCount": 9,
     "oralCount": 3,
     "conditionCoverage": [
       {
         "condition": "Hodgkin lymphoma",
-        "written": 11,
+        "written": 12,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "W+O"
   },
   {
     "id": "p13",
@@ -3925,11 +4356,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p13-marrow-triad",
@@ -3961,7 +4396,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p13-cml-target",
@@ -3992,7 +4431,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p13-cml-adherence-plan",
@@ -4023,7 +4466,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p13-all-neurologic",
@@ -4054,7 +4501,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p13-cll-individualization",
@@ -4086,7 +4537,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p13-tumor-lysis-trend",
@@ -4116,7 +4571,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p13-fluid-balance-evaluation",
@@ -4147,7 +4606,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p13-mucositis-nutrition",
@@ -4178,7 +4641,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       }
     ],
     "sourceMap": "Ch34 PDF2614-2646 relevant passages; Table34-1 raster2630 inspected; Ch33 DIC2581-2586; Ch15 TLSraster1120 and existing infection/bleeding1080/1090,1106-1109; marrow2459-2462 reused. All18PDFpages visually checked; bounds and assessmentpresence verified.",
@@ -4207,23 +4674,24 @@
     ],
     "sourceStatus": "core reviewed; explicit verification limits retained",
     "bankStatus": "available with source limits",
-    "questionCount": 13,
+    "questionCount": 14,
     "familyCount": 9,
     "oralCount": 3,
     "conditionCoverage": [
       {
         "condition": "Leukemia",
-        "written": 13,
+        "written": 14,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "W+O"
   },
   {
     "id": "p14",
     "part": 14,
     "title": "Pancreatic cancer",
     "group": "Oncology",
-    "label": "O",
+    "label": "W+O",
     "conditions": [
       "Pancreatic cancer"
     ],
@@ -4250,13 +4718,17 @@
         ],
         "sourceStatus": "source-checked",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "p14-whipple-nursing",
@@ -4281,13 +4753,17 @@
         ],
         "sourceStatus": "source-checked",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 3,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "p14-postoperative-deterioration",
@@ -4311,13 +4787,17 @@
         ],
         "sourceStatus": "source-checked",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 4,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       }
     ],
     "sourceMap": "Ch50 PDF3826-3837; ERCP3784-3786; Fig50-7 raster3834 and prior Table15-7 antimetabolites1042 inspected. Ten final pages visually checked; bounds and oral labels verified.",
@@ -4339,23 +4819,25 @@
     ],
     "sourceStatus": "core reviewed; explicit verification limits retained",
     "bankStatus": "available with source limits",
-    "questionCount": 0,
-    "familyCount": 0,
+    "questionCount": 9,
+    "familyCount": 9,
     "oralCount": 3,
     "conditionCoverage": [
       {
         "condition": "Pancreatic cancer",
-        "written": 0,
+        "written": 9,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "O",
+    "practiceExpansion": "Written practice added beyond the original oral-only assessment scope."
   },
   {
     "id": "p15",
     "part": 15,
     "title": "Liver cancer",
     "group": "Oncology",
-    "label": "O",
+    "label": "W+O",
     "conditions": [
       "Liver cancer"
     ],
@@ -4383,13 +4865,17 @@
         ],
         "sourceStatus": "source-checked",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "p15-biliary-drain-care",
@@ -4414,13 +4900,17 @@
         ],
         "sourceStatus": "source-checked",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 3,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "p15-postoperative-bleeding",
@@ -4445,13 +4935,17 @@
         ],
         "sourceStatus": "source-checked",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 1,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       }
     ],
     "sourceMap": "Ch49 PDF3742-3750 liver cancer, diagnosis, management, surgical/transplant selection, drainage and home nursing;3659 biopsy cautions. All8 final pages visually inspected; bounds and oral labels checked.",
@@ -4470,23 +4964,25 @@
     ],
     "sourceStatus": "core reviewed; explicit verification limits retained",
     "bankStatus": "available with source limits",
-    "questionCount": 0,
-    "familyCount": 0,
+    "questionCount": 6,
+    "familyCount": 6,
     "oralCount": 3,
     "conditionCoverage": [
       {
         "condition": "Liver cancer",
-        "written": 0,
+        "written": 6,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "O",
+    "practiceExpansion": "Written practice added beyond the original oral-only assessment scope."
   },
   {
     "id": "p16",
     "part": 16,
     "title": "Lung cancer",
     "group": "Oncology",
-    "label": "O",
+    "label": "W+O",
     "conditions": [
       "Lung cancer"
     ],
@@ -4515,13 +5011,17 @@
         ],
         "sourceStatus": "source-checked",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "p16-bronchoscopy-care",
@@ -4545,13 +5045,17 @@
         ],
         "sourceStatus": "source-checked",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "p16-postlobectomy-breathing",
@@ -4576,13 +5080,17 @@
         ],
         "sourceStatus": "source-checked",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       }
     ],
     "sourceMap": "Ch23 PDF1735-1746; Chart23-13 raster1743; Ch20 bronchoscopy1431-1434/biopsy1436-1438; Ch21 thoracic surgery1516-1534,1537-1540; Ch15 HSR1044-1045. All10 final pages visually checked; bounds and oral labels verified.",
@@ -4605,16 +5113,18 @@
     ],
     "sourceStatus": "core reviewed; explicit verification limits retained",
     "bankStatus": "available with source limits",
-    "questionCount": 0,
-    "familyCount": 0,
+    "questionCount": 6,
+    "familyCount": 6,
     "oralCount": 3,
     "conditionCoverage": [
       {
         "condition": "Lung cancer",
-        "written": 0,
+        "written": 6,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "O",
+    "practiceExpansion": "Written practice added beyond the original oral-only assessment scope."
   },
   {
     "id": "p17",
@@ -4656,7 +5166,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p17-cd4-viral-load",
@@ -4683,11 +5197,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p17-art-count-context",
@@ -4719,7 +5237,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p17-adherence-barriers",
@@ -4751,7 +5273,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p17-iris-context",
@@ -4782,7 +5308,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p17-pep-urgency",
@@ -4813,7 +5343,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p17-pcp-prevention",
@@ -4844,7 +5378,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p17-adherence-explanation",
@@ -4876,7 +5414,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p17-immune-life-cycle",
@@ -4908,7 +5450,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       }
     ],
     "sourceMap": "Ch36 PDF2761-2824 relevant transmission/prevention, pathophysiology, diagnosis/staging, ART, OI and nursing prose. Raster tables36-2(2763),36-3(2781),36-4(2785-2786),adherencechart2787 inspected. All16 final pages visually checked with full-size staging/drug/oral pages; bounds and practice/key order verified.",
@@ -4938,16 +5484,17 @@
     ],
     "sourceStatus": "core reviewed; explicit verification limits retained",
     "bankStatus": "available with source limits",
-    "questionCount": 11,
+    "questionCount": 12,
     "familyCount": 9,
     "oralCount": 3,
     "conditionCoverage": [
       {
         "condition": "HIV/AIDS",
-        "written": 11,
+        "written": 12,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "W+O"
   },
   {
     "id": "p18",
@@ -4989,7 +5536,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p18-ana-context",
@@ -5021,7 +5572,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p18-renal-screening",
@@ -5052,7 +5607,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p18-uv-teaching",
@@ -5078,11 +5637,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p18-hydroxy-monitoring",
@@ -5114,7 +5677,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p18-belimumab-target",
@@ -5144,7 +5711,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p18-steroid-bone-plan",
@@ -5175,7 +5746,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p18-flare-or-complication",
@@ -5208,7 +5783,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p18-fatigue-pacing",
@@ -5239,7 +5818,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       }
     ],
     "sourceMap": "Ch38 SLE PDF2926-2934; rheumatic assessment/activity2899-2906; rasterlabs2903-2904,drugtable2908,nursingchart2912-2913. All12 final pages visually checked including full question/oral pages; bounds and question-key order verified.",
@@ -5260,23 +5843,24 @@
     ],
     "sourceStatus": "core reviewed; explicit verification limits retained",
     "bankStatus": "available with source limits",
-    "questionCount": 11,
+    "questionCount": 12,
     "familyCount": 9,
     "oralCount": 3,
     "conditionCoverage": [
       {
         "condition": "Systemic lupus erythematosus",
-        "written": 11,
+        "written": 12,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "W+O"
   },
   {
     "id": "p19",
     "part": 19,
     "title": "Idiopathic thrombocytopenic purpura/immune thrombocytopenia (ITP)",
     "group": "Immune & inflammatory",
-    "label": "O",
+    "label": "W+O",
     "conditions": [
       "Immune thrombocytopenia"
     ],
@@ -5305,13 +5889,17 @@
         ],
         "sourceStatus": "source-checked",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 4,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "p19-home-safety",
@@ -5335,13 +5923,17 @@
         ],
         "sourceStatus": "source-checked",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 3,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "p19-neurologic-bleeding",
@@ -5366,13 +5958,17 @@
         ],
         "sourceStatus": "source-checked",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       }
     ],
     "sourceMap": "Ch33 PDF2555-2565 bleeding, thrombocytopenia/ITP diagnosis, treatment and nursing; Ch15 HSR1044-1045. All8 final pages visually checked including full oral page; bounds and labels verified.",
@@ -5393,16 +5989,18 @@
     ],
     "sourceStatus": "core reviewed; explicit verification limits retained",
     "bankStatus": "available with source limits",
-    "questionCount": 0,
-    "familyCount": 0,
+    "questionCount": 9,
+    "familyCount": 9,
     "oralCount": 3,
     "conditionCoverage": [
       {
         "condition": "Immune thrombocytopenia",
-        "written": 0,
+        "written": 9,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "O",
+    "practiceExpansion": "Written practice added beyond the original oral-only assessment scope."
   },
   {
     "id": "p20",
@@ -5440,11 +6038,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p20-competency-02",
@@ -5470,11 +6072,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p20-competency-03",
@@ -5505,7 +6111,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p20-competency-04",
@@ -5537,7 +6147,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p20-competency-05",
@@ -5570,7 +6184,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p20-competency-06",
@@ -5603,7 +6221,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p20-competency-07",
@@ -5636,7 +6258,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p20-competency-08",
@@ -5662,11 +6288,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       }
     ],
     "sourceMap": "Ch24 COPD PDF1774-1809 relevant prose; grade raster1789,devices1792-1793,bronchodilators1794; shared-agent drug safety Table24-5 raster1831 and ICS1825 explicitly identified as asthma-section material. All15 final pages visually checked with full oxygen/oral pages; bounds and question-key order verified.",
@@ -5691,16 +6321,17 @@
     ],
     "sourceStatus": "core reviewed; explicit verification limits retained",
     "bankStatus": "available with source limits",
-    "questionCount": 10,
+    "questionCount": 13,
     "familyCount": 8,
     "oralCount": 3,
     "conditionCoverage": [
       {
         "condition": "COPD",
-        "written": 10,
+        "written": 13,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "W+O"
   },
   {
     "id": "p21",
@@ -5738,11 +6369,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p21-competency-02",
@@ -5772,7 +6407,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p21-competency-03",
@@ -5803,7 +6442,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p21-competency-04",
@@ -5830,11 +6473,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p21-competency-05",
@@ -5865,7 +6512,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p21-competency-06",
@@ -5898,7 +6549,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p21-competency-07",
@@ -5930,7 +6585,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p21-competency-08",
@@ -5961,7 +6620,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       }
     ],
     "sourceMap": "Ch24 PDF1818-1840 asthma/status relevant prose; rasterstep1826,controllers1827-1829,rescue1831,actionplan1832; shareddevices1792-1793,pMDI1808-1809. All12 final pages visually checked with full zone/oral pages; bounds and question-key order verified.",
@@ -5984,16 +6647,17 @@
     ],
     "sourceStatus": "core reviewed; explicit verification limits retained",
     "bankStatus": "available with source limits",
-    "questionCount": 13,
+    "questionCount": 15,
     "familyCount": 8,
     "oralCount": 3,
     "conditionCoverage": [
       {
         "condition": "Bronchial asthma",
-        "written": 13,
+        "written": 15,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "W+O"
   },
   {
     "id": "p22",
@@ -6029,11 +6693,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p22-competency-02",
@@ -6064,7 +6732,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p22-competency-03",
@@ -6094,7 +6766,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p22-competency-04",
@@ -6124,7 +6800,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p22-competency-05",
@@ -6154,7 +6834,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p22-competency-06",
@@ -6184,7 +6868,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p22-competency-07",
@@ -6214,7 +6902,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p22-competency-08",
@@ -6241,11 +6933,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       }
     ],
     "sourceMap": "Ch23 PDF1705-1713 ARDS; Fig23-5 raster1707; Ch21 ventilation1490-1498,1500-1503;Table21-2 raster1495. All10 final pages visually checked with full oral page; bounds and key order verified.",
@@ -6265,16 +6961,17 @@
     ],
     "sourceStatus": "core reviewed; explicit verification limits retained",
     "bankStatus": "available with source limits",
-    "questionCount": 13,
+    "questionCount": 15,
     "familyCount": 8,
     "oralCount": 3,
     "conditionCoverage": [
       {
         "condition": "ARDS",
-        "written": 13,
+        "written": 15,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "W+O"
   },
   {
     "id": "p23",
@@ -6315,7 +7012,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p23-competency-02",
@@ -6345,7 +7046,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p23-competency-03",
@@ -6375,7 +7080,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p23-competency-04",
@@ -6405,7 +7114,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p23-competency-05",
@@ -6440,7 +7153,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p23-competency-06",
@@ -6472,7 +7189,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p23-competency-07",
@@ -6504,7 +7225,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p23-competency-08",
@@ -6534,7 +7259,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       }
     ],
     "sourceMap": "Ch24 emphysema1775,1777-1779,Fig24-2 raster1778; COPD assessment1779-1788,therapy1789-1801,nursing1802-1809; prior shared-agent safety1831. All9 final pages visually checked; bounds and key order verified.",
@@ -6561,7 +7290,8 @@
         "written": 10,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "W+O"
   },
   {
     "id": "p24",
@@ -6597,11 +7327,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p24-competency-02",
@@ -6627,11 +7361,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p24-competency-03",
@@ -6664,11 +7402,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p24-competency-04",
@@ -6699,7 +7441,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p24-competency-05",
@@ -6730,7 +7476,11 @@
         "oralItems": 2,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p24-competency-06",
@@ -6768,7 +7518,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p24-competency-07",
@@ -6807,7 +7561,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p24-competency-08",
@@ -6844,7 +7602,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       }
     ],
     "sourceMap": "Ch23 PDF1718-1729,Chart23-12 1730-1732; Ch30 VTE2351-2368 incl Table30-2 raster2358; Ch20 imaging1427-1431. All12 final pages visually checked with full oral page; bounds and key order verified.",
@@ -6870,16 +7632,17 @@
     ],
     "sourceStatus": "core reviewed; explicit verification limits retained",
     "bankStatus": "available with source limits",
-    "questionCount": 10,
+    "questionCount": 13,
     "familyCount": 8,
     "oralCount": 3,
     "conditionCoverage": [
       {
         "condition": "Pulmonary embolism",
-        "written": 10,
+        "written": 13,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "W+O"
   },
   {
     "id": "p25",
@@ -6919,7 +7682,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p25-competency-02",
@@ -6949,7 +7716,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p25-competency-03",
@@ -6979,7 +7750,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p25-competency-04",
@@ -7010,7 +7785,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p25-competency-05",
@@ -7042,7 +7821,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p25-competency-06",
@@ -7082,7 +7865,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p25-competency-07",
@@ -7115,7 +7902,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p25-competency-08",
@@ -7145,7 +7936,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       }
     ],
     "sourceMap": "Ch23 PDF1696-1702 pleurisy/effusion and comparison; Ch20 pleuralprocedures1434-1438; Ch21 shared drain1523-1531. All8 final pages visually checked including full questions/orals; bounds/key order verified.",
@@ -7171,7 +7966,8 @@
         "written": 10,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "W+O"
   },
   {
     "id": "p26",
@@ -7211,7 +8007,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p26-competency-02",
@@ -7241,7 +8041,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p26-competency-03",
@@ -7272,7 +8076,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p26-competency-04",
@@ -7302,7 +8110,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p26-competency-05",
@@ -7333,7 +8145,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p26-competency-06",
@@ -7366,7 +8182,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p26-competency-07",
@@ -7398,7 +8218,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p26-competency-08",
@@ -7432,7 +8256,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       }
     ],
     "sourceMap": "Ch24 PDF1775-1777 bronchitis,Fig24-1 raster1776; sharedCOPD risks/assessment1779-1788,treatment1789-1801,nursing1802-1809,drug safety1831. All8 final pages visually checked; bounds/key order verified.",
@@ -7458,7 +8286,8 @@
         "written": 10,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "W+O"
   },
   {
     "id": "p27",
@@ -7498,7 +8327,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p27-competency-02",
@@ -7529,7 +8362,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p27-competency-03",
@@ -7560,7 +8397,11 @@
         "oralItems": 2,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p27-competency-04",
@@ -7590,7 +8431,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p27-competency-05",
@@ -7622,7 +8467,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p27-competency-06",
@@ -7660,7 +8509,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p27-competency-07",
@@ -7691,7 +8544,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p27-competency-08",
@@ -7721,7 +8578,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       }
     ],
     "sourceMap": "Ch23 PDF1759-1764,pneumothoraxtypes/management,Fig23-9 raster1761; generaltrauma1750-1751; Ch21 drain1523-1531,ventbarotrauma1495/1502. All9 final pages visually checked; bounds/key order verified.",
@@ -7749,7 +8610,8 @@
         "written": 10,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "W+O"
   },
   {
     "id": "p28",
@@ -7790,7 +8652,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p28-competency-02",
@@ -7820,7 +8686,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p28-competency-03",
@@ -7850,7 +8720,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p28-competency-04",
@@ -7881,7 +8755,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p28-competency-05",
@@ -7912,7 +8790,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p28-competency-06",
@@ -7944,7 +8826,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p28-competency-07",
@@ -7974,7 +8860,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p28-competency-08",
@@ -8004,7 +8894,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       }
     ],
     "sourceMap": "Ch23 pneumonia1648-1674 and aspiration1675-1677; rasterrisktable1659,antimicrobialtable1663-1665; Ch20 specimen1426/bronch1433-1434. All11 final pages visually checked; bounds/key order verified.",
@@ -8035,7 +8929,8 @@
         "written": 13,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "W+O"
   },
   {
     "id": "p29",
@@ -8075,7 +8970,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p29-competency-02",
@@ -8105,7 +9004,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p29-competency-03",
@@ -8135,7 +9038,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p29-competency-04",
@@ -8165,7 +9072,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p29-competency-05",
@@ -8197,7 +9108,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p29-competency-06",
@@ -8228,7 +9143,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p29-competency-07",
@@ -8258,7 +9177,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "p29-competency-08",
@@ -8291,7 +9214,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       }
     ],
     "sourceMap": "Ch23 PDF1751-1756 rib/sternal/flail and trauma; associatedpneumothorax1759-1764;Ch21 thoracicpain1538-1540. All7 final pages visually checked; bounds/key order verified.",
@@ -8317,7 +9244,8 @@
         "written": 10,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "W+O"
   },
   {
     "id": "p30",
@@ -8357,7 +9285,10 @@
         "oralItems": 0,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W"
+        ]
       },
       {
         "id": "p30-competency-02",
@@ -8386,7 +9317,10 @@
         "oralItems": 0,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W"
+        ]
       },
       {
         "id": "p30-competency-03",
@@ -8415,7 +9349,10 @@
         "oralItems": 0,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W"
+        ]
       },
       {
         "id": "p30-competency-04",
@@ -8445,7 +9382,10 @@
         "oralItems": 0,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W"
+        ]
       },
       {
         "id": "p30-competency-05",
@@ -8475,7 +9415,10 @@
         "oralItems": 0,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W"
+        ]
       },
       {
         "id": "p30-competency-06",
@@ -8506,7 +9449,10 @@
         "oralItems": 0,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W"
+        ]
       },
       {
         "id": "p30-competency-07",
@@ -8536,7 +9482,10 @@
         "oralItems": 0,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W"
+        ]
       },
       {
         "id": "p30-competency-08",
@@ -8566,7 +9515,10 @@
         "oralItems": 0,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W"
+        ]
       }
     ],
     "sourceMap": "Ch22 PDF1594-1598 incl Chart22-4",
@@ -8590,14 +9542,15 @@
         "written": 10,
         "oral": 0
       }
-    ]
+    ],
+    "originalLabel": "W"
   },
   {
     "id": "p31",
     "part": 31,
     "title": "Empyema",
     "group": "Respiratory",
-    "label": "O",
+    "label": "W+O",
     "conditions": [
       "Empyema"
     ],
@@ -8633,13 +9586,17 @@
         ],
         "sourceStatus": "relevant cited passage checked",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 4,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "p31-oral-competency-2",
@@ -8669,13 +9626,17 @@
         ],
         "sourceStatus": "relevant cited passage checked",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 3,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "p31-oral-competency-3",
@@ -8709,13 +9670,17 @@
         ],
         "sourceStatus": "relevant cited passage checked",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 1,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "p31-drainage-stage-selection",
@@ -8739,13 +9704,17 @@
         ],
         "sourceStatus": "relevant passage checked; assessed in targeted oral follow-up",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       }
     ],
     "sourceMap": "Ch23 PDF1700-1702; Ch21 PDF1523-1531",
@@ -8759,23 +9728,25 @@
     ],
     "sourceStatus": "core reviewed; explicit verification limits retained",
     "bankStatus": "available with source limits",
-    "questionCount": 0,
-    "familyCount": 0,
+    "questionCount": 9,
+    "familyCount": 6,
     "oralCount": 3,
     "conditionCoverage": [
       {
         "condition": "Empyema",
-        "written": 0,
+        "written": 9,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "O",
+    "practiceExpansion": "Written practice added beyond the original oral-only assessment scope."
   },
   {
     "id": "p32",
     "part": 32,
     "title": "Cystic fibrosis",
     "group": "Respiratory",
-    "label": "O",
+    "label": "W+O",
     "conditions": [
       "Cystic fibrosis"
     ],
@@ -8805,13 +9776,17 @@
         ],
         "sourceStatus": "relevant cited passage checked",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "p32-oral-competency-2",
@@ -8843,13 +9818,17 @@
         ],
         "sourceStatus": "relevant cited passage checked",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 5,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "p32-oral-competency-3",
@@ -8875,13 +9854,17 @@
         ],
         "sourceStatus": "relevant cited passage checked",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 3,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "p32-genotype-drug-selection",
@@ -8904,13 +9887,17 @@
         ],
         "sourceStatus": "relevant passage checked; assessed in targeted oral follow-up",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 1,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       }
     ],
     "sourceMap": "Ch24 PDF1840-1845",
@@ -8925,16 +9912,18 @@
     ],
     "sourceStatus": "core reviewed; explicit verification limits retained",
     "bankStatus": "available with source limits",
-    "questionCount": 0,
-    "familyCount": 0,
+    "questionCount": 10,
+    "familyCount": 7,
     "oralCount": 3,
     "conditionCoverage": [
       {
         "condition": "Cystic fibrosis",
-        "written": 0,
+        "written": 10,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "O",
+    "practiceExpansion": "Written practice added beyond the original oral-only assessment scope."
   },
   {
     "id": "p33",
@@ -8977,7 +9966,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "core-fv-w2-objective",
@@ -9004,11 +9997,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 2,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "core-fv-w3-objective",
@@ -9040,7 +10037,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "core-fv-w4-objective",
@@ -9074,7 +10075,11 @@
         "oralItems": 2,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "core-fv-w5-objective",
@@ -9106,7 +10111,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "core-fv-w6-objective",
@@ -9137,7 +10146,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "fluid-deficit-functional-objective",
@@ -9168,7 +10181,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "fluid-weight-change-objective",
@@ -9198,7 +10215,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "fluid-response-to-replacement-objective",
@@ -9229,7 +10250,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "fluid-diuretic-distinction-objective",
@@ -9260,7 +10285,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "fluid-hidden-sodium-objective",
@@ -9292,7 +10321,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "fluid-edematous-skin-objective",
@@ -9323,7 +10356,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       }
     ],
     "sourceMap": "Ch13 PDF827-840; Tables13-4/13-5 raster checked",
@@ -9338,7 +10375,7 @@
     ],
     "sourceStatus": "core reviewed; explicit verification limits retained",
     "bankStatus": "available with source limits",
-    "questionCount": 15,
+    "questionCount": 16,
     "familyCount": 12,
     "oralCount": 11,
     "conditionCoverage": [
@@ -9349,10 +10386,11 @@
       },
       {
         "condition": "Hypovolemia",
-        "written": 8,
+        "written": 9,
         "oral": 6
       }
-    ]
+    ],
+    "originalLabel": "W+O"
   },
   {
     "id": "p34",
@@ -9396,7 +10434,11 @@
         "oralItems": 2,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "core-na-w2-objective",
@@ -9429,7 +10471,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "core-na-w3-objective",
@@ -9462,7 +10508,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "core-na-w4-objective",
@@ -9495,7 +10545,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "core-na-w5-objective",
@@ -9527,7 +10581,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "core-na-w6-objective",
@@ -9558,7 +10616,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "fluid-sodium-rapid-change-objective",
@@ -9589,7 +10651,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "fluid-low-sodium-monitoring-objective",
@@ -9622,7 +10688,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "fluid-water-retention-versus-loss-objective",
@@ -9655,7 +10725,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "fluid-high-sodium-access-objective",
@@ -9687,7 +10761,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "fluid-water-movement-objective",
@@ -9720,7 +10798,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "fluid-concentration-not-volume-objective",
@@ -9751,7 +10833,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       }
     ],
     "sourceMap": "Ch13 PDF840-850; Table13-6 raster checked",
@@ -9780,7 +10866,8 @@
         "written": 7,
         "oral": 4
       }
-    ]
+    ],
+    "originalLabel": "W+O"
   },
   {
     "id": "p35",
@@ -9824,7 +10911,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "core-k-w2-objective",
@@ -9855,7 +10946,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "core-k-w3-objective",
@@ -9883,11 +10978,15 @@
           "W",
           "O"
         ],
-        "writtenItems": 1,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "core-k-w4-objective",
@@ -9918,7 +11017,11 @@
         "oralItems": 2,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "core-k-w5-objective",
@@ -9950,7 +11053,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "core-k-w6-objective",
@@ -9982,7 +11089,11 @@
         "oralItems": 2,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "fluid-oral-potassium-warning-objective",
@@ -10012,7 +11123,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "fluid-low-serum-not-stores-objective",
@@ -10043,7 +11158,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "fluid-potassium-output-warning-objective",
@@ -10074,7 +11193,11 @@
         "oralItems": 2,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "fluid-shift-protect-remove-objective",
@@ -10105,7 +11228,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "fluid-resin-precautions-objective",
@@ -10135,7 +11262,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "fluid-sample-versus-patient-objective",
@@ -10167,7 +11298,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       }
     ],
     "sourceMap": "Ch13 PDF850-862; Table13-7 and Fig13-6 raster checked",
@@ -10182,7 +11317,7 @@
     ],
     "sourceStatus": "core reviewed; explicit verification limits retained",
     "bankStatus": "available with source limits",
-    "questionCount": 14,
+    "questionCount": 15,
     "familyCount": 12,
     "oralCount": 7,
     "conditionCoverage": [
@@ -10193,10 +11328,11 @@
       },
       {
         "condition": "Hypokalemia",
-        "written": 6,
+        "written": 7,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "W+O"
   },
   {
     "id": "p36",
@@ -10241,7 +11377,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "core-ca-w2-objective",
@@ -10273,7 +11413,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "core-ca-w3-objective",
@@ -10304,7 +11448,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "core-ca-w4-objective",
@@ -10335,7 +11483,11 @@
         "oralItems": 2,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "core-ca-w5-objective",
@@ -10366,7 +11518,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "core-ca-w6-objective",
@@ -10397,7 +11553,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "fluid-corrected-calcium-objective",
@@ -10428,7 +11588,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "fluid-active-calcium-interpretation-objective",
@@ -10460,7 +11624,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "fluid-calcium-infusion-site-objective",
@@ -10491,7 +11659,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "fluid-calcium-underlying-cause-objective",
@@ -10523,7 +11695,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "fluid-high-calcium-prevention-objective",
@@ -10554,7 +11730,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       },
       {
         "id": "fluid-digitalis-and-calcium-objective",
@@ -10585,7 +11765,11 @@
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W",
+          "O"
+        ]
       }
     ],
     "sourceMap": "Ch13 PDF862-872; Table13-8 and Chart13-2 raster checked",
@@ -10614,14 +11798,15 @@
         "written": 7,
         "oral": 4
       }
-    ]
+    ],
+    "originalLabel": "W+O"
   },
   {
     "id": "p37",
     "part": 37,
     "title": "Hyperphosphatemia and hypophosphatemia",
     "group": "Fluids, electrolytes & acid-base",
-    "label": "O",
+    "label": "W+O",
     "conditions": [
       "Hyperphosphatemia",
       "Hypophosphatemia"
@@ -10651,13 +11836,17 @@
         ],
         "sourceStatus": "reviewed against cited uploaded PDF passages",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "core-ph-o2-objective",
@@ -10683,13 +11872,17 @@
         ],
         "sourceStatus": "reviewed against cited uploaded PDF passages",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 4,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "core-ph-o3-objective",
@@ -10714,13 +11907,17 @@
         ],
         "sourceStatus": "reviewed against cited uploaded PDF passages",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 1,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "core-ph-o4-objective",
@@ -10744,13 +11941,17 @@
         ],
         "sourceStatus": "reviewed against cited uploaded PDF passages",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 3,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "core-ph-o5-objective",
@@ -10774,13 +11975,17 @@
         ],
         "sourceStatus": "reviewed against cited uploaded PDF passages",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 2,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       },
       {
         "id": "core-ph-o6-objective",
@@ -10807,13 +12012,17 @@
         ],
         "sourceStatus": "reviewed against cited uploaded PDF passages",
         "requiredModes": [
+          "W",
           "O"
         ],
-        "writtenItems": 0,
+        "writtenItems": 1,
         "oralItems": 1,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "O"
+        ]
       }
     ],
     "sourceMap": "Ch13 PDF878-884; Table13-10 raster checked",
@@ -10827,21 +12036,23 @@
     ],
     "sourceStatus": "core reviewed; explicit verification limits retained",
     "bankStatus": "available with source limits",
-    "questionCount": 0,
-    "familyCount": 0,
+    "questionCount": 12,
+    "familyCount": 12,
     "oralCount": 6,
     "conditionCoverage": [
       {
         "condition": "Hyperphosphatemia",
-        "written": 0,
+        "written": 6,
         "oral": 3
       },
       {
         "condition": "Hypophosphatemia",
-        "written": 0,
+        "written": 6,
         "oral": 3
       }
-    ]
+    ],
+    "originalLabel": "O",
+    "practiceExpansion": "Written practice added beyond the original oral-only assessment scope."
   },
   {
     "id": "p38",
@@ -10884,7 +12095,10 @@
         "oralItems": 0,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W"
+        ]
       },
       {
         "id": "core-ab-w2-objective",
@@ -10916,7 +12130,10 @@
         "oralItems": 0,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W"
+        ]
       },
       {
         "id": "core-ab-w3-objective",
@@ -10948,7 +12165,10 @@
         "oralItems": 0,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W"
+        ]
       },
       {
         "id": "fluid-four-disorder-matching-objective",
@@ -10982,7 +12202,10 @@
         "oralItems": 0,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W"
+        ]
       },
       {
         "id": "fluid-anion-gap-calculation-objective",
@@ -11013,7 +12236,10 @@
         "oralItems": 0,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W"
+        ]
       },
       {
         "id": "fluid-potassium-during-correction-objective",
@@ -11043,7 +12269,10 @@
         "oralItems": 0,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W"
+        ]
       },
       {
         "id": "fluid-compensation-not-cure-objective",
@@ -11075,7 +12304,10 @@
         "oralItems": 0,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W"
+        ]
       }
     ],
     "sourceMap": "Ch13 PDF888-906; Tables13-12/13-13 and Chart13-3 raster checked",
@@ -11100,7 +12332,8 @@
         "written": 10,
         "oral": 0
       }
-    ]
+    ],
+    "originalLabel": "W"
   },
   {
     "id": "p39",
@@ -11148,7 +12381,10 @@
         "oralItems": 0,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W"
+        ]
       },
       {
         "id": "core-gas-w2-objective",
@@ -11182,7 +12418,10 @@
         "oralItems": 0,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W"
+        ]
       },
       {
         "id": "core-gas-w3-objective",
@@ -11219,7 +12458,10 @@
         "oralItems": 0,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W"
+        ]
       },
       {
         "id": "fluid-chart-sequence-objective",
@@ -11250,7 +12492,10 @@
         "oralItems": 0,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W"
+        ]
       },
       {
         "id": "fluid-ventilation-oxygenation-objective",
@@ -11288,7 +12533,10 @@
         "oralItems": 0,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W"
+        ]
       },
       {
         "id": "fluid-linked-diarrhea-1-objective",
@@ -11324,7 +12572,10 @@
         "oralItems": 0,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W"
+        ]
       },
       {
         "id": "fluid-linked-diarrhea-2-objective",
@@ -11360,7 +12611,10 @@
         "oralItems": 0,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W"
+        ]
       },
       {
         "id": "fluid-linked-diarrhea-3-objective",
@@ -11396,7 +12650,10 @@
         "oralItems": 0,
         "teachingAvailable": true,
         "missingModes": [],
-        "assessmentStatus": "Assessment available"
+        "assessmentStatus": "Assessment available",
+        "originalRequiredModes": [
+          "W"
+        ]
       }
     ],
     "sourceMap": "Same Ch13 sources plus Ch20 PDF1422-1423",
@@ -11421,6 +12678,7 @@
         "written": 9,
         "oral": 0
       }
-    ]
+    ],
+    "originalLabel": "W"
   }
 ]

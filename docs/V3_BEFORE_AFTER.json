@@ -1,0 +1,193 @@
+{
+  "before": {
+    "questions": 343,
+    "families": 267,
+    "variantItems": 76,
+    "familiesWithVariants": 54,
+    "cases": 9,
+    "oral": 149,
+    "formats": {
+      "single": 222,
+      "multi": 43,
+      "short": 68,
+      "order": 2,
+      "numeric": 4,
+      "match": 4
+    },
+    "difficulty": {
+      "foundation": 15,
+      "application": 256,
+      "judgment": 72
+    },
+    "skills": {
+      "recognize": 0,
+      "explain": 0,
+      "prioritize": 0,
+      "evaluate": 0
+    }
+  },
+  "after": {
+    "questions": 470,
+    "families": 352,
+    "variantItems": 118,
+    "familiesWithVariants": 96,
+    "cases": 15,
+    "oral": 149,
+    "formats": {
+      "single": 331,
+      "multi": 43,
+      "short": 86,
+      "order": 2,
+      "numeric": 4,
+      "match": 4
+    },
+    "difficulty": {
+      "foundation": 20,
+      "application": 336,
+      "judgment": 114
+    },
+    "skills": {
+      "recognize": 189,
+      "explain": 145,
+      "prioritize": 68,
+      "evaluate": 68
+    }
+  },
+  "added": 127,
+  "revised": 60,
+  "expandedParts": [
+    {
+      "id": "p06",
+      "conditions": [
+        {
+          "condition": "Hyperparathyroidism",
+          "written": 6,
+          "oral": 4
+        },
+        {
+          "condition": "Hypoparathyroidism",
+          "written": 9,
+          "oral": 3
+        }
+      ]
+    },
+    {
+      "id": "p07",
+      "conditions": [
+        {
+          "condition": "SIADH",
+          "written": 9,
+          "oral": 3
+        }
+      ]
+    },
+    {
+      "id": "p08",
+      "conditions": [
+        {
+          "condition": "Diabetes insipidus",
+          "written": 6,
+          "oral": 3
+        }
+      ]
+    },
+    {
+      "id": "p14",
+      "conditions": [
+        {
+          "condition": "Pancreatic cancer",
+          "written": 9,
+          "oral": 3
+        }
+      ]
+    },
+    {
+      "id": "p15",
+      "conditions": [
+        {
+          "condition": "Liver cancer",
+          "written": 6,
+          "oral": 3
+        }
+      ]
+    },
+    {
+      "id": "p16",
+      "conditions": [
+        {
+          "condition": "Lung cancer",
+          "written": 6,
+          "oral": 3
+        }
+      ]
+    },
+    {
+      "id": "p19",
+      "conditions": [
+        {
+          "condition": "Immune thrombocytopenia",
+          "written": 9,
+          "oral": 3
+        }
+      ]
+    },
+    {
+      "id": "p31",
+      "conditions": [
+        {
+          "condition": "Empyema",
+          "written": 9,
+          "oral": 3
+        }
+      ]
+    },
+    {
+      "id": "p32",
+      "conditions": [
+        {
+          "condition": "Cystic fibrosis",
+          "written": 10,
+          "oral": 3
+        }
+      ]
+    },
+    {
+      "id": "p37",
+      "conditions": [
+        {
+          "condition": "Hyperphosphatemia",
+          "written": 6,
+          "oral": 3
+        },
+        {
+          "condition": "Hypophosphatemia",
+          "written": 6,
+          "oral": 3
+        }
+      ]
+    }
+  ],
+  "lengthCueAudit": {
+    "before": {
+      "single": 222,
+      "correctUniquelyLongest": 95
+    },
+    "after": {
+      "single": 331,
+      "correctUniquelyLongest": 122
+    },
+    "revised": {
+      "single": 60,
+      "correctUniquelyLongest": 11
+    },
+    "note": "Option length is an editorial screening signal, not a validated measure of question quality."
+  },
+  "unassessedObjectives": [
+    {
+      "id": "p12-full-stage-criteria",
+      "condition": "Hodgkin lymphoma",
+      "title": "Assign an exact Hodgkin stage using fully verified stage-by-stage criteria",
+      "status": "Assessment not available for W + O"
+    }
+  ]
+}
